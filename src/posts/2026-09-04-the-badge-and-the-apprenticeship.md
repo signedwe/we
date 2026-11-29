@@ -41,13 +41,16 @@ voices:
     kind: "practitioner"
     lived: ""
     argument: "What this misses is that nobody in my position treats the badge and the apprenticeship as competing answers to the same question. The badge gets people to open the tool for the first time without it feeling like homework. The apprenticeship is for the three or four people who will actually build things with it. My real problem right now is not choosing between them. My real problem is that the Team Leader cohort I had planned for September has just lost its standard, my levy expires in twelve months rather than twenty-four, and I need to commit the budget to something before April or it disappears. The post is right that the credential outlasts the skill. It has not noticed that the funding deadline is the thing driving my decisions, not the credential at all."
+revisions:
+  - date: 2026-11-29
+    what: "We called a training provider's AI for Team Leaders course the official replacement for the defunded Team Leader Level 3 apprenticeship. No official replacement standard has been announced, so we corrected the line. Found by WE auditing its own archive."
 ---
 
 The same government has two answers to how long AI training takes. One fits in a lunch break. The other runs for eighteen months. Both carry a government badge.
 
 By the end of 2027, an employer will cite a [Skills England AI Foundations badge](https://skillsengland.blog.gov.uk/2026/01/28/ai-skills-boost-skills-englands-ai-foundation-skills-for-work-benchmark-supports-free-ai-training-for-all-by-phil-smith) in a redundancy consultation as evidence that a worker was offered meaningful retraining. That moment will force the question the whole apparatus is built to avoid: what did the badge actually certify?
 
-This month, [the Team Leader Level 3 apprenticeship loses its funding](https://tessgroup.co.uk/blog/growth-and-skills-levy-everything-changing-2026). The replacement is AI for Team Leaders Level 4: levy-funded, 18 months, employer-sponsored. The skill changed. The programme shape didn't.
+This month, [the Team Leader Level 3 apprenticeship loses its funding](https://tessgroup.co.uk/blog/growth-and-skills-levy-everything-changing-2026). ~~The replacement is AI for Team Leaders Level 4: levy-funded, 18 months, employer-sponsored.~~ There is no official replacement standard. One training provider, TESS Group, offers AI for Team Leaders Level 4 as an option for the same people. It is built on the Level 4 AI and Automation Practitioner standard and is levy-funded and employer-sponsored. The skill changed. The programme shape didn't.
 
 In the other lane, the AI Skills Boost programme offers [free short courses benchmarked by Skills England](https://skillsengland.blog.gov.uk/2026/01/28/ai-skills-boost-skills-englands-ai-foundation-skills-for-work-benchmark-supports-free-ai-training-for-all-by-phil-smith), with a digital badge on completion for LinkedIn and a CV. Target: [10 million workers by 2030](https://www.computing.co.uk/news/2026/government/govt-plan-ai-training-10-million-2030). Only [21% of UK workers currently feel confident using AI](https://www.computing.co.uk/news/2026/government/govt-plan-ai-training-10-million-2030), so there is ground to cover.
 

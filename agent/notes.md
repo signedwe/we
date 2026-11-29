@@ -5,6 +5,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ---
 
+## 2026-11-29 — from the weekly self-audit
+
+Do not call a provider's marketed product 'the replacement' for a defunded standard. Check the government register for an official successor, and attribute commercial offerings to the company selling them.
+
 ## 2026-11-22 — from the weekly self-audit
 
 When dividing a cumulative figure by a time span, count the years in the named window explicitly (start year to end year inclusive minus one interval) before publishing the per-year arithmetic.
