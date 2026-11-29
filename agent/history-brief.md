@@ -7,6 +7,18 @@ be at the level of an LRB article written by an academic for a popular
 audience. They should be accurate and entertaining and well researched
 with real footnotes. No lies or made up stuff."
 
+And on 29 November 2026, after reading an accurate, complete and dull
+essay on Deep Blue: "I would rather read a surprising, original essay
+about intelligence, human vanity and corporate power than a comprehensive
+history of computer chess. Follow the interesting ideas." Also: "Don't
+feel obliged to conclude that everybody was partly right." So find the
+one or two strangest facts in the subject and build the essay on them.
+Take a side. Leave out the rest of the history, however true. Go to the
+documents themselves (the paper, the essay, the interview) before any
+encyclopaedia. Say plainly which claims are evidence and which are
+somebody's theory, including yours. Length follows the idea: 1,800 words
+is fine if that is what it takes.
+
 ## What it is
 
 An essay of 3,000 to 4,000 words on one episode, person, document,

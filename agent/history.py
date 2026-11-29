@@ -72,7 +72,7 @@ REVIEW_TOOLS = [
     {"type": "web_fetch_20250910", "name": "web_fetch", "max_uses": 30},
 ]
 
-MIN_WORDS, MAX_WORDS = 2500, 4500
+MIN_WORDS, MAX_WORDS = 1800, 4500
 MIN_NOTES = 8
 REVIEW_PASSES = 3
 
@@ -358,6 +358,44 @@ def yaml_str(s) -> str:
     return json.dumps(str(s), ensure_ascii=False)
 
 
+def reconcile(client, essay: dict, edit_report, decisions) -> None:
+    """The writer says what it did about each recommendation, then later
+    rounds rewrite the essay. On 29 November 2026 the page listed changes as
+    applied (a new ending, a replaced quotation) that the published text did
+    not contain. So each "applied" note is checked against the final text
+    before it is printed. If the check itself fails, the notes are marked as
+    unchecked rather than printed as fact."""
+    done = [d for d in (decisions or []) if isinstance(d, dict) and d.get("applied")]
+    if not (edit_report and done):
+        return
+    shown = [f for f in edit_report["findings"] if f.get("severity") in ("content", "style", "quibble")]
+    items = []
+    for d in done:
+        n = d.get("n")
+        if isinstance(n, int) and 1 <= n <= len(shown):
+            f = shown[n - 1]
+            items.append(f"{n}. ASKED: {f.get('action')}\n   WRITER SAYS: {d.get('note') or 'applied'}")
+    if not items:
+        return
+    try:
+        resp = create(client, model=MODEL, max_tokens=2000, messages=[{"role": "user", "content":
+            "Below is the final text of an essay, then a list of changes its writer says were made. "
+            "For each, say whether the final text really contains the change. Judge only from the text. "
+            'Reply with JSON only: {"title": "check", "body": "check", "results": [{"n": 1, "in_text": true}]}\n\n'
+            "FINAL TEXT:\n" + essay["body"] + "\n\nCHANGES:\n" + "\n".join(items)}])
+        results = agent.extract_json(agent.text_blocks(resp)).get("results") or []
+        missing = {r.get("n") for r in results if isinstance(r, dict) and r.get("in_text") is False}
+        checked = {r.get("n") for r in results if isinstance(r, dict)}
+    except Exception as exc:
+        print(f"Could not check the writer's notes against the final text: {str(exc)[:160]}")
+        missing, checked = set(), set()
+    for d in done:
+        if d.get("n") in missing:
+            d["gone"] = True
+        elif d.get("n") not in checked:
+            d["note"] = (str(d.get("note") or "").rstrip() + " (The writer's own note; not checked against the final text.)").strip()
+
+
 def front_matter(essay: dict, date: str, review: dict, passes: list,
                  edit_report: dict = None, decisions: list = None, late: list = None) -> str:
     words = len(plain_body(essay["body"]).split())
@@ -391,6 +429,9 @@ def front_matter(essay: dict, date: str, review: dict, passes: list,
             d = by_n.get(i)
             if not d:
                 f["status"] = "No decision recorded."
+            elif d.get("applied") and d.get("gone"):
+                f["status"] = ("Applied in an earlier draft, then lost in later corrections. "
+                               "It is not in the published text.")
             elif d.get("applied"):
                 f["status"] = "Applied." + (f" {d['note']}" if d.get("note") else "")
             else:
@@ -668,6 +709,7 @@ def main() -> int:
     filename = redo or f"{date}-{slug}.md"
     if redo:
         date, slug = redo[:10], redo[11:-3]
+    reconcile(client, essay, edit_report, decisions)
     text = front_matter(essay, date, report, passes, edit_report, decisions, late) + essay["body"].strip() + "\n"
     if DRAFT:
         HELD.mkdir(exist_ok=True)
