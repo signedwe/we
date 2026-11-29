@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "file": "2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w.webp",
+  "card": "2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w-card.jpg",
+  "thumb": "2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A fake 1978 mail-order catalogue spread: on the left, a man falls backward off an avocado-green throne chair; on the right, a man in a blazer kneels in prayer before a small sparking beige electrical box, with the item listed for sale in a product grid.",
+  "concept": "The move that looked like genius was a glitch, and we have been genuflecting to glitches ever since.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w",
+  "title": "The Bug and the Grandmaster: What Deep Blue's Victory in 1997 Actually Proved",
+  "post_url": "/history/2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w/",
+  "date": "2026-11-29",
+  "standalone": false,
+  "caption": "",
+  "tradition": "Oversized department-store mail-order catalogue double-page spread, circa 1978: coated paper, CMYK halftone dot grain, studio flash photography of impossible objects posed as consumer goods, cheerful lifestyle models, starburst price flashes, dotted cut-out lines, tiny inset detail photographs, sans-serif and slab-serif type mix — but every model is mid-collapse, mid-choke, or mid-spill.",
+  "prompt": "A 1978 mail-order catalogue double-page spread, coated paper with visible CMYK halftone grain, studio flash photography. The left page offers 'THE GRANDMASTER POSTURE CHAIR' — a throne-sized velour recliner in avocado green, in which a man in a turtleneck is frozen mid-fall backward, feet in the air, one slipper flying. A starburst reads 'AS SEEN ON MOVE 44'. The right page offers 'THE GLITCH — ASSORTED SIZES' in a grid of six identical photographs of a small beige electrical box emitting one modest spark; a lifestyle model in a blazer kneels before it with hands pressed together in prayer. Inset detail photos show the spark at three magnifications. Dotted scissors cut-out lines surround the praying figure. Price flash: 'WISDOM FROM £0.00'. No other text. Pale cream background, harsh flash shadows, faint coffee ring on bottom-left corner.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/history/2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w.md"
+ }
+]
