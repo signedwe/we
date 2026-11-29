@@ -88,6 +88,15 @@ review:
       finding: "The URL returned an error on fetch. Several claims are attributed solely to this source (positions per second range, evaluation function details). These are supported by other sources (Wikipedia, IBM history page) but the primary citation cannot be verified from the listed URL as given."
       action: "Verify that the DOI (10.1016/S0004-3702(01)00129-1) resolves and that the specific figures cited match the paper. Add backup citations from Wikipedia or IBM history page."
       status: "Cut or corrected after the last review pass, as the reviewer asked; not reviewed again."
+artwork:
+  file: "2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w.webp"
+  card: "2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w-card.jpg"
+  thumb: "2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w-thumb.webp"
+  width: 1536
+  height: 1024
+  alt: "A fake 1978 mail-order catalogue spread: on the left, a man falls backward off an avocado-green throne chair; on the right, a man in a blazer kneels in prayer before a small sparking beige electrical box, with the item listed for sale in a product grid."
+  concept: "The move that looked like genius was a glitch, and we have been genuflecting to glitches ever since."
+  model: "gpt-image-2.6-sunburst"
 ---
 
 "In brisk and brutal fashion," reported the *New York Times* on 11 May 1997, "the IBM computer Deep Blue unseated humanity, at least temporarily, as the finest chess playing entity on the planet."<sup id="fnref1"><a href="#fn1">1</a></sup> The match had ended nineteen moves into Game 6, at the Equitable Center in midtown Manhattan, when Garry Kasparov pushed back his chair and walked away. Deep Blue had won three and a half points to two and a half over six games, becoming the first computer to defeat a reigning world chess champion under standard tournament conditions.<sup id="fnref2"><a href="#fn2">2</a></sup> *Newsweek* had declared the encounter "The Brain's Last Stand."<sup id="fnref3"><a href="#fn3">3</a></sup> The only person in the room who did not seem persuaded was the man who had just lost.
