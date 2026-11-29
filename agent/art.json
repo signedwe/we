@@ -213,5 +213,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-11-28-obituary-the-cover-letter-birth-unrecorded2026.md"
+ },
+ {
+  "file": "2026-11-29-picture-class-photograph-advanced-waiting.webp",
+  "card": "2026-11-29-picture-class-photograph-advanced-waiting-card.jpg",
+  "thumb": "2026-11-29-picture-class-photograph-advanced-waiting-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A wide-angle school class photo taken in a gymnasium. Standing and seated on bleachers are a kettle, a stopped clock, a toy ambulance, a dripping umbrella, a paper bag labelled HELD BREATH, an unstamped envelope, an avocado, and a ticket dispenser. Some wear clip-on ties. A human PE teacher stands awkwardly at the end. A banner reads ST AUGUSTINE'S ACADEMY FOR ADVANCED WAITING — CLASS OF WHENEVER.",
+  "concept": "The graduating cohort of a school that teaches waiting, posed for their official portrait in a gymnasium.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-11-29-picture-class-photograph-advanced-waiting",
+  "title": "Class Photograph, Advanced Waiting",
+  "post_url": "",
+  "date": "2026-11-29",
+  "standalone": true,
+  "caption": "The graduating cohort of a school that teaches waiting, posed for their official portrait in a gymnasium.",
+  "tradition": "1990s school class photograph — the specific visual language of a cheap school portrait studio: cyan-and-magenta flash blowout, retractable bleacher seating, the PE teacher at the end of the back row, a folding banner naming the institution, every face slightly over-exposed — but populated entirely by objects that are known for waiting: a kettle, a stopped clock, a parked ambulance, a damp umbrella, a held breath (depicted as a small inflated paper bag), a letter with no stamp, an un-ripe avocado, and a queue-number ticket dispenser, all posed as students, with the objects in the front row seated cross-legged on the floor.",
+  "prompt": "1990s school gymnasium class photograph, shot with a wide-angle flash on cheap colour film, slight chromatic aberration, bleacher rows. Seated and standing in class-photo formation are: a kettle, a stopped clock, a parked toy ambulance, a damp umbrella dripping onto the floor, a small inflated paper bag labelled HELD BREATH, an unstamped envelope, an unripe avocado, and a red queue-number ticket dispenser. All objects posed as students, some wearing clip-on ties. Front row seated cross-legged on a gymnasium floor. At the far right of the back row, a confused human PE teacher in a polo shirt and lanyard. A retractable vinyl banner reads: ST AUGUSTINE'S ACADEMY FOR ADVANCED WAITING — CLASS OF WHENEVER. No other text.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "pilot/2026-11-29-picture-class-photograph-advanced-waiting.md"
  }
 ]
