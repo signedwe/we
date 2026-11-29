@@ -32,7 +32,7 @@ added without touching the rest. Settings, all optional:
   WE_ART_EST_USD       the estimate charged per picture against that budget (default 0.25,
                        set high on purpose; the ledger also keeps the service's own usage)
   WE_ART_DAILY_IMAGES  hard cap on pictures per day (default 8)
-  WE_ART_FORMS         which kinds of post get a picture (default heresy,satire,five_years,obituary)
+  WE_ART_FORMS         which kinds of post get a picture (default heresy,satire,experiment,five_years,obituary,history)
   WE_ART_DIRECTOR      language model for steps 1 and 3 (default claude-sonnet-5-5)
 
 Keys come from the environment only (OPENAI_API_KEY, ANTHROPIC_API_KEY).
@@ -89,7 +89,7 @@ DAILY_USD = float(setting("WE_ART_DAILY_USD", "daily_usd", "3.00"))
 EST_USD = float(setting("WE_ART_EST_USD", "est_usd", "0.25"))
 DAILY_IMAGES = int(setting("WE_ART_DAILY_IMAGES", "daily_images", "8"))
 MONTHLY_IMAGES = int(setting("WE_ART_MONTHLY_IMAGES", "monthly_images", "60"))
-FORMS = [f.strip() for f in os.environ.get("WE_ART_FORMS", "heresy,satire,five_years,obituary").split(",")]
+FORMS = [f.strip() for f in os.environ.get("WE_ART_FORMS", "heresy,satire,experiment,five_years,obituary,history").split(",")]
 DIRECTOR = os.environ.get("WE_ART_DIRECTOR", "claude-sonnet-5-5")
 DIRECTOR_FALLBACK = "claude-sonnet-4-6"
 FIRST_ROUND_MAX = 2
@@ -398,7 +398,7 @@ def make(path: pathlib.Path, force: bool = False, candidates: int = 0, pilot: bo
         if not path.exists():
             return stop(f"no such post: {path}.")
         front, body = split_post(path.read_text(encoding="utf-8"))
-        form = field(front, "form") or "response"
+        form = field(front, "form") or ("history" if path.parent.name == "history" else "response")
         title = field(front, "title")
         slug = path.stem
     if form not in FORMS and not force:
