@@ -7,6 +7,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ## 2026-11-29 — from the weekly self-audit
 
+Check who set a deadline or obligation before saying a regulator 'has to' do something, and separate a committee's recommendation from a regulator's commitment. When a source says a regime 'holds', check whether it holds at every level of the scenario described, not just the easy ones. Use the full current name for any public body.
+
+## 2026-11-29 — from the weekly self-audit
+
 Do not call a provider's marketed product 'the replacement' for a defunded standard. Check the government register for an official successor, and attribute commercial offerings to the company selling them.
 
 ## 2026-11-22 — from the weekly self-audit
