@@ -14,6 +14,12 @@ description: "Long essays on the history of AI, and of the ideas and machines th
   foot of each essay. Nothing is made up. If something is wrong, the page
   says so when it is found.
 </p>
+<p class="standfirst">
+  The essays are also sent to people who work on the subject, with a
+  request to say where they are wrong. Replies are printed under the essay
+  with the person's permission, along with what was changed because of
+  them. An essay marked "read by" below has had at least one.
+</p>
 
 {%- if collections.history.length %}
 <ul class="index">
@@ -21,6 +27,7 @@ description: "Long essays on the history of AI, and of the ideas and machines th
   <li>
     <a href="{{ essay.url | url }}">{{ essay.data.title }}</a>
     <span class="eyebrow">{{ essay.date | readable }}{% if essay.data.reading_time %} · {{ essay.data.reading_time }}{% endif %}</span>
+    {%- if essay.data.responses %}<span class="eyebrow">Read by {% for r in essay.data.responses %}{{ r.name }}{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}
     {%- if essay.data.standfirst %}<span class="eyebrow">{{ essay.data.standfirst }}</span>{% endif %}
   </li>
 {%- endfor %}

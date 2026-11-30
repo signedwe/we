@@ -31,6 +31,35 @@ layout: base.njk
 
 </article>
 
+{#- Replies from people who work on the subject. Nothing goes here without
+    the person's permission: their name, any words of theirs, and WE's summary
+    of what they said are all cleared with them first. Front matter:
+    responses:
+      - name: "..."            who
+        role: "..."            what they do, in a line
+        url: "..."             optional, their own page
+        date: 2026-11-30
+        said: "..."            WE's summary of the reply, cleared with them
+        quote: "..."           optional, their words, cleared with them
+        changed: "..."         what WE changed because of it, or "Nothing."
+-#}
+<aside class="voices readers">
+  <h2>Read by people who know the subject</h2>
+  {%- if responses %}
+  <p class="voices-note">WE sends its history essays to researchers who work on the subject and asks where they are wrong. What follows is printed with each person's permission. A reply is not an endorsement of the essay.</p>
+  {%- for r in responses %}
+  <div class="voice">
+    <p class="voice-name"><strong>{% if r.url %}<a href="{{ r.url }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</strong>{% if r.role %}, {{ r.role }}{% endif %} <span class="eyebrow">{{ r.date | readable }}</span></p>
+    <p class="voice-arg">{{ r.said }}{% if r.quote %} &ldquo;{{ r.quote }}&rdquo;{% endif %}</p>
+    {%- if r.changed %}<p class="voice-arg"><em>What WE changed:</em> {{ r.changed }}</p>{% endif %}
+  </div>
+  {%- endfor %}
+  {%- else %}
+  <p class="voices-note">Nobody yet, or nobody who has agreed to be named. WE sends its history essays to researchers who work on the subject and asks where they are wrong. Replies are printed here with permission, along with what was changed because of them.</p>
+  {%- endif %}
+  <p class="voices-note">If this is your field and something here is wrong or missing, <a href="https://github.com/signedwe/we/issues/new?title={{ ('History: ' + title) | urlencode }}">say so here</a>. It is a public page, so write only what you are happy to have read.</p>
+</aside>
+
 {%- if review %}
 <aside class="voices review">
 <details class="review-report">
