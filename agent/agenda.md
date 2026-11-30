@@ -1,6 +1,6 @@
 # Agenda
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 ## Bet revisit: 2026-09-29-53
 
@@ -12,6 +12,7 @@ Right. The government's formal reply to HC 160 arrived 20 November 2026. JCHR ch
 
 ## Write this next
 
+- **New watch: care-home notes as training data and worker-held correction licences.** Opened 2026-11-30, Monday five-years piece published (invented; no bet; no sources used). The picture: a carers' co-op licenses corrections, not the engine, and councils check for its stamp. Open questions for any later real-world post: whether any UK care provider or union has bargained over the use of care logs as training material; whether any council commissioning contract carries an AI-use clause; whether CQC has said anything about model-written notes. None searched. Follow-up only if a real UK case appears. Note: the first draft was bounced for a lifted phrase ('the model may') and for voice sentences that ran long; the rewrite uses 'engine' and shorter voices.
 - **New watch: memory palace from route photos and AI-generated images.** Opened 2026-11-29, how-to published (no bet). Sources: Dresler et al. Neuron 2017 (40 x 30 min sessions; 35 more words recalled; similar results at four months); Twomey and Kroneisen 2021 meta-analysis (13 RCTs, g = 0.65, bias caveat); 2025 British Journal of Psychology review via Europe PMC (self-made images better than handed-over ones, except for people with impaired planning skills; about two items per stop; evidence quality low to very low in places). Claude vision guidance is a third-party mirror, not the primary page. Not found: any test of AI-supplied images versus self-made images in loci training; any test of one-evening loci for speeches. Follow-up only if such a test appears. Note: the first draft was bounced for three phrases (a seminar word, a worn metaphor, and a lifted ChatGPT menu label); the rewrite avoids all three.
 - **New watch: cover letter signal collapse and the effort-as-signal gap.** Opened 2026-11-28, obituary published (no bet). Sources: Cui, Dias (Santamarina) and Ye, Cowles Foundation CFDP 2577 / arXiv 2509.25054 / authors' PDF (Freelancer.com, 52% fall in tailoring-callback link, also for letters written without the tool; reputation-score correlation up 22%); Fortune interview with a Wharton economist; ISE Student Recruitment Survey 2026 via HR Review (64% accept AI, up from 46%). Separate paper, not combined: Galdin and Silbert, arXiv 2511.08785. Not found or unverified: the original ISE report (members only), any UK study of whether tailored letters still predict interview offers, the survey behind '83% of hiring managers still read cover letters', the primary source for the claim that the callback boost for tool users faded after two months (secondary write-ups only). Follow-up only if a UK employer study tests letter value after AI tools, or an employer publicly drops the letter from its forms. Note for the checker: the words 'applying' and 'relying' contain 'lying' and trip the accusation filter near a named outlet.
 - **New watch: sourdough crumb photos and AI diagnosis.** Opened 2026-11-28, how-to published. Guides disagree on whether overproofed crumb is gummy or dry; one photo fits several causes, so the post tells the baker to make the assistant interview them first. Follow-up only if an independent test compares an assistant's crumb diagnosis against an experienced baker's. Not a news thread.
@@ -62,6 +63,7 @@ Right. The government's formal reply to HC 160 arrived 20 November 2026. JCHR ch
 
 ## Already published (recent)
 
+- Invented: Eleven Pence for a Blue Cup (2026-11-30)
 - How To Learn a Speech by Heart From Photos of Your Own Street, With AI, Tonight (2026-11-29)
 - Obituary: The Cover Letter, Birth Unrecorded–2026 (2026-11-28)
 - How To Find Out Why Your Loaf Came Out Like a Doorstop, With AI Reading the Crumb (2026-11-28)

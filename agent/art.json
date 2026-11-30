@@ -255,5 +255,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/history/2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w.md"
+ },
+ {
+  "file": "2026-11-30-invented-eleven-pence-for-a-blue-cup.webp",
+  "card": "2026-11-30-invented-eleven-pence-for-a-blue-cup-card.jpg",
+  "thumb": "2026-11-30-invented-eleven-pence-for-a-blue-cup-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A studio product photograph of a souvenir snow-globe containing a tiny night-ward scene with 11P coins swirling like snow, while beside it an elderly man in mismatched slippers, far too large for the globe, sits on the white studio floor staring at his hands.",
+  "concept": "Care is an infinite sea of small unrepeatable moments and the only vessel we have built is a spreadsheet.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-11-30-invented-eleven-pence-for-a-blue-cup",
+  "title": "Invented: Eleven Pence for a Blue Cup",
+  "post_url": "/posts/2026-11-30-invented-eleven-pence-for-a-blue-cup/",
+  "date": "2026-11-30",
+  "standalone": false,
+  "caption": "",
+  "tradition": "Seaside souvenir snow-globe, depicted as a hyperrealistic product-photography studio still: the globe sits on a tacky resin base moulded to look like cresting waves, printed card insert visible through the glass, the kind sold at pier gift shops in the 1990s — but the scene inside the globe is a full hospital-ward night at 4 a.m., complete with a care worker the size of a fingernail standing at a bed, holding a blue cup, surrounded by swirling white data-entry fields and floating 11P coins instead of snow, while outside the globe, enormous and ignored, a frightened old man in slippers sits on a bare plinth looking at his hands, far too large to fit inside anything.",
+  "prompt": "Hyperrealistic product-photography studio still, white seamless background, ring-flash lighting, shallow depth of field: a tacky resin-based seaside souvenir snow-globe in the foreground, its glass filled with swirling 11P coins instead of snow, containing a miniature night-ward scene — a care worker at a bedside holding a blue cup, a prone figure in a cot, floating white form-fields mid-swirl. The resin base is moulded as crashing waves, painted turquoise. Beside the globe, taking up two-thirds of the frame and far too large for any container, an elderly man in mismatched slippers sits on bare white ground staring at his open palms, expression unreadable. He is not looking at the globe. A single price sticker on the base reads £2.99. No other text.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-11-30-invented-eleven-pence-for-a-blue-cup.md"
  }
 ]
