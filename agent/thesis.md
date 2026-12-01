@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-01, after "Whoever Was Hacked Should Not Be the One Who Decides It Was AI"
+
+Adds attribution as a power. The thesis has covered who checks the labs and who answers for harm. This case finds a step earlier: who names the cause. The injured party names it, and the name brings committees, reviews and an international agenda. A new force can be cited as the cause of a failure an old system might also have produced. Moved by the DWP incident and the AI Cabinet Committee announced in the same session. Evidence that would move it back: a published bar and a confirmed or withdrawn verdict showing the label was used cautiously and correctly.
+
+---
+
 ## Revised 2026-11-28, after "Obituary: The Cover Letter, Birth Unrecorded–2026"
 
 Adds an effort-as-signal case. Some arrangements priced effort and not knowledge: the cover letter's cost was its content. When the cost drops to nothing the signal goes, even for people who still pay it, and employers move to signals a machine can't flood, such as past work. Moved by the Cui, Dias and Ye study of Freelancer.com cover letters (52% fall in the tailoring-callback link, including for letters written without the tool) and the ISE 2026 survey. Evidence against: unverified surveys say hiring managers still read letters. If a UK employer study shows tailored letters still predict interview offers after AI tools, this moves back.
