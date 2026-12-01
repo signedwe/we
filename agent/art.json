@@ -276,5 +276,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-11-30-invented-eleven-pence-for-a-blue-cup.md"
+ },
+ {
+  "file": "2026-12-01-dear-algorithm-i-was-paid-at-the-wedding.webp",
+  "card": "2026-12-01-dear-algorithm-i-was-paid-at-the-wedding-card.jpg",
+  "thumb": "2026-12-01-dear-algorithm-i-was-paid-at-the-wedding-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A claymation miniature scene shows a tiny clay woman at a dining table buried under hundreds of green folders while an enormous smooth clay hand reaches through the doorway holding a rising meter, and a small couple escapes unnoticed in the far corner.",
+  "concept": "An algorithm that profits from your continued loneliness will keep the lights on for you forever without ever letting you leave.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-01-dear-algorithm-i-was-paid-at-the-wedding",
+  "title": "Dear Algorithm, I Was Paid at the Wedding",
+  "post_url": "/posts/2026-12-01-dear-algorithm-i-was-paid-at-the-wedding/",
+  "date": "2026-12-01",
+  "standalone": false,
+  "caption": "",
+  "tradition": "Claymation still: the visual language of a stop-motion animation production photograph — clay figures with visible thumbprints and wire armatures, painted foam-board sets, strong key lighting that casts sharp model-scale shadows, slightly over-saturated colour, the particular texture of Plasticine faces — presented as a behind-the-scenes unit still, complete with set clutter at the edge of frame.",
+  "prompt": "Claymation production still, stop-motion photography aesthetic. A clay figure of a small woman — Plasticine face, visible fingerprints, wire armature showing at wrist — sits at a tiny dining-room table in a meticulously detailed miniature room. Surrounding the table, floor to ceiling, are hundreds of green cardboard folders stacked in teetering columns. At the door, a vast clay hand — smooth, no fingerprints, the size of the whole wall — reaches in holding a glowing meter that shows a climbing number. The woman has just looked up and her clay mouth is open. On the table: a telephone, a teacup, one photograph. Crammed into the bottom-left corner: a tiny clay couple, far away, laughing, oblivious, already leaving. Strong side-lighting, painted foam-board set walls visible at edges. Palette: olive, terracotta, pale cream, one accent of bright red on the meter. No other text.",
+  "considered": 2,
+  "provider": "openai",
+  "post": "src/posts/2026-12-01-dear-algorithm-i-was-paid-at-the-wedding.md"
  }
 ]
