@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-02, after "Britain Can Refuse Any One Data Centre. Nobody Can Say Enough."
+
+Adds the unit of decision to the accountability pattern. Earlier cases found accountability scattered, hollowed or performed. This one finds a decision with no owner because every tool the state has judges one project, while the total has only a stated minimum (6GW by 2030) and no ceiling. A petition buys a reply, not a vote. The grid queue is the nearest thing to a ceiling and it sorts by readiness, not by public choice. Moved by the 23 November reply to petition 783905 and the draft policy's 100MW line.
+
+---
+
 ## Revised 2026-12-01, after "Whoever Was Hacked Should Not Be the One Who Decides It Was AI"
 
 Adds attribution as a power. The thesis has covered who checks the labs and who answers for harm. This case finds a step earlier: who names the cause. The injured party names it, and the name brings committees, reviews and an international agenda. A new force can be cited as the cause of a failure an old system might also have produced. Moved by the DWP incident and the AI Cabinet Committee announced in the same session. Evidence that would move it back: a published bar and a confirmed or withdrawn verdict showing the label was used cautiously and correctly.
