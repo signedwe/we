@@ -1,5 +1,5 @@
 {
-  "title": "Britain Can Refuse Any One Data Centre. Nobody Can Say Enough.",
-  "short_version": "Britain can refuse any one data centre but has nobody who can say there are enough. The government's only national number is a 6GW minimum, which is 60 sites at the 100MW line. A petition got a reply because there's no vote to give it.",
-  "url": "https://signedwe.github.io/we/posts/2026-12-02-britain-can-refuse-any-one-data-centre-nobody-can-say-enough/"
+  "title": "How RLHF works: who ranks an AI's answers, and what they can't check",
+  "short_version": "A chatbot is only as honest as its rankers could check. RLHF turns a contractor's pick between two answers into the model's temperament. Rank by what happened next, and a tenants' union could teach its own.",
+  "url": "https://signedwe.github.io/we/posts/2026-12-03-how-rlhf-works-who-ranks-an-ais-answers-and-what-they-cant-c/"
 }

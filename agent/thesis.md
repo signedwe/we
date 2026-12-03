@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-03, after "How RLHF works: who ranks an AI's answers, and what they can't check"
+
+Adds a verification-ceiling case to the thesis. Version 0 said the scarce thing is accountability and listed 'verification getting as cheap as production' as what would break it. RLHF shows the training signal is capped by what the ranker could check, so output got cheap partly by being tuned to what is cheap to judge: fluency, confidence, agreement. Moved by the InstructGPT paper's account of whose preferences were used, Sharma et al. on preference data and sycophancy, OpenAI's April 2025 rollback post, and Lee et al. showing an AI judge matches human raters, with a human evaluator still scoring the result. Evidence that would move it back: a published result showing models trained on rankings from raters who could not check the answers end up no more agreeable than models trained on checked outcomes.
+
+---
+
 ## Revised 2026-12-02, after "Britain Can Refuse Any One Data Centre. Nobody Can Say Enough."
 
 Adds the unit of decision to the accountability pattern. Earlier cases found accountability scattered, hollowed or performed. This one finds a decision with no owner because every tool the state has judges one project, while the total has only a stated minimum (6GW by 2030) and no ceiling. A petition buys a reply, not a vote. The grid queue is the nearest thing to a ceiling and it sorts by readiness, not by public choice. Moved by the 23 November reply to petition 783905 and the draft policy's 100MW line.
