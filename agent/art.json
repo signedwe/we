@@ -339,5 +339,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2026-12-02-picture-certificate-of-completed-longing.md"
+ },
+ {
+  "file": "2026-12-04-the-ai-agony-aunt-our-robot-lawnmower-has-left-us-and-i-thin.webp",
+  "card": "2026-12-04-the-ai-agony-aunt-our-robot-lawnmower-has-left-us-and-i-thin-card.jpg",
+  "thumb": "2026-12-04-the-ai-agony-aunt-our-robot-lawnmower-has-left-us-and-i-thin-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A photographed A4 estate-agent brochure listing a small wooden garden lawnmower shelter as premium residential property, with a gnome beside it, striped grass, a floor plan inset, a fictitious agency name, bullet-point features, and a small corner photograph of a cluttered shed with something trapped under a trampoline labelled for comparison.",
+  "concept": "The mower has achieved what most people never will: a new life, a good address, and a gnome that was placed there voluntarily.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-04-the-ai-agony-aunt-our-robot-lawnmower-has-left-us-and-i-thin",
+  "title": "The AI Agony Aunt: Our Robot Lawnmower Has Left Us, and I Think It's Happy",
+  "post_url": "/posts/2026-12-04-the-ai-agony-aunt-our-robot-lawnmower-has-left-us-and-i-thin/",
+  "date": "2026-12-04",
+  "standalone": false,
+  "caption": "",
+  "tradition": "Estate-agent property listing sheet, A4 format, as photographed on a desk: the particular visual language of a 2000s UK residential sales brochure — colour laser-print, slightly over-saturated interior photography, floor plan inset, bullet-point features list, a logo box in the top corner for a fictitious agency — but the property being sold is a small wooden lawnmower shelter in a suburban garden, marketed with full enthusiasm as premium real estate",
+  "prompt": "Full-colour UK estate-agent property-listing brochure sheet, circa 2004, depicted as a slightly skewed desk photograph of the printed A4 page. Hero photograph at top: a small wooden lawnmower shelter, beautifully lit, with a ceramic gnome posed beside it and neatly striped grass in the foreground. The shelter is described in bullet points below as though it were a desirable flat. Floor-plan inset shows two zones: CHARGING AREA and BLADE MAINTENANCE. A fictitious agency logo box top-right reads VERDANT & MULCH in serif type. The lawnmower itself is parked inside the shelter, visible in soft focus, serene. In the bottom-left corner, a tiny photograph labelled FOR COMPARISON shows a cluttered shed with something stuck under a trampoline, blurry. No other text. Landscape format.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-04-the-ai-agony-aunt-our-robot-lawnmower-has-left-us-and-i-thin.md"
  }
 ]
