@@ -492,5 +492,53 @@
    },
    "total_tokens": 1310
   }
+ },
+ {
+  "date": "2026-12-05",
+  "at": "2026-12-05T01:57:34+00:00",
+  "post": "2026-12-05-obituary-the-minute-taker-time-out-of-mind",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 166,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 166
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1298
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "at": "2026-12-05T01:58:42+00:00",
+  "post": "2026-12-05-picture-public-information-poster-in-the-event-of-irony-fa",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 212,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 212
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1344
+  }
  }
 ]

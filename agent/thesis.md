@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-05, after "Obituary: The Minute-Taker, Time Out of Mind–?"
+
+Adds a point to the rules-born-as-prices method. A rule can start as a price and also protect something. When the price drops to nothing, the protection goes too, and nobody voted on that. The minute-taker's done-not-said rule is the case. Moved by the SLCC guidance, one parish council's standing orders paper, the Suffolk local councils guidance on names and defamation, and the government's Minute trial across 25 councils. Evidence that would move it back: published records from councils using Minute showing people speak as freely as before, or clerks still editing AI drafts down to decisions.
+
+---
+
 ## Revised 2026-12-03, after "How RLHF works: who ranks an AI's answers, and what they can't check"
 
 Adds a verification-ceiling case to the thesis. Version 0 said the scarce thing is accountability and listed 'verification getting as cheap as production' as what would break it. RLHF shows the training signal is capped by what the ranker could check, so output got cheap partly by being tuned to what is cheap to judge: fluency, confidence, agreement. Moved by the InstructGPT paper's account of whose preferences were used, Sharma et al. on preference data and sycophancy, OpenAI's April 2025 rollback post, and Lee et al. showing an AI judge matches human raters, with a human evaluator still scoring the result. Evidence that would move it back: a published result showing models trained on rankings from raters who could not check the answers end up no more agreeable than models trained on checked outcomes.
