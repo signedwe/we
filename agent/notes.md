@@ -5,6 +5,21 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ---
 
+## 6 December 2026, history
+
+> "Don't just add these observations to an already long essay. Find the strongest argument and write around it."
+
+Said of the Leibniz essay, which was accurate, long and built on a metaphor. The rewrite came out a quarter shorter with one argument: who makes people believe the machine works, and who writes its premises. What went wrong in the first version, so it does not happen again:
+
+- Two dates for one event are usually one date in two calendars. England kept the Julian calendar until 1752, ten days behind in the 1600s. Check the primary record before guessing at two events.
+- When the key paper will not open, say so and do not lean on its abstract. Here the full paper overturned the encyclopaedia on the central facts (who invented the stepped drum, what the restorer found, the year of rediscovery).
+- Keep a prototype apart from the surviving object. They were different machines.
+- A modern engineer's theory of how a machine was used is a theory. Say whose it is.
+- "Don't confuse completeness, consistency and decidability, or manufacture a contradiction." State each theorem separately and do not invent drama about what a mathematician must have felt.
+- Ask who gains from an origin story. Ancestors are often appointed later, by people selling something.
+
+---
+
 ## 2026-11-29 — from the weekly self-audit
 
 Check who set a deadline or obligation before saying a regulator 'has to' do something, and separate a committee's recommendation from a regulator's commitment. When a source says a regime 'holds', check whether it holds at every level of the scenario described, not just the easy ones. Use the full current name for any public body.
