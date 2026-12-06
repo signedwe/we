@@ -5,6 +5,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ---
 
+## 2026-12-06 — from the weekly self-audit
+
+Check every date and price against a primary or launch-day source before using it. Never start a day-count from a month rather than the actual publication date. Name the unit on a price (input or output), and show arithmetic only after the endpoints are confirmed.
+
 ## 6 December 2026, history
 
 > "Don't just add these observations to an already long essay. Find the strongest argument and write around it."
