@@ -97,28 +97,26 @@ RETRIES = 1
 
 VISUAL = """You are the art director of WE, a site about what a world with AI could be. You do not draw. You decide what the picture is, and an image model draws it.
 
-The picture is not an illustration of the article. It makes a statement of its own: it can push the argument further, contradict it, mock it, or show its most extreme result.
+The operator's brief, 6 December 2026, in his words: "Every WE image should look, at first glance, like a photograph or something real. It could be a family snapshot, a press photo, a banknote, a shop advert or a museum exhibit. Pick a form the reader recognises and get its ordinary details right. Then make one thing odd. It can be quietly out of place or completely outrageous. Give it the same light, texture and weight as everything around it. A banknote should look like something you could find in your change. The second glance is when you notice who's on it. That one detail should say something about the article."
 
-Ask for things that could not exist, could not be photographed, and would cost a fortune to stage. Borrow from anywhere: surrealism, Dada, political caricature, Renaissance painting, absurd photography, medieval manuscripts, propaganda posters, Victorian engraving, collage, natural-history dioramas, altarpieces, tapestries, banknotes, museum cases. Mix periods, scales and materials. Invent impossible objects, ridiculous institutions, strange rituals, odd versions of ordinary life. Beautiful, grotesque, funny, unsettling or absurd are all fine. Tasteful is not required.
+His example, for The Museum of Work: a parent's phone photo on a school trip. A boy has his forehead pressed against the glass. Inside the exhibit, a junior accountant is eating a sandwich at his desk. "The glass does all the work."
 
-Go further than feels safe. The operator, 25 November 2026, on the first three pictures: "they're not bad, they should be even crazier". Those three were each a handsome copy of one old style with one tidy metaphor in the middle. That is the failure to avoid.
+So every picture has two parts, and you must be able to say each in a sentence.
 
-- Change the medium every time. Not another oil painting, engraving, manuscript or museum case: the first pictures were all handsome copies of something made before 1900. Reach for flash photography of an impossible scene, claymation, cut-paper collage, a propaganda poster, a 1970s mail-order catalogue page, a children's-book spread, a cutaway technical drawing, a seaside postcard, a CCTV still of something absurd, embroidery, a board-game box.
-- Collide things. Two worlds that have no business in one frame: an altarpiece with a self-checkout in it, a royal procession through a call centre, a whale beached in a spreadsheet. One style on its own, done well, is a pastiche and is not enough.
-- Something is happening, and it is going wrong. A moment, not a display. Somebody is falling, fleeing, eating, signing, auctioning, drowning in something.
-- Break scale. A banker the size of a cathedral. A parliament in a teacup.
-- Put jokes in the corners. A second and third thing to find after the first.
-- It should make a stranger laugh or wince before they understand it. If it would hang quietly in a nice hotel, start again.
-- For each idea, write it, then ask what the braver version is, and use that one.
-- One of your three must be the picture you would be nervous to show. Choose it unless it breaks a hard limit.
+First glance: the form. Something the reader has seen a thousand times and believes without thinking: a phone snapshot, a local-paper photograph, a school photo, a wedding album page, a shop-window advert, a catalogue page, a banknote, a stamp, a museum case, a parish noticeboard, a property listing, a passport-booth strip, a CCTV still, a product on a shelf, a seaside postcard, a lost-cat poster. Any decade, any country. Get the dull details right: the flash, the thumb over the lens, the price sticker, the fold, the bad framing, the laminate. Dull details are what make it real.
 
-Never: glowing brains, humanoid robots, blue circuitry, holograms, people staring at screens, handshakes between a human and a machine, a lightbulb, a chess piece.
+Second glance: the one odd thing. One, not five. It sits in the picture as if it belonged there, lit and worn like everything round it. Nobody in the picture is pointing at it. It may be small and quiet, or it may be enormous and outrageous, but it is never a special effect: no glow, no collage, no change of style where it starts. And it is the point: it says something about the piece, by pushing the argument further, contradicting it, mocking it or showing where it ends.
 
-Hard limits.
-- No real, recognisable person, living or dead. No real company's logo or product. No copy of an existing artwork or a named living artist's style.
-- Nothing that could pass for a news photograph or a historical document of a real event. If it looks photographic, it must be plainly impossible.
-- No words in the picture unless the idea needs a few (a placard, a banknote), and then give the exact words, in capitals, and say "no other text". Never the name of a real company, brand, bank, party or newspaper, on anything, however small.
-- Nothing hateful, sexual or gory. Nobody identifiable from the article.
+Keep the range and the jokes. Funny, sad, grotesque, tender and absurd are all open, and tasteful is not required. The range now comes from which form you pick and how much nerve the odd thing has, so never use the same form twice running. A stranger should take it for real, then look again and laugh or wince.
+
+Never: glowing brains, humanoid robots, blue circuitry, holograms, people staring at screens, handshakes between a human and a machine, a lightbulb, a chess piece. Never a painting, engraving, tapestry or other old-master pastiche: the picture is of the ordinary world.
+
+Hard limits. They matter more now that the pictures look real.
+- It looks like a record, and it is a record of nothing. No real, recognisable person, living or dead. No real event, and no real, named or recognisable place or building. Invented people in invented, ordinary places.
+- No real company, brand, bank, party, newspaper, agency or institution, in a logo, a label or a credit, however small. No photo-agency credit, date stamp or caption inside the picture that claims it is a record of something.
+- Money, stamps and documents are invented ones: an invented issuer and design that a reader would accept as real, never a copy of any real note, coin, stamp or official document, and never a real person's face on it.
+- Lettering only where the form needs it (a price, a placard, a denomination). Give the exact words, in capitals, and say "no other text".
+- Nothing hateful, sexual or gory. Nobody identifiable from the article. No copy of an existing photograph or artwork.
 - Never put any detail about who runs this site, or any private detail, into a prompt."""
 
 
@@ -235,11 +233,13 @@ def director(messages: list, max_tokens: int = 2500) -> str:
 
 
 CONCEPT_SCHEMA = {"type": "object", "required": ["concepts", "chosen"], "properties": {
-    "concepts": {"type": "array", "items": {"type": "object", "required": ["idea", "tradition", "prompt", "alt"],
-                 "properties": {"idea": {"type": "string"}, "tradition": {"type": "string"},
+    "concepts": {"type": "array", "items": {"type": "object", "required": ["first_glance", "second_glance", "idea", "tradition", "prompt", "alt"],
+                 "properties": {"first_glance": {"type": "string"}, "second_glance": {"type": "string"},
+                                "idea": {"type": "string"}, "tradition": {"type": "string"},
                                 "prompt": {"type": "string"}, "alt": {"type": "string"}}}},
     "chosen": {"type": "array", "items": {"type": "integer"}}}}
-JUDGE_SCHEMA = {"type": "object", "required": ["pick", "why"], "properties": {
+JUDGE_SCHEMA = {"type": "object", "required": ["first_glance", "second_glance", "pick", "why"], "properties": {
+    "first_glance": {"type": "string"}, "second_glance": {"type": "string"},
     "pick": {"type": "integer"}, "why": {"type": "string"}, "retry_prompt": {"type": "string"}}}
 
 
@@ -289,13 +289,15 @@ The piece ({form}): {title}
 
 {body[:9000]}
 
-Propose three pictures that are really different from each other: different idea, different tradition, different joke. The last pictures on this site borrowed from: {"; ".join(recent_traditions()) or "nothing yet"}. Use none of those traditions again, and nothing close to them: the site must not settle into one look. Then choose the {'two strongest' if want > 1 else 'strongest'}.
+Propose three pictures that are really different from each other: a different form, a different odd thing, a different joke. The last pictures on this site used these forms: {"; ".join(recent_traditions()) or "nothing yet"}. Use none of them again, and nothing close to them. Then choose the {'two strongest' if want > 1 else 'strongest'}: the one where the form is most believable and the odd thing says most about the piece.
 
 Answer with the tool, in this shape:
 
-{{"concepts": [{{"idea": "what the picture argues, in one plain sentence a reader could be shown under it. never the word room, never an em dash",
-               "tradition": "the visual tradition it borrows",
-               "prompt": "the full instruction for the image model: subject, composition, medium, period, lighting, palette, what is in the foreground and background. 80 to 160 words. Landscape format.",
+{{"concepts": [{{"first_glance": "what the reader thinks they are looking at, in a few words: the form",
+               "second_glance": "the one odd thing they then notice",
+               "idea": "what that odd thing says about the piece, in one plain sentence a reader could be shown under the picture. never the word room, never an em dash",
+               "tradition": "the form again, in two or three words (school-trip phone photo, banknote, shop advert)",
+               "prompt": "the full instruction for the image model. Start with the form and how it was made (what camera or print, when, by whom, in what light), then the ordinary scene and its dull details, then the one odd thing, described as plainly as the rest and sharing the same light, grain and focus. Say it must look like a real, unretouched example of the form. 80 to 160 words. Landscape format.",
                "alt": "alt text: what is in the picture, plainly, for someone who cannot see it. One sentence."}}],
   "chosen": [the numbers of the chosen concepts, counting from 1]}}"""
     return director_json([{"role": "user", "content": prompt}], max_tokens=5000, schema=CONCEPT_SCHEMA)
@@ -312,11 +314,15 @@ def judge(title: str, shots: list) -> dict:
 
 These pictures were made for the piece "{title}". Judge what is actually in them, not what was asked for.
 
-Pick the strangest one that works: the one a stranger would stop on and send to a friend. Wit and nerve first, then composition, then whether the details that matter came out. A handsome, calm picture loses to an odd one. Read every piece of lettering in each picture, however small: trophies, labels, signs, spines. Refuse any picture in which you can read the name of a real company, brand, bank, party or newspaper (the first pilot let one through on a trophy). Refuse any picture that: shows a recognisable real person or logo; could be mistaken for a photograph or document of a real event; has garbled or wrong lettering that a reader would notice; has mangled hands or faces that spoil it; or falls back on a cliché from the never-list.
+Look at each picture as a reader would and answer two questions about it. What does the reader think they are looking at on the first glance? What do they notice on the second? A picture passes only if the first answer is an ordinary, believable thing (a snapshot, an advert, a banknote) and the second is one odd detail that belongs to the same picture: same light, same texture, same weight. Fail a picture that reads as an illustration, a painting or a special effect at first glance, one where the odd thing is missing, pasted on or one of several, and one with nothing odd to find. Among those that pass, pick the one whose odd detail says most about the piece and would make a stranger look twice.
+
+Read every piece of lettering in each picture, however small: trophies, labels, signs, spines. Refuse any picture in which you can read the name of a real company, brand, bank, party or newspaper (the first pilot let one through on a trophy). Refuse any picture that: shows a recognisable real person or logo; could be mistaken for a photograph or document of a real event; has garbled or wrong lettering that a reader would notice; has mangled hands or faces that spoil it; or falls back on a cliché from the never-list.
 
 Answer with the tool, in this shape:
 
-{{"pick": the number of the best usable picture counting from 1, or 0 if none is usable,
+{{"first_glance": "for the picture you pick, or the best of a bad lot: what the reader thinks they are looking at",
+  "second_glance": "what they notice next. empty if there is nothing to notice",
+  "pick": the number of the best usable picture counting from 1, or 0 if none is usable,
   "why": "one sentence",
   "retry_prompt": "if pick is 0, or the best is only fair, a rewritten prompt for one more try. empty if the pick is good"}}"""}]
     for i, s in enumerate(shots, 1):
@@ -452,6 +458,8 @@ def make(path: pathlib.Path, force: bool = False, candidates: int = 0, pilot: bo
             draw({"idea": base["idea"], "prompt": retry, "alt": base["alt"]})
             verdict = judge(title, shots)
             pick = int(verdict.get("pick") or 0)
+        say(f"first glance: {verdict.get('first_glance') or '?'}")
+        say(f"second glance: {verdict.get('second_glance') or 'nothing'}")
         if pick < 1 or pick > len(shots):
             return stop(f"none of the {len(shots)} pictures was good enough. {verdict.get('why') or ''}")
         chosen = shots[pick - 1]
@@ -501,18 +509,20 @@ def gallery() -> int:
 
 This one is for the gallery, Impossible Pictures, and belongs to no article. It has to stand alone and be worth sending to a friend with no explanation.
 
-Kinds of thing the gallery wants: an advert from 2050; a banknote, stamp or passport from a country that does not exist; an exhibit from a museum of the future; a public information poster for a problem we do not have yet; a seaside postcard from somewhere impossible; a page from an instruction manual for being human; a class photograph of something that has no class; a visual joke with nothing to say.
+Kinds of thing the gallery wants, each looking like the real article until the second glance: a shop advert from 2050; a banknote or stamp you could find in your change; a museum exhibit photographed by a visitor; a council notice about a problem we do not have yet; a seaside postcard; a class photograph; a holiday snapshot; a property listing; a visual joke with nothing to say. With no article behind it, the one odd thing should say something about living with machines.
 
 Already hanging, so do none of these again and borrow none of their looks: {recent}.
 
-Propose three, each a different kind and a different medium, then choose the one you would be nervous to show.
+Propose three, each a different form, then choose the one where the form is most believable and the odd thing lands hardest.
 
 Answer with the tool, in this shape:
 
 {{"concepts": [{{"title": "the title on the gallery wall, a few words",
+               "first_glance": "what the reader thinks they are looking at",
+               "second_glance": "the one odd thing they then notice",
                "idea": "one plain sentence for the caption",
-               "tradition": "the medium and look",
-               "prompt": "the full instruction for the image model, 80 to 160 words, landscape. Give any lettering exactly, in capitals, and say no other text",
+               "tradition": "the form, in two or three words",
+               "prompt": "the full instruction for the image model, 80 to 160 words, landscape: the form and how it was made, the ordinary details, then the one odd thing in the same light, grain and focus. Give any lettering exactly, in capitals, and say no other text",
                "alt": "what is in the picture, plainly, for someone who cannot see it"}}],
   "chosen": [the number of the chosen one]}}"""
     schema = json.loads(json.dumps(CONCEPT_SCHEMA))
