@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "file": "2026-12-05-obituary-the-minute-taker-time-out-of-mind.webp",
+  "card": "2026-12-05-obituary-the-minute-taker-time-out-of-mind-card.jpg",
+  "thumb": "2026-12-05-obituary-the-minute-taker-time-out-of-mind-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A phone photograph of a green-painted outdoor parish noticeboard under a scratched perspex cover, holding five pinned sheets of completely blank white A4 paper, with a curl at one corner and a hanging basket just visible at the top right.",
+  "concept": "once the minute-taker's verb is gone, the official record of what happened is nothing at all.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-05-obituary-the-minute-taker-time-out-of-mind",
+  "title": "Obituary: The Minute-Taker, Time Out of Mind–?",
+  "post_url": "/posts/2026-12-05-obituary-the-minute-taker-time-out-of-mind/",
+  "date": "2026-12-05",
+  "standalone": false,
+  "caption": "",
+  "tradition": "parish noticeboard photo",
+  "prompt": "Phone snapshot, slightly off-centre, mild lens distortion, taken in flat daylight outside a village hall sometime in the mid-2010s. A standard outdoor parish council noticeboard: dark-green painted wood frame, scratched perspex cover held with a small brass hasp, four or five sheets of A4 paper pinned inside at slightly different angles, one with a corrugated curl at the corner as if it got damp once. The sheets are completely blank — no text, no headings, no agenda items, no dates, nothing. They look freshly printed, bright white, fully real. A faded strip of council-logo tape runs along the top rail; the tape is legible as a logo block but carries no readable name. Bottom edge of a hanging basket is just in frame top-right. Must look like an unretouched phone photograph. No other text. Landscape format.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-05-obituary-the-minute-taker-time-out-of-mind.md"
+ }
+]
