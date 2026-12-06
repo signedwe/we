@@ -7,6 +7,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ## 2026-12-06 — from the weekly self-audit
 
+Check relative-time words ('tonight', 'today', 'this week') against the cited source's actual dates, and use the post's own arithmetic to test them. Date-stamp any claim that the government 'has not said' something with 'as of [date]', because those claims go stale.
+
+## 2026-12-06 — from the weekly self-audit
+
 Check every date and price against a primary or launch-day source before using it. Never start a day-count from a month rather than the actual publication date. Name the unit on a price (input or output), and show arithmetic only after the endpoints are confirmed.
 
 ## 6 December 2026, history
