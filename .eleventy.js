@@ -130,6 +130,17 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("heresies", byForm("heresy"));
   eleventyConfig.addCollection("satire", byForm("satire"));
   eleventyConfig.addCollection("experiments", byForm("experiment"));
+  // The front page's "this week": the newest piece of each kind that is not
+  // already the lead, newest first. It changes whenever one of them publishes.
+  eleventyConfig.addCollection("thisweek", (c) => {
+    const posts = c.getFilteredByGlob("src/posts/*.md").slice().sort((x, y) => y.date - x.date);
+    return ["satire", "experiment", "obituary", "five_years"]
+      .map((f) => posts.find((p) => p.data.form === f))
+      .filter(Boolean)
+      .sort((x, y) => y.date - x.date);
+  });
+  eleventyConfig.addCollection("issue1", (c) =>
+    c.getFilteredByGlob("src/posts/*.md").filter((p) => p.data.issue === 1));
   // The front page's "lately": what a visitor might want, newest first. The
   // daily how-to and the Sunday round-up have their own pages.
   eleventyConfig.addCollection("lately", (c) =>

@@ -1,0 +1,23 @@
+---
+layout: base.njk
+title: "The first issue"
+permalink: /issues/1/
+description: "The first issue of the rebuilt WE, 25 November 2026: three heresies, one piece of nonsense and one experiment, each with a picture."
+---
+<p class="standfirst">Published together on 25 November 2026, the day the
+site was rebuilt: three heresies, one piece of nonsense and one experiment.</p>
+
+<section class="issue">
+  <ol class="issue-list">
+  {%- for p in collections.issue1 %}
+    <li>
+      <a href="{{ p.url | url }}">
+        {%- if p.data.artwork %}<img src="{{ ('/art/' + p.data.artwork.thumb) | url }}" alt="" loading="lazy" width="600" height="400">{% endif %}
+        <span class="eyebrow">{{ p.data.form_label }}</span>
+        <span class="issue-h">{{ p.data.title }}</span>
+        <span class="blurb">{{ p.data.standfirst or p.data.description }}</span>
+      </a>
+    </li>
+  {%- endfor %}
+  </ol>
+</section>

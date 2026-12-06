@@ -19,12 +19,11 @@ wide: true
   </div>
 </section>
 
-{%- if front.issue %}
+{%- if collections.thisweek.length %}
 <section class="issue" aria-labelledby="issue-h">
-  <p class="kicker" id="issue-h">{{ front.issue.name }}</p>
+  <p class="kicker" id="issue-h">This week</p>
   <ol class="issue-list">
-  {%- for u in front.issue.pieces %}
-    {%- set p = collections.everything | find(u) %}
+  {%- for p in collections.thisweek %}
     {%- if p %}
     <li>
       <a href="{{ p.url | url }}">
@@ -37,6 +36,7 @@ wide: true
     {%- endif %}
   {%- endfor %}
   </ol>
+  <p class="eyebrow"><a href="{{ '/issues/1/' | url }}">The first issue, 25 November 2026</a></p>
 </section>
 {%- endif %}
 
