@@ -540,5 +540,29 @@
    },
    "total_tokens": 1344
   }
+ },
+ {
+  "date": "2026-12-06",
+  "at": "2026-12-06T08:12:11+00:00",
+  "post": "2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 192,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 192
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1324
+  }
  }
 ]

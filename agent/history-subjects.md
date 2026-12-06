@@ -15,7 +15,7 @@ the file when published.
 - Expert systems and the second winter: MYCIN, XCON, the Lisp machine companies [done 2026-11-17 2026-11-17-expert-systems-mycin-xcon-lisp-machines-and-the-second-ai-wi.md]
 - Backpropagation, 1986: the Rumelhart, Hinton and Williams paper and the two decades of waiting [done 2026-11-22 2026-11-22-backpropagation-1986-rumelhart-hinton-and-williams-and-the-n.md]
 - Deep Blue and Kasparov, 1997: what the match proved and what it did not [done 2026-11-29 2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w.md]
-- Leibniz's calculating machine and the dream of a language of thought
+- Leibniz's calculating machine and the dream of a language of thought [done 2026-12-06 2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers.md]
 - Ada Lovelace's note G and "the Analytical Engine has no pretensions to originate anything"
 - The 1973 to 1974 DARPA cuts: the Mansfield amendment and the speech understanding programme
 - Shakey the robot at SRI, 1966 to 1972

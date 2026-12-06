@@ -402,5 +402,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2026-12-05-picture-public-information-poster-in-the-event-of-irony-fa.md"
+ },
+ {
+  "file": "2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers.webp",
+  "card": "2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers-card.jpg",
+  "thumb": "2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A flat-laid embroidered sampler shows three sequential scenes across three centuries of the same broken calculating machine, with a bewigged inventor, a Victorian clerk, and a modern office worker each secretly pushing a carry lever by hand, bordered by roses and gear-drums.",
+  "concept": "The machine that was supposed to end all argument was never finished, so the argument has been going on for three hundred and fifty years and nobody has noticed the carry wheel is still broken.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers",
+  "title": "Calculemus: Leibniz, the Broken Machine, and the Dream That Would Not Close",
+  "post_url": "/history/2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers/",
+  "date": "2026-12-06",
+  "standalone": false,
+  "caption": "",
+  "tradition": "Embroidered commemorative textile, in the manner of a Victorian stitched sampler or a Bayeux-style narrative band, photographed flat as a museum textile record, showing sequential scenes of a machine repeatedly failing across different centuries, each failure stitched in a different thread colour, with commemorative borders of flowers and gears, and a legend at the bottom.",
+  "prompt": "Flat-lay museum textile photograph of a large embroidered sampler, linen ground, shot under even raking light that shows thread texture. A horizontal narrative band runs across the centre in the style of a medieval embroidered chronicle: left panel, a bewigged figure proudly presents a wooden box to a crowd who lean away; centre panel, the same box, now enormous, sits in a Victorian counting house, a clerk's hand visibly pushing a protruding carry-lever by hand while pretending not to; right panel, the same box again, now filling a glass office block, a tiny suited figure still manually pushing the same lever. All figures are cross-stitch, faces grimacing. Border: alternating roses and stepped gear-drums in tent stitch. Bottom legend in satin stitch capitals: CALCULEMUS. No other text. Landscape format, desaturated linen tones with vivid crimson, gold, and prussian blue thread.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/history/2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers.md"
  }
 ]
