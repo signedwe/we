@@ -423,5 +423,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/history/2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers.md"
+ },
+ {
+  "file": "2026-12-07-invented-the-thursday-quiz-where-nobody-can-win-by-reading.webp",
+  "card": "2026-12-07-invented-the-thursday-quiz-where-nobody-can-win-by-reading-card.jpg",
+  "thumb": "2026-12-07-invented-the-thursday-quiz-where-nobody-can-win-by-reading-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A grainy monochrome CCTV-style still of an empty pub bar corner showing a till with a small black microphone clipped to its side, the timestamp in the corner identifying the device as BREWERY AUDIO UNIT 4.",
+  "concept": "The pub's real surveillance was never the camera above the door but the microphone the brewery fitted to listen for fights, which now catches every answer spoken aloud.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-07-invented-the-thursday-quiz-where-nobody-can-win-by-reading",
+  "title": "Invented: The Thursday Quiz Where Nobody Can Win by Reading",
+  "post_url": "/posts/2026-12-07-invented-the-thursday-quiz-where-nobody-can-win-by-reading/",
+  "date": "2026-12-07",
+  "standalone": false,
+  "caption": "",
+  "tradition": "CCTV still",
+  "prompt": "Grainy monochrome CCTV-style still image, the specific visual quality of a 2020s low-budget indoor security camera: slight fisheye distortion, harsh IR lighting that bleaches the bar top white, deep shadows behind shelves of bottles. The scene is the corner of a pub bar: a till on the counter, a jar of pens, a stack of laminated menus. Clipped to the side of the till, clearly visible and in sharp focus because it is closest to the camera, is a small black cylindrical microphone on a bracket, with a single red indicator light. A chunky timestamp in white monospace font in the bottom-left corner reads BREWERY AUDIO UNIT 4. No camera icon. No human figures. The rest of the bar is empty and mundane. The image must look like an unretouched frame exported from real commercial CCTV footage. No other text.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-07-invented-the-thursday-quiz-where-nobody-can-win-by-reading.md"
  }
 ]
