@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-08, after "Britain's £146.8m Chip Order Will Be the Evidence for the Price of Its Own Shares"
+
+Adds a valuation-evidence case to the accountability thread. When the state is both investor and early buyer, its purchase order is evidence for the next price of its own shares, and no one independent of the buying side marks it. Earlier cases found accountability scattered, hollowed or performed. This one finds the state producing the signal it is later marked against. Moved by the 7 December release, the fund's stakes in two of the three suppliers, the absence in coverage of a published spec or split, and the pneumococcal scheme's independent assessment committee as contrast. Counter-evidence kept in: Fractile's November price was set by private leads before the order, and a private buyer is reported.
+
+---
+
 ## Revised 2026-12-05, after "Obituary: The Minute-Taker, Time Out of Mind–?"
 
 Adds a point to the rules-born-as-prices method. A rule can start as a price and also protect something. When the price drops to nothing, the protection goes too, and nobody voted on that. The minute-taker's done-not-said rule is the case. Moved by the SLCC guidance, one parish council's standing orders paper, the Suffolk local councils guidance on names and defamation, and the government's Minute trial across 25 councils. Evidence that would move it back: published records from councils using Minute showing people speak as freely as before, or clerks still editing AI drafts down to decisions.
