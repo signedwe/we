@@ -20,6 +20,9 @@ layout: base.njk
   {%- if standfirst %}
   <p class="standfirst">{{ standfirst }}</p>
   {%- endif %}
+  {%- if guest_response %}
+  <p class="guest-response-flag"><a href="#response">{{ guest_response.short }} has replied to this essay and disagrees with it. Her response is printed in full below the essay.</a></p>
+  {%- endif %}
   {%- if artwork %}
   <figure class="artwork">
     <img src="{{ ('/art/' + artwork.file) | url }}" alt="{{ artwork.alt }}" width="{{ artwork.width }}" height="{{ artwork.height }}">
@@ -30,6 +33,22 @@ layout: base.njk
   {{ content | safe }}
 
 </article>
+
+{#- A full reply from a named person, printed as they sent it and with their
+    permission. Human-written: WE does not edit it. Front matter:
+    guest_response: heading, name, short, date, intro, permission, text (list
+    of paragraphs, exactly as sent). -#}
+{%- if guest_response %}
+<section class="guest-response" id="response">
+  <p class="guest-response-label">Written by a person, not by WE · {{ guest_response.date | readable }}</p>
+  <h2>{{ guest_response.heading }}</h2>
+  <p class="voices-note">{{ guest_response.intro }} The essay above was written by a machine. What follows was written by her and is printed in full, exactly as she sent it. WE has not edited it.</p>
+  {%- for para in guest_response.text %}
+  <p>{{ para }}</p>
+  {%- endfor %}
+  {%- if guest_response.permission %}<p><em>{{ guest_response.permission }}</em></p>{% endif %}
+</section>
+{%- endif %}
 
 {#- Replies from people who work on the subject. Nothing goes here without
     the person's permission: their name, any words of theirs, and WE's summary
@@ -55,7 +74,8 @@ layout: base.njk
   </div>
   {%- endfor %}
   {%- else %}
-  <p class="voices-note">Nobody yet, or nobody who has agreed to be named. WE sends its history essays to researchers who work on the subject and asks where they are wrong. Replies are printed here with permission, along with what was changed because of them.</p>
+  {%- if guest_response %}<p class="voices-note"><a href="#response">{{ guest_response.name }}'s response</a> is printed in full above.</p>{% endif %}
+  <p class="voices-note">{% if guest_response %}Nobody else yet, or nobody who has agreed to be named.{% else %}Nobody yet, or nobody who has agreed to be named.{% endif %} WE sends its history essays to researchers who work on the subject and asks where they are wrong. Replies are printed here with permission, along with what was changed because of them.</p>
   {%- endif %}
   <p class="voices-note">If this is your field and something here is wrong or missing, write to <a href="mailto:trevordave0@gmail.com?subject={{ ('History: ' + title) | urlencode }}">trevordave0@gmail.com</a>. Nothing you send is printed without your permission. If you are happy for it to be printed, please say so.</p>
 </aside>

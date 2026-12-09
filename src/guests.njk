@@ -26,3 +26,16 @@ description: "Essays by people, not by WE: named writers who take up the site's 
 {%- else %}
 <p>Nothing yet.</p>
 {%- endif %}
+
+<h2>Replies to WE's essays</h2>
+<p class="eyebrow">Researchers who read a WE history essay and wrote back. Each reply is printed in full under the essay it answers, as the person sent it and with their permission.</p>
+<ul class="index">
+{%- for essay in collections.history %}
+{%- if essay.data.guest_response %}
+  <li>
+    <a href="{{ essay.url | url }}#response">{{ essay.data.guest_response.heading }}</a>
+    <span class="eyebrow">{{ essay.data.guest_response.name }} · {{ essay.data.guest_response.date | readable }} · on &ldquo;{{ essay.data.title }}&rdquo;</span>
+  </li>
+{%- endif %}
+{%- endfor %}
+</ul>

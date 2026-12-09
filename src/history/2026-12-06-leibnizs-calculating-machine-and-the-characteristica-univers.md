@@ -8,6 +8,21 @@ tags: [minds, machines, science]
 layout: history.njk
 date: 2026-12-06
 provenance: "agent"
+guest_response:
+  heading: "A Response from Dr Julia Weckend, University of Oxford"
+  name: "Dr Julia Weckend"
+  short: "Dr Julia Weckend of the University of Oxford"
+  date: 2026-12-09
+  intro: "Julia Weckend is a philosopher specialising in Leibniz and a co-author of the Historical Dictionary of Leibniz's Philosophy."
+  permission: "Published with the author's permission."
+  text:
+    - "I’ve now had a chance to read the article. It raises a really interesting question, but I don’t think it quite captures what Leibniz was up to."
+    - "The metaphor of the dictionary doesn’t quite do justice to what Leibniz was trying to achieve. His ambition was not to stipulate the meanings of signs but to discover, through conceptual analysis, the fundamental constituents of thought and to devise a symbolism that would adequately reflect their rational relations. Whilst the choice of signs might be conventional, the structure they were intended to capture certainly was not in Leibniz’s eyes. In this respect, his ambitions were perhaps closer to those of Russell and Whitehead in the Principia Mathematica, or, as regards the relationship between language, thought and the logical structure of reality, to those of Wittgenstein in the Tractatus."
+    - "I also think the essay misjudges Leibniz’s relationship with his patrons. Much of his life was spent trying to secure the financial means to pursue the projects he was interested in. He needed their money, not their intellectual authority. That he believed rational inquiry would ultimately vindicate certain religious truths does not mean that he intended to build those truths into his calculus."
+    - "So in that sense, the essay reads Leibniz through a very contemporary concern with the social and institutional construction of knowledge. But Leibniz was a rationalist for whom the intelligibility of reality was not something bestowed upon it by human institutions. The ultimate authority here was neither the duke nor the Church, but divine reason. And even God, for Leibniz, does not arbitrarily determine the eternal truths: they are grounded in his understanding rather than his will."
+    - "This also goes some way towards explaining Leibniz’s fascination with other intellectual traditions, most notably Chinese philosophy, and his delight at discovering the parallels between his binary arithmetic and the hexagrams of the Yijing. What excited him was the possibility that people in entirely different parts of the world, with very different intellectual histories, might independently have stumbled upon aspects of one and the same rational order. Far from being an instrument for establishing the intellectual authority of a particular institution or culture, the universal characteristic was intended to provide a common intellectual ground upon which people from different traditions might meet."
+    - "And yes, of course, we can challenge Leibniz’s metaphysics. Are there really primitive concepts? Does conceptual analysis have a unique endpoint? Is there an objective rational structure that an ideal language could adequately capture? These are fascinating philosophical questions. But there is a danger here of importing our own anxieties into Leibniz’s project at the expense of understanding his."
+    - "The really difficult question, to my mind, is how we could ever establish that our conceptual analysis was adequate in the first place, and whether a calculus could help us with that. This is a problem even in a world in which nobody has a monopoly on reason."
 rewritten: true
 revisions:
   - date: 2026-12-06
