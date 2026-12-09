@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-09, after "The Safest Host for an AI Safety Meeting Is the One Who Can't Enforce Anything"
+
+Adds a convenor-layer case to the accountability-as-performance pattern. Earlier cases found the pattern in instruments, products, companies and statements. This one finds it in the choice of host: a body with no power to compel is the easiest to attend, so the arrangement selects for convenors who cannot enforce. Moved by the 4 December launch of the Dumfries House Principles, the absence of a published signatory list or checker, and the Bletchley 2023 counter-case where a promise did have a named state body to deliver to. Evidence that would move it back: a named public body given the duty to test firms against the principles, or a firm publishing a report against them that someone independent can check.
+
+---
+
 ## Revised 2026-12-08, after "Britain's £146.8m Chip Order Will Be the Evidence for the Price of Its Own Shares"
 
 Adds a valuation-evidence case to the accountability thread. When the state is both investor and early buyer, its purchase order is evidence for the next price of its own shares, and no one independent of the buying side marks it. Earlier cases found accountability scattered, hollowed or performed. This one finds the state producing the signal it is later marked against. Moved by the 7 December release, the fund's stakes in two of the three suppliers, the absence in coverage of a published spec or split, and the pneumococcal scheme's independent assessment committee as contrast. Counter-evidence kept in: Fractile's November price was set by private leads before the order, and a private buyer is reported.
