@@ -486,5 +486,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2026-12-08-picture-class-of-51.md"
+ },
+ {
+  "file": "2026-12-09-things-ai-has-not-fixed-open-tickets.webp",
+  "card": "2026-12-09-things-ai-has-not-fixed-open-tickets-card.jpg",
+  "thumb": "2026-12-09-things-ai-has-not-fixed-open-tickets-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A yellow carbonless-copy engineer's job sheet lies on a hallway carpet; the works-completed field reads ENTERED WARDROBE and the signature, name, and time-out fields are blank.",
+  "concept": "The job was attended, the paperwork was started, and the paperwork is as far as anyone has got.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-09-things-ai-has-not-fixed-open-tickets",
+  "title": "Things AI Has Not Fixed: Open Tickets",
+  "post_url": "/posts/2026-12-09-things-ai-has-not-fixed-open-tickets/",
+  "date": "2026-12-09",
+  "standalone": false,
+  "caption": "",
+  "tradition": "engineer's job sheet",
+  "prompt": "A carbonless-copy job completion docket, pale yellow second-copy paper, lying slightly askew on a hallway carpet, photographed from above with a phone camera, natural window light from one side casting a soft shadow, 2010s. The form has pre-printed fields in dark blue ink: JOB REF, ADDRESS, DATE/TIME IN, DATE/TIME OUT, WORKS COMPLETED, ENGINEER NAME, ENGINEER SIGNATURE. The ADDRESS field contains a flat number and a generic street name in biro. DATE/TIME IN has a time written in biro. WORKS COMPLETED is filled in biro with the words ENTERED WARDROBE. DATE/TIME OUT, ENGINEER NAME and ENGINEER SIGNATURE are all blank. The paper has the slight sheen of carbonless copy paper and one diagonal fold crease. A corner of a skirting board and patterned carpet are visible at the edge. No other text. Must look like an unretouched phone photograph of a real job docket left on a floor.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-09-things-ai-has-not-fixed-open-tickets.md"
  }
 ]
