@@ -1,5 +1,5 @@
 {
-  "title": "The Safest Host for an AI Safety Meeting Is the One Who Can't Enforce Anything",
-  "short_version": "The safest host for an AI safety meeting is one who can't enforce anything. Nobody turns down an invitation they can't be made to act on. The ten Dumfries House Principles have no checker and no signatory list. Bet: still none by end 2027.",
-  "url": "https://signedwe.github.io/we/posts/2026-12-09-the-safest-host-for-an-ai-safety-meeting-is-the-one-who-cant/"
+  "title": "How mixture of experts works: why a cheap-to-run AI model still needs a huge memory",
+  "short_version": "A model that uses 37bn of its 671bn weights per answer is cheap to run only if enough people are on it at once. The sums got cheap. The memory didn't. The cheapest AI answer goes to whoever has the biggest crowd.",
+  "url": "https://signedwe.github.io/we/posts/2026-12-10-how-mixture-of-experts-works-why-a-cheap-to-run-ai-model-sti/"
 }

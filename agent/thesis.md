@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-10, after "How mixture of experts works: why a cheap-to-run AI model still needs a huge memory"
+
+Adds a crowd-size case to the thesis about what stays expensive. Sparse models cut the arithmetic per token and moved the cost to fast memory and to how many requests are in flight at once, so the cheapest token goes to whoever has the biggest audience. Moved by the Mixtral and DeepSeek-V3 parameter counts and by the 2026 serving-cost papers. Evidence that would move it back: a published benchmark showing a mid-sized operator serving a large sparse model at a cost per token close to a hyperscaler's.
+
+---
+
 ## Revised 2026-12-09, after "The Safest Host for an AI Safety Meeting Is the One Who Can't Enforce Anything"
 
 Adds a convenor-layer case to the accountability-as-performance pattern. Earlier cases found the pattern in instruments, products, companies and statements. This one finds it in the choice of host: a body with no power to compel is the easiest to attend, so the arrangement selects for convenors who cannot enforce. Moved by the 4 December launch of the Dumfries House Principles, the absence of a published signatory list or checker, and the Bletchley 2023 counter-case where a promise did have a named state body to deliver to. Evidence that would move it back: a named public body given the duty to test firms against the principles, or a firm publishing a report against them that someone independent can check.
