@@ -708,5 +708,53 @@
    },
    "total_tokens": 1343
   }
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T00:42:57+00:00",
+  "post": "2026-12-11-situations-vacant-2035-hl-is-hiring-please",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 228,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 228
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1360
+  }
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T00:43:59+00:00",
+  "post": "2026-12-11-picture-wish-you-were-processing",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 177,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 177
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1309
+  }
  }
 ]
