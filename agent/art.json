@@ -549,5 +549,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2026-12-11-picture-wish-you-were-processing.md"
+ },
+ {
+  "file": "2026-12-12-obituary-the-hold-music-1962.webp",
+  "card": "2026-12-12-obituary-the-hold-music-1962-card.jpg",
+  "thumb": "2026-12-12-obituary-the-hold-music-1962-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A yellowed patent document page photographed askew on a wooden desk, dense typeset text and a telephone circuit diagram visible, with 'TO PACIFY' written in blue biro in the margin and underlined twice, a small sad face drawn beside it.",
+  "concept": "The hold was designed from the start not to help the caller but to stop them leaving, and someone who read the original paper knew exactly what that meant.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-12-obituary-the-hold-music-1962",
+  "title": "Obituary: The Hold Music, 1962–?",
+  "post_url": "/posts/2026-12-12-obituary-the-hold-music-1962/",
+  "date": "2026-12-12",
+  "standalone": false,
+  "caption": "",
+  "tradition": "patent document page",
+  "prompt": "Close photograph of a single page from a printed patent document, shot on a wooden desk under a desk lamp, page lying slightly skewed, one corner curling. The page shows dense typeset legal text in a mid-century patent format, numbered paragraphs, a small schematic diagram of a telephone circuit at the bottom, all in black ink on off-white paper with faint age yellowing. In the left margin, in ordinary blue biro handwriting, someone has written 'TO PACIFY' and underlined it twice, with a small roughly drawn sad face beside it. The handwriting matches the weight and bleed of biro on paper. No other annotation. No real patent number, no real issuer name. Shot to look like an unretouched desk photograph, natural shadows, slight grain. Landscape format. No other text.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-12-obituary-the-hold-music-1962.md"
  }
 ]

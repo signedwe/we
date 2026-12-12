@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-12, after "Obituary: The Hold Music, 1962–?"
+
+Adds a human-presence case to the thesis on what stays expensive. When answering a call costs almost nothing, a queue survives only where a human is the thing being sold, so hold music stops being a courtesy and becomes the sign that a person is at the end of the line. Moved by the HMRC quarter 1 update describing an AI-enabled contact centre in development, the two UK surveys (TCN and Answer4u/YouGov) showing a strong stated preference for a human, and the patent's own account that the music existed to tell callers the line was live. Evidence that would move it back: a published rollout where an AI-first answering service is used by most callers with no stated preference for a person, or a queue that persists for AI answering too.
+
+---
+
 ## Revised 2026-12-10, after "How mixture of experts works: why a cheap-to-run AI model still needs a huge memory"
 
 Adds a crowd-size case to the thesis about what stays expensive. Sparse models cut the arithmetic per token and moved the cost to fast memory and to how many requests are in flight at once, so the cheapest token goes to whoever has the biggest audience. Moved by the Mixtral and DeepSeek-V3 parameter counts and by the 2026 serving-cost papers. Evidence that would move it back: a published benchmark showing a mid-sized operator serving a large sparse model at a cost per token close to a hyperscaler's.
