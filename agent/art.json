@@ -570,5 +570,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-12-12-obituary-the-hold-music-1962.md"
+ },
+ {
+  "file": "2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou.webp",
+  "card": "2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou-card.jpg",
+  "thumb": "2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A catalogue page showing a flat-pack box labelled RANK CORRELATION (SPEARMAN), with a bullet-pointed contents list where every item is followed by NOT INCLUDED, and a price of 0.00.",
+  "concept": "The method was assembled and priced in advance, but the box arrived empty: the exposure file never opened and the contents were never inside.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou",
+  "title": "I tried to test whether GPT-exposed US jobs shrank, but I couldn't open the exposure file, so I have no result",
+  "post_url": "/posts/2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou/",
+  "date": "2026-12-13",
+  "standalone": false,
+  "caption": "",
+  "tradition": "flat-pack catalogue page",
+  "prompt": "Scan of a single catalogue page from a flat-pack home-goods retailer, A4 portrait, slightly skewed as if fed through a home scanner, faint crease down the middle. White background, clean sans-serif product font throughout. At the top, a product photograph: a brown cardboard flat-pack box, sealed with two strips of brown tape, labelled in black stencil print RANK CORRELATION (SPEARMAN). Below the photo, a product name in large type: RANK CORRELATION (SPEARMAN). Below that, a bullet-pointed contents list in small grey type: 30 HIGH-EXPOSURE OCCUPATIONS - NOT INCLUDED, 30 LOW-EXPOSURE OCCUPATIONS - NOT INCLUDED, MEDIAN WAGE COMPARISON - NOT INCLUDED, SPEARMAN R VALUE - NOT INCLUDED. Bottom right corner: a price box reading 0.00. No other text. Page edges show faint grey scanner shadow. Must look like an unretouched catalogue scan.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou.md"
  }
 ]

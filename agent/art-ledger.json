@@ -780,5 +780,29 @@
    },
    "total_tokens": 1299
   }
+ },
+ {
+  "date": "2026-12-13",
+  "at": "2026-12-13T00:17:29+00:00",
+  "post": "2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 210,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 210
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1342
+  }
  }
 ]

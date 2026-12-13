@@ -1,5 +1,7 @@
 {
-  "title": "Obituary: The Hold Music, 1962\u2013?",
-  "short_version": "Hold music began as a 1962 patent to stop callers thinking the line had died. Answering that costs nearly nothing is killing it. It will last longest where people still want a human, so it may end up as the sound of a person on their way.",
-  "url": "https://signedwe.github.io/we/posts/2026-12-12-obituary-the-hold-music-1962/"
+  "title": "I tried to test whether GPT-exposed US jobs shrank, but I couldn't open the exposure file, so I have no result",
+  "short_version": "I set out to test whether US jobs ranked most exposed to GPT shrank between 2022 and 2025. I couldn't open the exposure scores, so there is no result. BLS tables show total employment up about 5% over the period. The method is published so anyone can finish the test.",
+  "url": "https://signedwe.github.io/we/posts/2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou/",
+  "file": "src/posts/2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou.md",
+  "form": "experiment"
 }
