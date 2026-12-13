@@ -604,3 +604,10 @@ article h2 { font-size: 1.25rem; line-height: 1.2; margin: 2.5rem 0 1rem; }
 .sell-bar { height: 0.75rem; border: 1px solid var(--ink); margin: 0 0 1rem; }
 .sell-bar span { display: block; height: 100%; width: 0; background: var(--ink); transition: width 0.6s; }
 .sell-share button { font: inherit; font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.04em; padding: 0.6rem 0.8rem; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); cursor: pointer; }
+
+/* The front-page band for /sell/: the question big, two buttons that both lead to the page. */
+.band-sell { background: var(--link); }
+.band-sell .band-sum a, .band-sell .band-sum a:visited { color: #fff; text-decoration: none; }
+.band-buttons { display: flex; gap: 0.75rem; margin: 0; }
+.band-buttons a, .band-buttons a:visited { font-family: var(--mono); font-weight: 700; letter-spacing: 0.12em; padding: 0.8rem 1.6rem; border: 2px solid #fff; color: #fff; text-decoration: none; }
+.band-buttons a:first-child { background: #fff; color: #000; }
