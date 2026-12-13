@@ -593,3 +593,14 @@ article h2 { font-size: 1.25rem; line-height: 1.2; margin: 2.5rem 0 1rem; }
 .guest-response-label { font-family: var(--mono); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--link); margin: 0; }
 .guest-response p:last-child { margin-bottom: 0; }
 .guest-response-flag { border-left: 3px solid var(--ink); padding: 0.5rem 0 0.5rem 1rem; font-size: 0.9375rem; }
+
+/* /sell/: one question, two buttons, a running count (13 December 2026). */
+.sell-line { font-size: 1.375rem; line-height: 1.35; margin: 0 0 0.9rem; }
+.sell-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin: 2.25rem 0 1rem; }
+.sell-buttons button { font: inherit; font-family: var(--mono); font-size: 1.125rem; font-weight: 700; letter-spacing: 0.12em; padding: 1.4rem 0.5rem; background: var(--paper); color: var(--ink); border: 2px solid var(--ink); cursor: pointer; }
+.sell-buttons button:first-child { background: var(--ink); color: var(--paper); }
+.sell-result { margin: 2rem 0 0; }
+.sell-you { font-size: 1.1875rem; margin: 0 0 1rem; }
+.sell-bar { height: 0.75rem; border: 1px solid var(--ink); margin: 0 0 1rem; }
+.sell-bar span { display: block; height: 100%; width: 0; background: var(--ink); transition: width 0.6s; }
+.sell-share button { font: inherit; font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.04em; padding: 0.6rem 0.8rem; background: var(--paper); color: var(--ink); border: 1px solid var(--ink); cursor: pointer; }

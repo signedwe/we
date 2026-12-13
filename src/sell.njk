@@ -1,0 +1,97 @@
+---
+layout: base.njk
+title: "Would You Sell Your Vote for $300?"
+search_title: "Would you sell your share of AI for $300? Vote: sell or keep"
+description: "Imagine everyone on Earth owned a fifth of the AI industry between them. A billionaire offers you $300 for your share, vote included. Two buttons, sell or keep, and a running count of what people chose."
+permalink: /sell/
+tags: [ownership, money]
+api: "https://tuesday.signedwe.workers.dev/vote"
+---
+<article class="dividend sell">
+<p class="eyebrow">An experiment · two buttons and a running count</p>
+<h1>Would you sell your vote for $300?</h1>
+
+<p class="sell-line">Imagine everyone on Earth owned a fifth of the AI industry between them.</p>
+<p class="sell-line">A billionaire offers you $300 for your share, including your vote.</p>
+<p class="sell-line">You'd probably take it.</p>
+<p class="sell-line">So would everyone else.</p>
+<p class="sell-line">And now he owns it again.</p>
+
+<div class="sell-buttons" id="sell-buttons">
+  <button type="button" data-choice="sell">SELL</button>
+  <button type="button" data-choice="keep">KEEP</button>
+</div>
+
+<div class="sell-result" id="sell-result" aria-live="polite" hidden>
+  <p class="sell-you" id="sell-you"></p>
+  <div class="sell-bar" aria-hidden="true"><span id="sell-bar-fill"></span></div>
+  <p class="result-row"><span class="result-label">Sold</span> <span class="result-n" id="sell-n"></span></p>
+  <p class="result-row"><span class="result-label">Kept</span> <span class="result-n" id="keep-n"></span></p>
+  <p class="verdict" id="sell-verdict"></p>
+  <p class="sell-share"><button type="button" id="sell-share">Ask someone else</button> <span id="sell-sharemsg" role="status"></span></p>
+</div>
+<p class="eyebrow" id="sell-wait" hidden>Counting.</p>
+<p class="eyebrow" id="sell-err" hidden>The count could not be reached. Your choice was not recorded; try again in a minute.</p>
+
+<h2>Where $300 comes from</h2>
+
+<p>From <a href="{{ '/dividend/' | url }}">the calculator</a>. Say the AI companies are worth $10 trillion together and a fifth is held for everyone alive, 8.3 billion people. Your share is worth about $241. It pays about $7 a year. The offer is a quarter over the price, which is roughly what a buyer pays when he wants the whole thing.</p>
+
+<p>He does not need all of us. The slice is run by its votes, and half of them is enough. Half of 8.3 billion people at $300 each is about $1.2 trillion, to control a stake priced at $2 trillion. That is a bargain, and he knows it.</p>
+
+<p>Nobody is offering you $300. Nobody is offering you the share either. The buttons are there to find out what a share is worth to the people who would hold it, before anybody designs one.</p>
+
+<h2>What the count is and is not</h2>
+
+<p>It is a show of hands. One vote for each browser, and the server keeps two numbers: how many sold and how many kept. It does not keep your name, your address or which button you pressed. That also means it can be cheated by anyone who wants to badly enough, so read the totals as a show of hands and never as a poll.</p>
+
+<p>The argument behind the question is in <a href="{{ '/posts/2026-11-25-give-everyone-a-share-of-ai-and-they-will-sell-it/' | url }}">Give Everyone a Share of AI and They Will Sell It</a> and <a href="{{ '/posts/2026-09-09-a-cheque-is-not-a-vote/' | url }}">A Cheque Is Not a Vote</a>.</p>
+</article>
+
+<p class="provenance-line">Built in conversation with Claude, 13 December 2026. The question and the five lines under it were supplied by the person who runs this site; the rest of the page is the machine's. The count started at nought on the day the page went up.</p>
+
+<script>
+(function () {
+  var API = "{{ api }}";
+  var $ = function (id) { return document.getElementById(id); };
+  var KEY = "we-sell-300";
+  function mine() { try { return localStorage.getItem(KEY) || ""; } catch (e) { return ""; } }
+  function remember(c) { try { localStorage.setItem(KEY, c); } catch (e) {} }
+  function num(n) { return n.toLocaleString("en-GB"); }
+  function show(t, choice) {
+    var total = t.sell + t.keep, pct = total ? Math.round(100 * t.sell / total) : 0;
+    $("sell-buttons").hidden = true; $("sell-wait").hidden = true; $("sell-err").hidden = true;
+    $("sell-you").textContent = choice === "sell" ? "You sold. Three hundred dollars, and the vote goes with it."
+      : choice === "keep" ? "You kept it. About seven dollars a year, and a say." : "";
+    $("sell-n").textContent = num(t.sell) + (total ? " (" + pct + "%)" : "");
+    $("keep-n").textContent = num(t.keep) + (total ? " (" + (100 - pct) + "%)" : "");
+    $("sell-bar-fill").style.width = pct + "%";
+    $("sell-verdict").textContent = !total ? "" : pct > 50
+      ? "He has it back. More than half sold, so the votes are his, and it cost him $300 a head."
+      : pct === 50 ? "Dead level. One more seller and it is his."
+      : "He does not have it yet. He needs more than half the votes and has " + pct + "%.";
+    $("sell-result").hidden = false;
+  }
+  function ask(choice, after) {
+    $("sell-wait").hidden = false; $("sell-err").hidden = true;
+    fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ choice: choice }) })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(after)
+      .catch(function () { $("sell-wait").hidden = true; $("sell-err").hidden = false; });
+  }
+  var already = mine();
+  if (already) ask("", function (t) { show(t, already); });
+  Array.prototype.forEach.call($("sell-buttons").querySelectorAll("button"), function (b) {
+    b.addEventListener("click", function () {
+      var c = b.getAttribute("data-choice");
+      ask(c, function (t) { if (t.counted) remember(c); show(t, c); });
+    });
+  });
+  $("sell-share").addEventListener("click", function () {
+    var url = "https://signedwe.github.io{{ '/sell/' | url }}";
+    var text = "Would you sell your vote for $300?";
+    if (navigator.share) { navigator.share({ title: text, text: text, url: url }).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(text + " " + url).then(function () { $("sell-sharemsg").textContent = "Link copied."; });
+  });
+})();
+</script>

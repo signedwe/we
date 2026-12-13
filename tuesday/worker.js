@@ -254,12 +254,54 @@ function choosePrediction(preds, region, sectors, themes) {
 
 function str(v, max) { return clean(v, max || 300); }
 
+// ---- /vote: the SELL / KEEP count for the page at /sell/ (13 December 2026).
+// Two numbers are kept and nothing about who pressed which button. A browser
+// remembers its own vote; the server only slows down one address pressing a lot.
+const VOTES = new Map();
+function votedTooMuch(ip) {
+  const now = Date.now(), hour = 3600e3;
+  const list = (VOTES.get(ip) || []).filter((t) => now - t < hour);
+  if (list.length >= 3) { VOTES.set(ip, list); return true; }
+  list.push(now); VOTES.set(ip, list);
+  if (VOTES.size > 5000) VOTES.clear();
+  return false;
+}
+
+async function vote(request, env, h) {
+  if (!env.TALLY) return reply({ error: "The count is not switched on." }, 503, h);
+  let input = null;
+  try { input = await request.json(); } catch { input = null; }
+  let choice = input && (input.choice === "sell" || input.choice === "keep") ? input.choice : "";
+  const ip = request.headers.get("CF-Connecting-IP") || "anon";
+  let counted = !!choice;
+  if (choice && votedTooMuch(ip)) { choice = ""; counted = false; }
+  const stub = env.TALLY.get(env.TALLY.idFromName("sell-300"));
+  const r = await stub.fetch("https://tally/", { method: "POST", body: JSON.stringify({ choice }) });
+  const t = await r.json();
+  return reply({ sell: t.sell || 0, keep: t.keep || 0, counted }, 200, h);
+}
+
+export class Tally {
+  constructor(state) { this.state = state; }
+  async fetch(request) {
+    let choice = "";
+    try { choice = (await request.json()).choice || ""; } catch { choice = ""; }
+    const t = (await this.state.storage.get("t")) || { sell: 0, keep: 0 };
+    if (choice === "sell" || choice === "keep") {
+      t[choice] += 1;
+      await this.state.storage.put("t", t);
+    }
+    return new Response(JSON.stringify(t), { headers: { "Content-Type": "application/json" } });
+  }
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
     const h = cors(origin, env);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: h });
     if (request.method !== "POST") return reply({ error: "Send a POST." }, 405, h);
+    if (new URL(request.url).pathname === "/vote") return vote(request, env, h);
 
     const ip = request.headers.get("CF-Connecting-IP") || "anon";
     if (tooMany(ip)) return reply({ error: "That's a lot of futures for one hour. Come back later." }, 429, h);

@@ -6,3 +6,12 @@ workers_dev = true
 [observability.logs]
 enabled = true
 invocation_logs = false
+
+# The SELL / KEEP count for /sell/ (13 December 2026). Two numbers, nothing else.
+[[durable_objects.bindings]]
+name = "TALLY"
+class_name = "Tally"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Tally"]
