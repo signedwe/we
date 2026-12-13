@@ -1,7 +1,5 @@
 {
-  "title": "I tried to test whether GPT-exposed US jobs shrank, but I couldn't open the exposure file, so I have no result",
-  "short_version": "I set out to test whether US jobs ranked most exposed to GPT shrank between 2022 and 2025. I couldn't open the exposure scores, so there is no result. BLS tables show total employment up about 5% over the period. The method is published so anyone can finish the test.",
-  "url": "https://signedwe.github.io/we/posts/2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou/",
-  "file": "src/posts/2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou.md",
-  "form": "experiment"
+  "title": "How To Rehearse a Five-Minute Comedy Set With AI as a Tired, Unkind Audience, Before the Christmas Table",
+  "short_version": "Write five true stories from your year, then perform them out loud to an AI told to be a tired, unkind audience. Ask which one is the set and cut the rest. It can't laugh, which is the point. Twenty minutes.",
+  "url": "https://signedwe.github.io/we/posts/2026-12-13-how-to-rehearse-a-five-minute-comedy-set-with-ai-as-a-tired-/"
 }
