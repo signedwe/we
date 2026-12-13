@@ -173,7 +173,11 @@ module.exports = function (eleventyConfig) {
   );
 
   // Three other pages that share the most topics with this one, newest first.
-  eleventyConfig.addFilter("related", (tags, url, all) => {
+  eleventyConfig.addFilter("related", (tags, url, all, form) => {
+    // 13 December 2026: a how-to is never the next read after anything but
+    // another how-to (a piece on the dead was followed by council payments).
+    const howto = form === "how_to";
+    all = (all || []).filter((p) => (p.data.form === "how_to") === howto);
     const mine = new Set((tags || []).filter((t) => t !== "posts" && t !== "ideas"));
     if (!mine.size) return [];
     return (all || [])
