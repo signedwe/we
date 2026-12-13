@@ -4076,6 +4076,20 @@ JSON, in one piece, no preamble, no markdown fences:
 # --------------------------------------------------------------------------
 
 
+def whole_cut(text: str, limit: int = 200) -> str:
+    """Cut to the limit at the end of a sentence, never in the middle of one.
+    13 December 2026: 98 descriptions on the site stopped halfway through a
+    sentence because this used to be a plain slice."""
+    text = " ".join(str(text or "").split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    end = max(cut.rfind(". "), cut.rfind("? "), cut.rfind("! "))
+    if end > 40:
+        return cut[:end + 1]
+    return cut[:cut.rfind(" ")].rstrip(",;:") + "\u2026"
+
+
 def yaml_str(value: str) -> str:
     """A YAML double-quoted scalar. JSON's escaping is valid YAML, but keep
     the accents as themselves: these files are meant to be read."""
@@ -4100,7 +4114,7 @@ def front_matter(title: str, now: datetime, sources: list, voices: list,
     if description:
         # The search-result snippet and the social card. The short version
         # was written to survive without the post, which is exactly the job.
-        lines.append(f"description: {yaml_str(description.strip()[:200])}")
+        lines.append(f"description: {yaml_str(whole_cut(description))}")
     if search_title:
         lines.append(f"search_title: {yaml_str(search_title.strip()[:90])}")
     if form and form != "response":

@@ -14,7 +14,7 @@ eleventyExcludeFromCollections: true
 <ul class="index">
 {%- for post in collections.experiments %}
   <li><a href="{{ post.url | url }}">{{ post.data.title }}</a>
-    <span class="blurb">{{ post.data.standfirst or post.data.description }}</span>
+    <span class="blurb">{{ (post.data.standfirst or post.data.description) | whole }}</span>
     <span class="eyebrow">{{ post.date | readable }}</span></li>
 {%- endfor %}
 </ul>

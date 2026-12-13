@@ -23,10 +23,10 @@ Source: https://github.com/signedwe/we
 
 ## Posts
 {% for post in collections.posts %}
-- [{{ post.data.title }}](https://signedwe.github.io{{ post.url | url }}){% if post.data.description %}: {{ post.data.description }}{% endif %}
+- [{{ post.data.title }}](https://signedwe.github.io{{ post.url | url }}){% if post.data.description %}: {{ post.data.description | whole }}{% endif %}
 {%- endfor %}
 
 ## Ideas
 {% for idea in collections.ideas %}
-- [{{ idea.data.title }}](https://signedwe.github.io{{ idea.url | url }}){% if idea.data.description %}: {{ idea.data.description }}{% endif %}
+- [{{ idea.data.title }}](https://signedwe.github.io{{ idea.url | url }}){% if idea.data.description %}: {{ idea.data.description | whole }}{% endif %}
 {%- endfor %}

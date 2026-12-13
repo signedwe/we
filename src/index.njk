@@ -14,7 +14,7 @@ wide: true
   <div class="lead-text">
     <p class="kicker">{% if heresy %}This week's heresy{% if heresy.data.form_label and heresy.data.form_label != "heresy" %} · {{ heresy.data.form_label }}{% endif %}{% else %}{{ front.lead_kicker }}{% endif %}</p>
     <h1><a href="{{ lead.url | url }}">{{ lead.data.title }}</a></h1>
-    <p class="lead-stand">{{ lead.data.standfirst or lead.data.description }}</p>
+    <p class="lead-stand">{{ (lead.data.standfirst or lead.data.description) | whole }}</p>
     <p class="lead-more"><a href="{{ lead.url | url }}">Read it</a>{% if heresy %} · <a href="{{ '/heresies/' | url }}">All heresies</a>{% endif %}{% if leadart %} · <span>Artwork made by a machine</span>{% endif %}</p>
   </div>
 </section>
@@ -30,7 +30,7 @@ wide: true
         {%- if p.data.artwork %}<img src="{{ ('/art/' + p.data.artwork.thumb) | url }}" alt="" loading="lazy" width="600" height="400">{% endif %}
         <span class="eyebrow">{{ p.data.form_label }}</span>
         <span class="issue-h">{{ p.data.title }}</span>
-        <span class="blurb">{{ p.data.standfirst or p.data.description }}</span>
+        <span class="blurb">{{ (p.data.standfirst or p.data.description) | whole }}</span>
       </a>
     </li>
     {%- endif %}
@@ -80,7 +80,7 @@ wide: true
   <a class="module" href="{{ s.url | url }}">
     <span class="kicker">Nonsense</span>
     <span class="module-h">{{ s.data.title }}</span>
-    <span class="module-p">{{ s.data.description }}</span>
+    <span class="module-p">{{ s.data.description | whole }}</span>
   </a>
   {%- endif %}
   <a class="module" href="{{ '/predictions/' | url }}">

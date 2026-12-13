@@ -650,7 +650,7 @@ def front_matter(A, post: dict, form: str, now, extra: dict) -> str:
         lines.append("tags: [" + ", ".join(tags) + "]")
     desc = str(post.get("standfirst") or post.get("short_version") or "").strip()
     if desc:
-        lines.append(f"description: {y(desc[:200])}")
+        lines.append(f"description: {y(A.whole_cut(desc))}")
     if post.get("search_title"):
         lines.append(f"search_title: {y(str(post['search_title']).strip()[:90])}")
     lines.append(f"form: {form}")

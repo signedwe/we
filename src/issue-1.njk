@@ -15,7 +15,7 @@ site was rebuilt: three heresies, one piece of nonsense and one experiment.</p>
         {%- if p.data.artwork %}<img src="{{ ('/art/' + p.data.artwork.thumb) | url }}" alt="" loading="lazy" width="600" height="400">{% endif %}
         <span class="eyebrow">{{ p.data.form_label }}</span>
         <span class="issue-h">{{ p.data.title }}</span>
-        <span class="blurb">{{ p.data.standfirst or p.data.description }}</span>
+        <span class="blurb">{{ (p.data.standfirst or p.data.description) | whole }}</span>
       </a>
     </li>
   {%- endfor %}
