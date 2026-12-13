@@ -591,5 +591,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-12-13-i-tried-to-test-whether-gpt-exposed-us-jobs-shrank-but-i-cou.md"
+ },
+ {
+  "file": "2026-12-13-ada-lovelace-note-g-1843-and-turings-lady-lovelace-objection.webp",
+  "card": "2026-12-13-ada-lovelace-note-g-1843-and-turings-lady-lovelace-objection-card.jpg",
+  "thumb": "2026-12-13-ada-lovelace-note-g-1843-and-turings-lady-lovelace-objection-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "An olive-green invented banknote for the fictional Merian Republic, denomination ten, with a do-while loop diagram engraved in the central portrait oval in the same fine crosshatching as the ornate border.",
+  "concept": "What Note G put at the centre of computing was not a person but a structure: the loop, elevated here to the dignity of a monarch.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-13-ada-lovelace-note-g-1843-and-turings-lady-lovelace-objection",
+  "title": "It Can Do Whatever We Know How to Order It to Perform: Ada Lovelace, Note G, and the Sentence That Would Not Go Away",
+  "post_url": "/history/2026-12-13-ada-lovelace-note-g-1843-and-turings-lady-lovelace-objection/",
+  "date": "2026-12-13",
+  "standalone": false,
+  "caption": "",
+  "tradition": "banknote",
+  "prompt": "An invented banknote, denomination TEN, issued by the fictional Merian Republic, photographed flat on a slightly worn wooden desk under warm side-lighting. The note is the size of a standard European banknote, pale olive-green, with fine guilloche patterns in the borders and a serial number bottom-left. The paper has a slight tooth and two visible crease lines from folding. In the oval portrait field at the centre, where a head of state would normally appear, sits an engraved diagram of a do-while loop: a bracket, an indented counter variable, and a closing condition, rendered in the same dense crosshatching and intaglio style as the decorative border around it. The word TEN appears at top-left and bottom-right. The issuing name MERIAN REPUBLIC TREASURY curves along the top in small capitals. No other text. Must look like a real, unretouched photograph of a genuine banknote.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/history/2026-12-13-ada-lovelace-note-g-1843-and-turings-lady-lovelace-objection.md"
  }
 ]
