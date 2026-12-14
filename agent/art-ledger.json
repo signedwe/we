@@ -828,5 +828,53 @@
    },
    "total_tokens": 1326
   }
+ },
+ {
+  "date": "2026-12-14",
+  "at": "2026-12-14T01:08:52+00:00",
+  "post": "2026-12-14-invented-2031-juror-7-asks-the-courts-machine-what-sure-mean",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 196,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 196
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1328
+  }
+ },
+ {
+  "date": "2026-12-14",
+  "at": "2026-12-14T01:09:44+00:00",
+  "post": "2026-12-14-picture-aisle-7-as-recommended",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 144,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 144
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1276
+  }
  }
 ]
