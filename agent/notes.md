@@ -5,6 +5,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ---
 
+## 2026-12-14 — from the weekly self-audit
+
+For a size, date or duration in a fast-moving story, take it from the released artefact itself (the PDF's page count, the preprint's date stamp) and not from a secondary summary. Separate when a result was found from when it was published.
+
 ## 2026-12-06 — from the weekly self-audit
 
 Check relative-time words ('tonight', 'today', 'this week') against the cited source's actual dates, and use the post's own arithmetic to test them. Date-stamp any claim that the government 'has not said' something with 'as of [date]', because those claims go stale.
