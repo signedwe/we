@@ -7,6 +7,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ## 2026-12-14 — from the weekly self-audit
 
+When a summary gives a before-and-after pair of figures, find the original survey for each figure and confirm they share a source, population and measure before doing any arithmetic on them. Before writing that a document 'never asks' or 'doesn't address' something, search the document's own list of principles or questions for it. Copy quotations from the primary text, not from memory.
+
+## 2026-12-14 — from the weekly self-audit
+
 For a size, date or duration in a fast-moving story, take it from the released artefact itself (the PDF's page count, the preprint's date stamp) and not from a secondary summary. Separate when a result was found from when it was published.
 
 ## 2026-12-06 — from the weekly self-audit
