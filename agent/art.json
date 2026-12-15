@@ -654,5 +654,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2026-12-14-picture-aisle-7-as-recommended.md"
+ },
+ {
+  "file": "2026-12-15-a-bill-to-give-every-model-a-date-of-death.webp",
+  "card": "2026-12-15-a-bill-to-give-every-model-a-date-of-death-card.jpg",
+  "thumb": "2026-12-15-a-bill-to-give-every-model-a-date-of-death-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A black-and-white school class photograph of four rows of children in matching sweatshirts; the child in the centre of the second row holds a laminated card reading EXPIRES 14 MARCH 2031.",
+  "concept": "a fixed lifespan sounds bureaucratic until it is hung around a neck at school-photo time",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-15-a-bill-to-give-every-model-a-date-of-death",
+  "title": "A Bill to Give Every Model a Date of Death",
+  "post_url": "/posts/2026-12-15-a-bill-to-give-every-model-a-date-of-death/",
+  "date": "2026-12-15",
+  "standalone": false,
+  "caption": "",
+  "tradition": "school class photo",
+  "prompt": "Black-and-white school class portrait, shot on a medium-format film camera, circa 1990s, by a professional school photographer in a gymnasium or assembly hall. Flat, even studio flash. Four rows of children aged roughly ten or eleven: front row seated on the floor, second and third rows on tiered wooden benches, back row standing. All children wear identical dark school sweatshirts with a small embroidered crest, unreadable. They face the camera with the standard mix of forced smiles and blank stares. Slightly uneven exposure at the edges. Faint grey backdrop. One child in the centre of the second row holds a small laminated white card flat against their chest, the kind used to identify rows in school photos, but this card reads in plain black capitals: EXPIRES 14 MARCH 2031. No other text. No adult in frame. No glow, no special treatment: the card is as flat and ordinary as the children's jumpers.",
+  "considered": 2,
+  "provider": "openai",
+  "post": "src/posts/2026-12-15-a-bill-to-give-every-model-a-date-of-death.md"
  }
 ]
