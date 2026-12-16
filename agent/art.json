@@ -675,5 +675,26 @@
   "considered": 2,
   "provider": "openai",
   "post": "src/posts/2026-12-15-a-bill-to-give-every-model-a-date-of-death.md"
+ },
+ {
+  "file": "2026-12-16-the-department-of-human-efficiency-national-scheme-for-the-r.webp",
+  "card": "2026-12-16-the-department-of-human-efficiency-national-scheme-for-the-r-card.jpg",
+  "thumb": "2026-12-16-the-department-of-human-efficiency-national-scheme-for-the-r-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A glass jar of sourdough starter in a domestic fridge, bearing a neatly typed adhesive label formatted as a Next of Kin card, with fields for Guardian, Emergency Contact, and Dietary Notes all filled in by typewriter.",
+  "concept": "the sourdough starter has accumulated more official welfare paperwork than any of the humans who gave up on it.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-16-the-department-of-human-efficiency-national-scheme-for-the-r",
+  "title": "The Department of Human Efficiency: National Scheme for the Redistribution of Abandoned Hobbies",
+  "post_url": "/posts/2026-12-16-the-department-of-human-efficiency-national-scheme-for-the-r/",
+  "date": "2026-12-16",
+  "standalone": false,
+  "caption": "",
+  "tradition": "fridge jar photograph",
+  "prompt": "Phone photograph taken at fridge-door height, the fridge door open, interior light casting a cold white glow on a glass jar of pale beige sourdough starter, bubbled at the surface. The jar has a typed adhesive label fixed neatly to the front, formatted exactly like a Next of Kin card: printed header FORM HR-7, then typed fields reading GUARDIAN: DEPT. STORAGE, EMERGENCY CONTACT: DEPT. STORAGE, KNOWN AS: THE JAR, DIETARY NOTES: FLOUR, WATER, DAILY. Label has the slightly yellowed look of old typewriter paper. Around the jar on the fridge shelf are ordinary items: a half-used lemon, a condiment bottle, slightly out of focus. Cold fridge light, slight condensation on the jar glass. Must look like an unretouched domestic phone snapshot. No other text. Landscape format.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-16-the-department-of-human-efficiency-national-scheme-for-the-r.md"
  }
 ]
