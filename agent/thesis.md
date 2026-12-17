@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-17, after "A Premium on AI Loss of Control Would Measure How Much Risk Reinsurers Will Hold, Not Danger, and the Treasury Would Be the Insurer"
+
+Adds a backstop case to the accountability thread. A risk too big and too new for the market to price ends with the state as the unnamed insurer, and whoever certifies the trigger event decides what gets paid. Moved by Pool Re's uncapped Treasury guarantee and Treasury certification role, the 2016 nuclear liability tiers (state share of the first-year pot 53 per cent), and the absence in Ball's essay and its write-ups of any named certifier for a loss-of-control event. Tempered by Pool Re paying the Treasury for the guarantee and never drawing on it.
+
+---
+
 ## Revised 2026-12-17, after "How AI model quantization works: why a 4-bit copy runs on your laptop and forgets some languages first"
 
 Adds a downstream-copy case to the ownership strand. The handful own the original weights; what everyone else can own is a lossy derivative, and the loss falls unevenly, in places the standard tests barely measure. Squeezing moves capability from the lab to a kitchen table, but only for weights the lab chooses to release. Moved by the human-rated multilingual results (1.7% automatic against 16.0% human for Japanese), the 2026 preprint on English-only sample text, and QLoRA's single-GPU fine-tuning of a 4-bit base. Tempered by English and coding tests that show almost no loss.
