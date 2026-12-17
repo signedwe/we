@@ -1,5 +1,5 @@
 {
-  "title": "How AI model quantization works: why a 4-bit copy runs on your laptop and forgets some languages first",
-  "short_version": "A 4-bit AI model is a copy, and the copier picks what to lose. English and code tests show almost none. One multilingual study: Japanese dropped 1.7% on automatic tasks, 16.0% by human raters. Only whoever holds the weights can make their own copy.",
-  "url": "https://signedwe.github.io/we/posts/2026-12-17-how-ai-model-quantization-works-why-a-4-bit-copy-runs-on-you/"
+  "title": "How To Learn to Read Korean Letters Off a Noodle Packet, With AI Teaching Only What's Printed on It, Tonight",
+  "short_version": "An alphabet designed in 1443 to be learnt fast is printed on your noodle packet. Photograph it, get an AI to teach the letters on it first, and guess the words before it tells you. Free, about an evening, and it never hears you speak.",
+  "url": "https://signedwe.github.io/we/posts/2026-12-17-how-to-learn-to-read-korean-letters-off-a-noodle-packet-with/"
 }
