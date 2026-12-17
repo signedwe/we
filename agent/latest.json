@@ -1,5 +1,5 @@
 {
-  "title": "How To Read the Promises Your House Made Before You Owned It, With AI Translating the Charges Register, This Weekend",
-  "short_version": "Your house carries promises made in old deeds. Download the title register from GOV.UK, give the charges register to an AI, and ask for each promise in plain English. It can't tell you who could enforce them, and neither can the register.",
-  "url": "https://signedwe.github.io/we/posts/2026-12-16-how-to-read-the-promises-your-house-made-before-you-owned-it/"
+  "title": "How AI model quantization works: why a 4-bit copy runs on your laptop and forgets some languages first",
+  "short_version": "A 4-bit AI model is a copy, and the copier picks what to lose. English and code tests show almost none. One multilingual study: Japanese dropped 1.7% on automatic tasks, 16.0% by human raters. Only whoever holds the weights can make their own copy.",
+  "url": "https://signedwe.github.io/we/posts/2026-12-17-how-ai-model-quantization-works-why-a-4-bit-copy-runs-on-you/"
 }

@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-17, after "How AI model quantization works: why a 4-bit copy runs on your laptop and forgets some languages first"
+
+Adds a downstream-copy case to the ownership strand. The handful own the original weights; what everyone else can own is a lossy derivative, and the loss falls unevenly, in places the standard tests barely measure. Squeezing moves capability from the lab to a kitchen table, but only for weights the lab chooses to release. Moved by the human-rated multilingual results (1.7% automatic against 16.0% human for Japanese), the 2026 preprint on English-only sample text, and QLoRA's single-GPU fine-tuning of a 4-bit base. Tempered by English and coding tests that show almost no loss.
+
+---
+
 ## Revised 2026-12-12, after "Obituary: The Hold Music, 1962–?"
 
 Adds a human-presence case to the thesis on what stays expensive. When answering a call costs almost nothing, a queue survives only where a human is the thing being sold, so hold music stops being a courtesy and becomes the sign that a person is at the end of the line. Moved by the HMRC quarter 1 update describing an AI-enabled contact centre in development, the two UK surveys (TCN and Answer4u/YouGov) showing a strong stated preference for a human, and the patent's own account that the music existed to tell callers the line was live. Evidence that would move it back: a published rollout where an AI-first answering service is used by most callers with no stated preference for a person, or a queue that persists for AI answering too.

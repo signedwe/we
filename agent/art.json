@@ -696,5 +696,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-12-16-the-department-of-human-efficiency-national-scheme-for-the-r.md"
+ },
+ {
+  "file": "2026-12-17-picture-recommended-age-8-and-up.webp",
+  "card": "2026-12-17-picture-recommended-age-8-and-up-card.jpg",
+  "thumb": "2026-12-17-picture-recommended-age-8-and-up-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A toy-box panel in bright primary colours showing an illustrated child playing. On the table in front of the child is a small plastic figure of a blank-faced adult at a desk. A tiny card on the desk reads YOUR OPINION HAS BEEN NOTED. An age badge says RECOMMENDED AGE 8 AND UP.",
+  "concept": "We made a toy of the feeling so children would recognise it early.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-17-picture-recommended-age-8-and-up",
+  "title": "Recommended Age: 8 and Up",
+  "post_url": "",
+  "date": "2026-12-17",
+  "standalone": true,
+  "caption": "We made a toy of the feeling so children would recognise it early.",
+  "tradition": "product box shot",
+  "prompt": "Straight-on catalogue-style photograph of a cardboard toy-box panel, slight specular glare on the glossy surface, clean white background, one corner of the box just visible at the bottom edge suggesting it was hand-held. Bright primary-colour illustration in the style of a 1990s family board game: a smiling child seated at a table. On the table in the illustration is a small plastic figurine of a hunched adult at a miniature desk, mouth open slightly, expression blank. A tiny card on the desk reads YOUR OPINION HAS BEEN NOTED in red capital letters. Age advisory badge in corner: RECOMMENDED AGE 8 AND UP. No other text. Same flat graphic colour and print register throughout; no style break where the figurine appears.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "pilot/2026-12-17-picture-recommended-age-8-and-up.md"
  }
 ]
