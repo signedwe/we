@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-18, after "A Model Holds No Copy of What It Learned From, So Creators Need a Right That Doesn't Count Copies"
+
+Adds a copy-layer case to the rules-born-as-prices method. Copyright priced the expensive step, copying. A model drops that step and keeps the pattern, so a right that counts copies can't see what was taken. Moved by the 3.44GB against 220TB figures, Getty's concession that the model holds no copy, and the Court of Appeal holding that an article is tangible. Tempered by memorisation research and the memorised cases the court left open. The hold Britain has is the customer, not the server.
+
+---
+
 ## Revised 2026-12-17, after "A Premium on AI Loss of Control Would Measure How Much Risk Reinsurers Will Hold, Not Danger, and the Treasury Would Be the Insurer"
 
 Adds a backstop case to the accountability thread. A risk too big and too new for the market to price ends with the state as the unnamed insurer, and whoever certifies the trigger event decides what gets paid. Moved by Pool Re's uncapped Treasury guarantee and Treasury certification role, the 2016 nuclear liability tiers (state share of the first-year pot 53 per cent), and the absence in Ball's essay and its write-ups of any named certifier for a loss-of-control event. Tempered by Pool Re paying the Treasury for the guarantee and never drawing on it.
