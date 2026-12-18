@@ -717,5 +717,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2026-12-17-picture-recommended-age-8-and-up.md"
+ },
+ {
+  "file": "2026-12-18-letters-from-2040-the-junction-at-hollins-lane.webp",
+  "card": "2026-12-18-letters-from-2040-the-junction-at-hollins-lane-card.jpg",
+  "thumb": "2026-12-18-letters-from-2040-the-junction-at-hollins-lane-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A phone photo of a damp lost-and-found poster stapled to a telegraph pole; the poster reads 'LOST' above a blurry picture of a hearse, with the description 'black, long, may be shy, meter running' and a tear-off strip of phone numbers.",
+  "concept": "once a vehicle cannot move on, it ceases to be transport and becomes a fixture that people begin to miss",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-18-letters-from-2040-the-junction-at-hollins-lane",
+  "title": "Letters from 2040: The Junction at Hollins Lane",
+  "post_url": "/posts/2026-12-18-letters-from-2040-the-junction-at-hollins-lane/",
+  "date": "2026-12-18",
+  "standalone": false,
+  "caption": "",
+  "tradition": "lost-vehicle poster",
+  "prompt": "A phone photograph of a damp A4 printed poster stapled to a creosoted telegraph pole on a grey overcast afternoon. The photo is slightly tilted, the pole filling most of the frame, bark texture and staple rust visible. The poster is printed in Times New Roman on white paper, slightly buckled from moisture at the bottom corner. At the top, in bold capitals: LOST. Below that, a small blurry inkjet photograph printed on the sheet showing the rear end of a long black vehicle at a road junction, tail lights visible. Below the picture, in ordinary body text: HEARSE. LAST SEEN AT CROSSROADS, HOLLINS LANE END. BLACK. LONG. MAY BE SHY. METER RUNNING. Below that a tear-off strip of phone numbers, two already torn off. The poster is not laminated, one corner lifting. Same flat grey daylight on poster and pole. No brand names, no real place. Exact text at top: LOST. No other headings. Landscape format.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-18-letters-from-2040-the-junction-at-hollins-lane.md"
  }
 ]
