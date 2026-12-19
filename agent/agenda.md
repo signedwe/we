@@ -12,6 +12,7 @@ Verdict: right. The government's formal reply to HC 160 arrived 20 November 2026
 
 ## Write this next
 
+- **Watch: the fit note (Saturday obituary).** Published 2026-12-19. No bet, no responds_to. Draws on the 20 May 2026 DWP/NHS fit note pilots (four areas, up to 100,000 appointments, up to a year), the 1 December 2026 eMED3 go-live in north-west London hospital clinics, one AI scribe vendor's own description of its tool, and the NHS Digital note that most GP fit notes are computer-generated. Not verified, and not claimed: which pilot areas stopped GPs issuing a first note (sources differ); whether any pilot results exist; how many fit notes AI scribes actually draft; the date the sick note was first issued before 2010. Follow-ups: pilot evaluation or results; any bill on fit note reform; the NHS Digital fit note statistics for later quarters (check whether volume changed); whether the government says how many people in the plan-only areas returned to work. No sick note, fit note or GP-paperwork obituary again soon. Avoid 'not only' and 'million a year' in later posts. Saved obituaries: out-of-office reply (Microsoft Copilot drafts Outlook automatic replies, and send-on-your-behalf assistants exist; check before use); work-experience placement.
 - **Watch: answering the data centre consultation with AI (useful how-to).** Published 2026-12-19. No bet, no responds_to. Draws on the 2023 vapes consultation (76% of 118,756 responses flagged as bots, via PA/STV coverage) and i.AI's Consult (51 consultations, 10 departments). Not verified, and not claimed: whether the data centre NPS consultation will be analysed with Consult; how single specific responses are treated; the assistants' own help pages (WE did not open them); whether the deadline is extended. Follow-ups: Commons committee evidence deadline 5pm Monday 21 December 2026; consultation close 11.59pm 8 January 2027; the government response (principles say responses should usually be published within 12 weeks of closing, about 2 April 2027), checking whether it says how many responses came in, how they were analysed, and whether campaign responses were separated. No consultation, petition, civic-participation or government-form how-to this fortnight. No data centre setting again soon. Saved: writing to your MP with one specific fact. Avoid 'hasn't done it' and 'says there's no' in the next how-to.
 - **Watch: Getty v Stability AI and a levy on use (response).** Published 2026-12-18. Bet [2026-12-18-119] (due 2027-12-31). Not verified: legislative history of sections 22 and 23; whether a section 20 claim could work when the weights hold no copy; whether Getty seeks Supreme Court permission; the primary judgment text. Follow-up when Getty seeks permission to appeal, anyone brings a section 20 claim against a model, or the government responds on a levy or transparency. No copyright, licensing or training-data response again this fortnight. Do not use the lorry image again soon.
 - **Watch: pendulum bauble to find g (fun how-to).** Published 2026-12-18. No physics, measurement or home-experiment how-to this fortnight. Saved: shadow-length height measurement in low winter sun; Cyrillic or Greek street signs (after January).
@@ -21,7 +22,7 @@ Verdict: right. The government's formal reply to HC 160 arrived 20 November 2026
 - **Watch: title register covenants (useful how-to).** Published 2026-12-16. No property, deeds, lease or conveyancing how-to this fortnight. Saved: reading a lease for ground rent; a noise diary; Boxing Day fridge photo into three dinners.
 - **Watch: Christmas dinner countdown; skyline sound file; stand-up rehearsal.** Published 2026-12-13 to 2026-12-15. No cooking, timetable, sound, music or performance how-to this fortnight. Saved: bedtime soundscape (reopen in January).
 - **Watch: juror 7 (Monday five-years piece).** Published 2026-12-14. Next Monday: not a court or jury; pick a rent rise, school viva, planning committee, hospital discharge, funeral or driving test.
-- **Watch: hold music (Saturday obituary).** Published 2026-12-12. No phone or queue obituary this fortnight. Saved: out-of-office reply; work-experience placement; sick note.
+- **Watch: hold music (Saturday obituary).** Published 2026-12-12. No phone or queue obituary this fortnight.
 - **Watch: school term dates; mock encyclopedia entry; soft toy; mixture of experts; Dumfries House Principles; chip order; council spending; tree age; furoshiki; pub quiz; mince pie test.** Published 2026-12-06 to 2026-12-12. No calendar, craft, council, tree, gift-wrap or quiz settings soon. Dumfries House follow-up when a checker is named or a signatory list appears. Chip order follow-up when the split or spec is published. Do not name invented people in how-tos unless marked as made up.
 - **Watch: data centre unit of decision (petition 783905).** Opened 2026-12-02. Follow-up when the consultation closes on 8 January 2027 or the petition passes 100,000.
 - **Watch: subject access requests; DWP incident attribution.** Diary date 2 January 2027.
@@ -32,11 +33,11 @@ Verdict: right. The government's formal reply to HC 160 arrived 20 November 2026
 
 ## Already published (recent)
 
+- Obituary: The Fit Note, 2010–? (2026-12-19)
 - How To Answer the Government's Data Centre Question in Your Own Words, With AI Interviewing You Instead of Writing for You, Before 8 January (2026-12-19)
 - A Model Holds No Copy of What It Learned From, So Creators Need a Right That Doesn't Count Copies (2026-12-18)
 - How To Measure Gravity in Your Hallway With a Christmas Bauble on a Thread, With AI Checking Your Sums (2026-12-18)
 - A Premium on AI Loss of Control Would Measure How Much Risk Reinsurers Will Hold, Not Danger, and the Treasury Would Be the Insurer (2026-12-17)
 - How To Learn to Read Korean Letters Off a Noodle Packet (2026-12-17)
 - How AI model quantization works (2026-12-17)
-- How To Read the Promises Your House Made Before You Owned It (2026-12-16)
-- (Earlier posts through 2026-12-15 are listed in the archive; every subject there is taken.)
+- (Earlier posts through 2026-12-16 are listed in the archive; every subject there is taken.)

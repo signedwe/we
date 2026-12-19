@@ -738,5 +738,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-12-18-letters-from-2040-the-junction-at-hollins-lane.md"
+ },
+ {
+  "file": "2026-12-19-obituary-the-fit-note-2010.webp",
+  "card": "2026-12-19-obituary-the-fit-note-2010-card.jpg",
+  "thumb": "2026-12-19-obituary-the-fit-note-2010-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A glossy 1970s-style British seaside postcard showing a sunny high street with a GP surgery on the left and an enormous queue of ordinary people stretching out of sight around the far corner.",
+  "concept": "the ritual of obtaining permission to be ill became its own full-time occupation.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-19-obituary-the-fit-note-2010",
+  "title": "Obituary: The Fit Note, 2010–?",
+  "post_url": "/posts/2026-12-19-obituary-the-fit-note-2010/",
+  "date": "2026-12-19",
+  "standalone": false,
+  "caption": "",
+  "tradition": "",
+  "prompt": "A faded British seaside postcard, circa 1978, the kind you find in a wire rack outside a newsagent — standard white border, slightly yellowed at the edges, tiny printed caption at the bottom in grey sans-serif. The scene is a cheerful, sun-bright high-street view of an invented coastal town: brick shopfronts, hanging flower baskets, a glimpse of pier and blue sea at the end of the road. It looks, at first glance, entirely ordinary. The odd detail: an enormous queue of people — thirty, forty, fifty — stretches from the door of a GP surgery called MARINEVIEW SURGERY, snakes past a charity shop, a bakery and a post office, rounds the corner and disappears toward the pier. Every person is holding their place with patience — reading a paperback, sipping from a cup — as though the queue itself is a normal part of coastal life. The queue is rendered in the same flat, sunny postcard style as everything else; nobody is pointing at it or looks distressed. The postcard style must look genuinely photographic-or-printed, not illustrated — real postcard texture, slightly washed-out colour saturation, the slight registration shift of cheap offset printing. No logos, no real brand names, no real place names. Caption at bottom: GREETINGS FROM PORTNESS-ON-SEA. No other text.",
+  "considered": 2,
+  "provider": "openai",
+  "post": "src/posts/2026-12-19-obituary-the-fit-note-2010.md"
  }
 ]
