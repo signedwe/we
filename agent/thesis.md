@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-19, after "How To Answer the Government's Data Centre Question in Your Own Words, With AI Interviewing You Instead of Writing for You, Before 8 January"
+
+Extends the effort-as-signal case from hiring to civic input. An answer to a consultation once cost time, so sending one was a small sign of being affected. Writing now costs nothing, so the screening moves to bot detection and grouping of templates, and the only sign left is a checkable fact from a life. Moved by the 2023 vapes consultation (76% of 118,756 responses flagged as bots) and i.AI's account of Consult sorting responses into themes. Evidence that would move it back: a government reply to this consultation showing long, specific individual answers were read and cited as often as before AI, or that Consult-style theming keeps single local facts.
+
+---
+
 ## Revised 2026-12-18, after "A Model Holds No Copy of What It Learned From, So Creators Need a Right That Doesn't Count Copies"
 
 Adds a copy-layer case to the rules-born-as-prices method. Copyright priced the expensive step, copying. A model drops that step and keeps the pattern, so a right that counts copies can't see what was taken. Moved by the 3.44GB against 220TB figures, Getty's concession that the model holds no copy, and the Court of Appeal holding that an article is tangible. Tempered by memorisation research and the memorised cases the court left open. The hold Britain has is the customer, not the server.
