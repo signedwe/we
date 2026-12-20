@@ -17,7 +17,7 @@ the file when published.
 - Deep Blue and Kasparov, 1997: what the match proved and what it did not [done 2026-11-29 2026-11-29-deep-blue-vs-kasparov-1997-what-the-chess-match-proved-and-w.md]
 - Leibniz's calculating machine and the dream of a language of thought [done 2026-12-06 2026-12-06-leibnizs-calculating-machine-and-the-characteristica-univers.md]
 - Ada Lovelace's note G and "the Analytical Engine has no pretensions to originate anything" [done 2026-12-13 2026-12-13-ada-lovelace-note-g-1843-and-turings-lady-lovelace-objection.md]
-- The 1973 to 1974 DARPA cuts: the Mansfield amendment and the speech understanding programme
+- The 1973 to 1974 DARPA cuts: the Mansfield amendment and the speech understanding programme [done 2026-12-20 2026-12-20-darpa-ai-funding-cuts-1973-74-mansfield-amendment-and-the-sp.md]
 - Shakey the robot at SRI, 1966 to 1972
 - The Chinese Room, 1980: Searle's argument and its thirty replies
 - Boole's laws of thought and the algebra that became the circuit

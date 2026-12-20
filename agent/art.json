@@ -780,5 +780,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2026-12-20-picture-notice-of-temporary-suspension.md"
+ },
+ {
+  "file": "2026-12-20-darpa-ai-funding-cuts-1973-74-mansfield-amendment-and-the-sp.webp",
+  "card": "2026-12-20-darpa-ai-funding-cuts-1973-74-mansfield-amendment-and-the-sp-card.jpg",
+  "thumb": "2026-12-20-darpa-ai-funding-cuts-1973-74-mansfield-amendment-and-the-sp-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A worn greenish-brown banknote photographed flat on a wooden surface; the engraved portrait in the centre shows a man in a suit with his mouth open and one hand raised mid-sentence.",
+  "concept": "The currency of an entire research programme was a promise spoken aloud before anyone knew if it could be kept.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-20-darpa-ai-funding-cuts-1973-74-mansfield-amendment-and-the-sp",
+  "title": "A Lesson Administered: the Mansfield Amendment, the Speech Understanding Programme, and DARPA's First Reckoning with AI",
+  "post_url": "/history/2026-12-20-darpa-ai-funding-cuts-1973-74-mansfield-amendment-and-the-sp/",
+  "date": "2026-12-20",
+  "standalone": false,
+  "caption": "",
+  "tradition": "banknote",
+  "prompt": "Flat-lay photograph of a single paper banknote, shot under warm overhead light on a scratched wooden desk, slightly off-centre, one corner curled. The note is from an invented issuing authority, denomination 5, greenish-brown ink, fine-line guilloche border, watermark visible if you look. Serial number in small type bottom left. The central portrait, engraved in the usual stipple style, shows a middle-aged man in a suit jacket, mouth clearly open mid-speech, one hand raised palm-out as if making a point, frozen in the act of talking. Same ink, same engraving weight as everything else on the note. No glow, no colour shift. Text reads FIVE UNITS across the bottom, NO OTHER TEXT. Must look like a real, unretouched banknote photograph. Landscape format.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/history/2026-12-20-darpa-ai-funding-cuts-1973-74-mansfield-amendment-and-the-sp.md"
  }
 ]
