@@ -759,5 +759,26 @@
   "considered": 2,
   "provider": "openai",
   "post": "src/posts/2026-12-19-obituary-the-fit-note-2010.md"
+ },
+ {
+  "file": "2026-12-20-picture-notice-of-temporary-suspension.webp",
+  "card": "2026-12-20-picture-notice-of-temporary-suspension-card.jpg",
+  "thumb": "2026-12-20-picture-notice-of-temporary-suspension-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A laminated council notice stapled to a noticeboard, listing Bulky Waste Collection, Loneliness, and Street Lighting Maintenance as services under temporary suspension, with Loneliness given an estimated resumption date of spring, subject to review.",
+  "concept": "When the machines handle enough of daily life, even loneliness starts to look like a service outage.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-20-picture-notice-of-temporary-suspension",
+  "title": "Notice of Temporary Suspension",
+  "post_url": "",
+  "date": "2026-12-20",
+  "standalone": true,
+  "caption": "When the machines handle enough of daily life, even loneliness starts to look like a service outage.",
+  "tradition": "council closure notice",
+  "prompt": "Laminated A4 public notice stapled to a wooden noticeboard, slightly rain-warped at the bottom corner, photographed straight-on with a phone in flat overcast daylight, mild barrel distortion, faint reflection of the photographer's sleeve in the laminate. Cream paper, pale yellow header bar, dense bureaucratic sans-serif throughout. Header reads: NOTICE OF TEMPORARY SERVICE SUSPENSION. Body lists three items as a numbered table: 1. BULKY WASTE COLLECTION — RESUMED 14 MARCH. 2. LONELINESS — ESTIMATED RESUMPTION SPRING, SUBJECT TO REVIEW. 3. STREET LIGHTING MAINTENANCE — ONGOING. Footer line: RESIDENTS WITH URGENT ENQUIRIES SHOULD CONTACT THE RELEVANT DEPARTMENT. One staple through the top-left corner, one missing staple hole top-right. Slight foxing at the bottom edge. No other text. Realistic documentary photograph, no graphic enhancement.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "pilot/2026-12-20-picture-notice-of-temporary-suspension.md"
  }
 ]

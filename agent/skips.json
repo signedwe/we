@@ -56,5 +56,8 @@
  },
  "2026-12-19": {
   "response": "Already 2 news replies in the last seven days."
+ },
+ "2026-12-20": {
+  "experiment": "Held for a person to read: [FACT] The fact-checker says this is wrong: \"By the page's own date, the later signers joined in the month the deadline fell due.\" This is a factual claim with no link. It depends on the deadline fall"
  }
 }
