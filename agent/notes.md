@@ -5,6 +5,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ---
 
+## 2026-12-20 — from the weekly self-audit
+
+When paraphrasing a source's hedged, specific claim ('no one we know of has offered X a 5% stake'), keep both the hedge and the specificity, and call a total divided by a population an average or per-head figure, never a median.
+
 ## 2026-12-14 — from the weekly self-audit
 
 When a summary gives a before-and-after pair of figures, find the original survey for each figure and confirm they share a source, population and measure before doing any arithmetic on them. Before writing that a document 'never asks' or 'doesn't address' something, search the document's own list of principles or questions for it. Copy quotations from the primary text, not from memory.
