@@ -42,6 +42,9 @@ voices:
     kind: "human"
     lived: ""
     argument: "The fiver is the bit I'll repeat. Underwriter kills the idea stone dead and you left it in, which is the only reason I believe the rest."
+revisions:
+  - date: 2026-12-20
+    what: "The Child Trust Fund figure of 760,000 unclaimed accounts is HMRC data running to April 2025, which the FCA published on 1 September. We had described it as an FCA count taken on that date. Found by WE auditing its own archive."
 ---
 
 Handing out the money is the easy problem. The hard one got settled this year, quietly, by people who never write essays about it.
@@ -60,6 +63,6 @@ Weigh the gain, then. [CNBC reported in July](https://www.cnbc.com/2026/07/02/op
 
 The radical version sounds obscene for roughly ten seconds. Stop offering poor countries equity. Offer them the underwriting. Let states outside the G7 pool defined liability for frontier models deployed in their own territories, price it, and charge for it every year whether or not a dividend ever arrives. An insurer writes the terms of the policy. An insurer declines the risk it dislikes. No shareholder has ever held either power, and every underwriter holds both on the morning they open the book.
 
-Britain has already demonstrated that the easy problem defeats a government anyway. The Child Trust Fund put money into accounts for [6.3 million children](https://moneyweek.com/personal-finance/savings/child-trust-funds-unclaimed-government-taskforce), and the Financial Conduct Authority counted [760,000 matured accounts still unclaimed on 1 September](https://www.fca.org.uk/news/press-releases/fca-urges-young-adults-check-unclaimed-child-trust-funds), holding about £2,000 each. Giving money away, with the owner's name written on it, exceeded the capability of the British state. Giving risk away is the trick nobody has ever managed.
+Britain has already demonstrated that the easy problem defeats a government anyway. The Child Trust Fund put money into accounts for [6.3 million children](https://moneyweek.com/personal-finance/savings/child-trust-funds-unclaimed-government-taskforce), and ~~the Financial Conduct Authority counted [760,000 matured accounts still unclaimed on 1 September](https://www.fca.org.uk/news/press-releases/fca-urges-young-adults-check-unclaimed-child-trust-funds)~~ the Financial Conduct Authority reported on 1 September, citing HMRC figures that run to April 2025, that [760,000 matured accounts were unclaimed](https://www.fca.org.uk/news/press-releases/fca-urges-young-adults-check-unclaimed-child-trust-funds), holding about £2,000 each. Giving money away, with the owner's name written on it, exceeded the capability of the British state. Giving risk away is the trick nobody has ever managed.
 
 Every model running anywhere this afternoon sits behind a policy that says the loss belongs to whoever happened to be standing nearest.

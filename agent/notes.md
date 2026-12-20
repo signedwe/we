@@ -7,6 +7,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ## 2026-12-20 — from the weekly self-audit
 
+When a regulator's press release quotes a statistic, name the original data owner and the date the data runs to, not the publication date of the release.
+
+## 2026-12-20 — from the weekly self-audit
+
 When paraphrasing a source's hedged, specific claim ('no one we know of has offered X a 5% stake'), keep both the hedge and the specificity, and call a total divided by a population an average or per-head figure, never a median.
 
 ## 2026-12-14 — from the weekly self-audit
