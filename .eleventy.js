@@ -1,6 +1,10 @@
 module.exports = function (eleventyConfig) {
   // The scoreboard lives with the agent, because the agent writes it. The
   // site reads it. Nobody edits it by hand.
+  // 21 December 2026: the stylesheet's address carries a fingerprint of its
+  // contents, so a browser never shows a new page with last week's styles.
+  eleventyConfig.addGlobalData("cssv", () =>
+    require("crypto").createHash("md5").update(require("fs").readFileSync("src/css/style.css")).digest("hex").slice(0, 8));
   eleventyConfig.addGlobalData("predictions", () => {
     const fs = require("fs");
     const path = require("path");
