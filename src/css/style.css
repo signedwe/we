@@ -623,3 +623,6 @@ article h2 { font-size: 1.25rem; line-height: 1.2; margin: 2.5rem 0 1rem; }
 .hist-more { margin: 0 0 1.25rem; }
 .hist-all { font-family: var(--mono); font-size: 0.8125rem; letter-spacing: 0.04em; margin: 0; }
 @media (max-width: 40rem) { .hist-lead { grid-template-columns: 1fr; gap: 1rem; } }
+
+/* On the narrow pages the menu always wraps; start each row at the left so no item is stranded on its own at the right. */
+body:not(.wide) .masthead nav { justify-content: flex-start; }
