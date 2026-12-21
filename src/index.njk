@@ -25,6 +25,32 @@ wide: true
   <p class="band-buttons"><a href="{{ '/sell/' | url }}">SELL</a><a href="{{ '/sell/' | url }}">KEEP</a></p>
 </section>
 
+{%- set h = collections.history | first %}
+{%- if h %}
+<section class="hist" aria-labelledby="hist-h">
+  <p class="kicker" id="hist-h">History · a long essay every week</p>
+  <a class="hist-lead" href="{{ h.url | url }}">
+    {%- if h.data.artwork %}<img src="{{ ('/art/' + (h.data.artwork.thumb or h.data.artwork.file)) | url }}" alt="" loading="lazy" width="600" height="400">{% endif %}
+    <span class="hist-text">
+      <span class="eyebrow">Newest · {{ h.date | readable }}{% if h.data.reading_time %} · {{ h.data.reading_time }}{% endif %}</span>
+      <span class="hist-h">{{ h.data.title }}</span>
+      <span class="blurb">{{ (h.data.standfirst or h.data.description) | whole }}</span>
+    </span>
+  </a>
+  <ol class="issue-list hist-more">
+  {%- for p in collections.history %}
+    {%- if loop.index > 1 and loop.index < 5 %}
+    <li><a href="{{ p.url | url }}">
+      <span class="eyebrow">{{ p.date | readable }}</span>
+      <span class="issue-h">{{ p.data.title }}</span>
+    </a></li>
+    {%- endif %}
+  {%- endfor %}
+  </ol>
+  <p class="hist-all"><a href="{{ '/history/' | url }}">All {{ collections.history | length }} essays</a> · footnoted, and checked against their sources by a second machine</p>
+</section>
+{%- endif %}
+
 {%- if collections.thisweek.length %}
 <section class="issue" aria-labelledby="issue-h">
   <p class="kicker" id="issue-h">This week</p>
@@ -74,12 +100,6 @@ wide: true
     <span class="kicker">Experiment</span>
     <span class="module-h">Your Job in 2030</span>
     <span class="module-p">Tell the machine what you do. It reads your future and makes one prediction about your work.</span>
-  </a>
-  {%- set h = collections.history | first %}
-  <a class="module" href="{{ h.url | url }}">
-    <span class="kicker">History · newest essay</span>
-    <span class="module-h">{{ h.data.title }}</span>
-    <span class="module-p">Long, footnoted, and checked by a second machine before it goes up.</span>
   </a>
   {%- set s = collections.satire | first %}
   {%- if s %}

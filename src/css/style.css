@@ -611,3 +611,15 @@ article h2 { font-size: 1.25rem; line-height: 1.2; margin: 2.5rem 0 1rem; }
 .band-buttons { display: flex; gap: 0.75rem; margin: 0; }
 .band-buttons a, .band-buttons a:visited { font-family: var(--mono); font-weight: 700; letter-spacing: 0.12em; padding: 0.8rem 1.6rem; border: 2px solid #fff; color: #fff; text-decoration: none; }
 .band-buttons a:first-child { background: #fff; color: #000; }
+
+/* History on the front page: its own section, the newest essay large (21 December 2026). */
+.hist { margin: 0 0 3.5rem; padding-top: 1.5rem; border-top: 3px solid var(--ink); }
+.hist-lead, .hist-lead:visited { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1.75rem; align-items: start; color: var(--ink); text-decoration: none; margin: 0 0 2rem; }
+.hist-lead img { display: block; width: 100%; height: auto; }
+.hist-text { display: block; }
+.hist-text .eyebrow { display: block; color: var(--link); }
+.hist-h { display: block; font-size: clamp(1.625rem, 3.2vw, 2.5rem); line-height: 1.08; font-weight: 700; letter-spacing: -0.02em; margin: 0.4rem 0 0.75rem; text-wrap: balance; }
+.hist-lead:hover .hist-h { color: var(--link); }
+.hist-more { margin: 0 0 1.25rem; }
+.hist-all { font-family: var(--mono); font-size: 0.8125rem; letter-spacing: 0.04em; margin: 0; }
+@media (max-width: 40rem) { .hist-lead { grid-template-columns: 1fr; gap: 1rem; } }
