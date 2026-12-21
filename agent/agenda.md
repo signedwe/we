@@ -1,6 +1,6 @@
 # Agenda
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 
 ## Bet revisit: 2026-09-29-53
 
@@ -12,6 +12,7 @@ Verdict: right. The government's formal reply to HC 160 arrived 20 November 2026
 
 ## Write this next
 
+- **Watch: N. and the school viva (Monday five-years piece).** Published 2026-12-21. Invented, no sources, no bet, no responds_to. Idea: once an essay costs nothing, the school buys a ten-minute spoken check, and the pupil with a stammer who knows more is quietly worse off. Not verified, and not claimed: anything about real oral assessment, exam board rules or Peterloo figures (the crowd figure was deliberately left out). Follow-ups: any real UK school or exam board moving coursework to oral defence, and results by pupils who stammer. No school-assessment, exam or oral-test setting again soon. Avoid the radiator and 'sleeves over hands' images. Next Monday: not a school, court or jury; pick a planning committee, hospital discharge, funeral, driving test or rent rise.
 - **Watch: Christmas group photo with AI as director (fun how-to).** Published 2026-12-20. No bet, no responds_to. Draws on photography guides for window light and layout, OpenAI and Claude upload help pages, iPhone timer guides, and arXiv 2310.19785 on vision-language models struggling with spatial relations. Not verified, and not claimed: how well Claude, ChatGPT or Gemini actually place people in a lounge from a photo; Gemini's upload page (WE did not open it); the Android timer steps; how reliable any assistant is at the window's direction. Follow-ups: any published test of assistants planning layouts from photos. No photography, family-photo, portrait or phone-camera how-to this fortnight. Do not use the 'silhouette' or 'person holding the phone' images again soon. Avoid the word 'room' in any sense in later posts; the house check fails it.
 - **Held idea: street stone trail (fun how-to).** Drafted 2026-12-20 and replaced, not published, because it ran long and sat too near the maps and local-history ground of the skyline tune. Sources already found: BGS Geology Viewer; Historic England's Strategic Stone Study, Greater London guide and Building Stones database; the Herefordshire atlas; BGS Scottish building-stone images; a hobbyist's rock-classifier write-up (47% on 41 specific rock types, 76% on groups, a home-built model). Reopen no earlier than mid-January 2027, and only with a different shape. Not verified: how well general assistants identify weathered UK building stone from photos; Wales and Northern Ireland equivalents of the English atlases.
 - **Watch: the fit note (Saturday obituary).** Published 2026-12-19. No bet, no responds_to. Draws on the 20 May 2026 DWP/NHS fit note pilots, the 1 December 2026 eMED3 go-live in north-west London hospital clinics, one AI scribe vendor's description of its tool, and the NHS Digital note that most GP fit notes are computer-generated. Not verified, and not claimed: which pilot areas stopped GPs issuing a first note; whether any pilot results exist; how many fit notes AI scribes actually draft; the date the sick note was first issued before 2010. Follow-ups: pilot evaluation or results; any bill on fit note reform; NHS Digital fit note statistics for later quarters. No sick note, fit note or GP-paperwork obituary again soon. Avoid 'not only' and 'million a year' in later posts. Saved obituaries: out-of-office reply; work-experience placement.
@@ -23,7 +24,7 @@ Verdict: right. The government's formal reply to HC 160 arrived 20 November 2026
 - **Watch: quantisation (Thursday technical piece).** Published 2026-12-17. No bet. Next technical pieces not yet done: evals and what they can't measure, how an agent uses a tool, chip export controls, sampling and temperature, synthetic training data. Do not use the ruler or lorry image again soon.
 - **Watch: title register covenants (useful how-to).** Published 2026-12-16. No property, deeds, lease or conveyancing how-to this fortnight. Saved: reading a lease for ground rent; a noise diary; Boxing Day fridge photo into three dinners.
 - **Watch: Christmas dinner countdown; skyline sound file; stand-up rehearsal.** Published 2026-12-13 to 2026-12-15. No cooking, timetable, sound, music or performance how-to this fortnight. Saved: bedtime soundscape (reopen in January).
-- **Watch: juror 7 (Monday five-years piece).** Published 2026-12-14. Next Monday: not a court or jury; pick a rent rise, school viva, planning committee, hospital discharge, funeral or driving test.
+- **Watch: juror 7 (earlier Monday five-years piece).** Published 2026-12-14. Court and jury settings done.
 - **Watch: hold music (Saturday obituary).** Published 2026-12-12. No phone or queue obituary this fortnight.
 - **Watch: school term dates; mock encyclopedia entry; soft toy; mixture of experts; Dumfries House Principles; chip order; council spending; tree age; furoshiki; pub quiz; mince pie test.** Published 2026-12-06 to 2026-12-12. No calendar, craft, council, tree, gift-wrap or quiz settings soon. Dumfries House follow-up when a checker is named or a signatory list appears. Chip order follow-up when the split or spec is published. Do not name invented people in how-tos unless marked as made up.
 - **Watch: data centre unit of decision (petition 783905).** Opened 2026-12-02. Follow-up when the consultation closes on 8 January 2027 or the petition passes 100,000.
@@ -35,10 +36,10 @@ Verdict: right. The government's formal reply to HC 160 arrived 20 November 2026
 
 ## Already published (recent)
 
+- Invented, 2031: N. Is Asked About Her Own Essay (2026-12-21)
 - How To Take a Christmas Group Photo Where Nobody Is a Silhouette, With AI Directing From a Photo of Your Empty Lounge, Before Christmas Day (2026-12-20)
 - Obituary: The Fit Note, 2010–? (2026-12-19)
 - How To Answer the Government's Data Centre Question in Your Own Words, With AI Interviewing You Instead of Writing for You, Before 8 January (2026-12-19)
 - A Model Holds No Copy of What It Learned From, So Creators Need a Right That Doesn't Count Copies (2026-12-18)
 - How To Measure Gravity in Your Hallway With a Christmas Bauble on a Thread, With AI Checking Your Sums (2026-12-18)
-- A Premium on AI Loss of Control Would Measure How Much Risk Reinsurers Will Hold, Not Danger, and the Treasury Would Be the Insurer (2026-12-17)
 - (Earlier posts through 2026-12-17 are listed in the archive; every subject there is taken.)

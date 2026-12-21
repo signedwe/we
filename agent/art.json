@@ -801,5 +801,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/history/2026-12-20-darpa-ai-funding-cuts-1973-74-mansfield-amendment-and-the-sp.md"
+ },
+ {
+  "file": "2026-12-21-invented-2031-n-is-asked-about-her-own-essay.webp",
+  "card": "2026-12-21-invented-2031-n-is-asked-about-her-own-essay-card.jpg",
+  "thumb": "2026-12-21-invented-2031-n-is-asked-about-her-own-essay-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A school report card half-removed from a brown envelope on a kitchen table, showing a grid of subjects in which the History attainment box contains only the word SPOKE in ordinary printed type.",
+  "concept": "The only thing left to test is the voice, and the voice is now the whole grade.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-21-invented-2031-n-is-asked-about-her-own-essay",
+  "title": "Invented, 2031: N. Is Asked About Her Own Essay",
+  "post_url": "/posts/2026-12-21-invented-2031-n-is-asked-about-her-own-essay/",
+  "date": "2026-12-21",
+  "standalone": false,
+  "caption": "",
+  "tradition": "school report card",
+  "prompt": "Snapshot taken on a mid-range phone, natural window light from the left, slight shadow under the envelope. A cream A5 school report card is half-pulled from a brown windowed envelope and lies on a wooden kitchen table with a coffee-ring stain nearby. The card has a printed grid of subjects and columns: EFFORT, ATTAINMENT, TEACHER COMMENT. Most rows are blank or show dashes. Under the subject line HISTORY the ATTAINMENT box contains the single printed word SPOKE in the same 10-point serif font as every other entry. The teacher comment column beside it is blank. The envelope is plain brown with a printed address label showing a street name and postcode, both invented. No school logo, no other text beyond column headers and the word SPOKE. Must look like an unretouched photograph of a real printed report card.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-21-invented-2031-n-is-asked-about-her-own-essay.md"
  }
 ]
