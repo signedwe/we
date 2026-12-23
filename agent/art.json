@@ -822,5 +822,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-12-21-invented-2031-n-is-asked-about-her-own-essay.md"
+ },
+ {
+  "file": "2026-12-23-picture-postcard-from-anywhere-2041.webp",
+  "card": "2026-12-23-picture-postcard-from-anywhere-2041-card.jpg",
+  "thumb": "2026-12-23-picture-postcard-from-anywhere-2041-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A glossy seaside postcard showing a sunny beach with dozens of holidaymakers, every one of them turned away from the sea and facing inland, as if that is entirely normal.",
+  "concept": "The postcard sells the holiday perfectly; only the direction every human body is turned tells you something has changed about what people look toward.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-23-picture-postcard-from-anywhere-2041",
+  "title": "Postcard from Anywhere, 2041",
+  "post_url": "",
+  "date": "2026-12-23",
+  "standalone": true,
+  "caption": "The postcard sells the holiday perfectly; only the direction every human body is turned tells you something has changed about what people look toward.",
+  "tradition": "seaside postcard",
+  "prompt": "Glossy seaside postcard, landscape format, vivid slightly oversaturated colour print in the style of 1990s British coastal tourism photography. A wide sandy beach on a bright summer day, blue sky with small white clouds, coloured bunting strung between two posts. Dozens of holidaymakers in ordinary summer clothes — towels, windbreaks, children with buckets — but every single person on the beach is turned completely away from the sea, facing inland toward the dunes, all in natural relaxed poses as if this is simply what people do at the beach. No one points or looks alarmed. The sea behind them is calm and empty. White border at the bottom. Text reads: GREETINGS FROM THE COAST. No other text. Realistic postcard print texture, slight colour bleed at edges, no glow, no collage.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "pilot/2026-12-23-picture-postcard-from-anywhere-2041.md"
  }
 ]
