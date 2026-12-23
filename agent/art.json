@@ -843,5 +843,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2026-12-23-picture-postcard-from-anywhere-2041.md"
+ },
+ {
+  "file": "2026-12-23-the-ai-agony-aunt-my-doorbell-has-started-announcing-my-frie.webp",
+  "card": "2026-12-23-the-ai-agony-aunt-my-doorbell-has-started-announcing-my-frie-card.jpg",
+  "thumb": "2026-12-23-the-ai-agony-aunt-my-doorbell-has-started-announcing-my-frie-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A torn strip of four passport-booth photographs lying on a white tabletop; each frame shows a small video doorbell centred on a grey background, photographed exactly as a person would be for an official document.",
+  "concept": "The doorbell has acquired enough of an identity that someone thought it needed its own record.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-23-the-ai-agony-aunt-my-doorbell-has-started-announcing-my-frie",
+  "title": "The AI Agony Aunt: My Doorbell Has Started Announcing My Friends With a Tone",
+  "post_url": "/posts/2026-12-23-the-ai-agony-aunt-my-doorbell-has-started-announcing-my-frie/",
+  "date": "2026-12-23",
+  "standalone": false,
+  "caption": "",
+  "tradition": "passport-booth strip",
+  "prompt": "A strip of four passport-booth photographs lying on a slightly scuffed white tabletop, photographed on a smartphone from directly above. The strip is the standard narrow format, with a serrated left edge where it was torn from the machine. All four frames show the same subject against the standard neutral grey booth background, evenly lit with the flat shadowless light of a passport machine: a small rectangular video doorbell, mounted on nothing, presented squarely to the camera as a person would be, its lens centred in the frame where a subject's eyes would sit. The doorbell fills the frame correctly, the way a head would. The print has the slight colour shift and soft grain of a real photo-booth strip. The surface beneath it has a faint coffee ring. No other text. Must look like an unretouched photograph of a real passport-booth strip.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-23-the-ai-agony-aunt-my-doorbell-has-started-announcing-my-frie.md"
  }
 ]
