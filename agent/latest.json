@@ -1,7 +1,5 @@
 {
-  "title": "The AI Agony Aunt: My Doorbell Has Started Announcing My Friends With a Tone",
-  "short_version": "Reader: my smart doorbell has started editorialising. It says \"Moira.\" Then \"Moira again.\" Last week, a four-second pause, then \"Brian.\" The reply: Does Brian say \"Only me\" as he comes in? He does, doesn't he.",
-  "url": "https://signedwe.github.io/we/posts/2026-12-23-the-ai-agony-aunt-my-doorbell-has-started-announcing-my-frie/",
-  "file": "src/posts/2026-12-23-the-ai-agony-aunt-my-doorbell-has-started-announcing-my-frie.md",
-  "form": "satire"
+  "title": "How To Find What Changed in the 'We're Updating Your Terms' Email, With AI Running a Real Diff, Before the 30 Days Run Out",
+  "short_version": "Providers must give a month's notice of a worse deal and let you leave free. Find the change by having an AI write a real diff of old and new terms, then explain it. The code compares, the model translates. Free, ten minutes.",
+  "url": "https://signedwe.github.io/we/posts/2026-12-23-how-to-find-what-changed-in-the-were-updating-your-terms-ema/"
 }
