@@ -451,7 +451,17 @@ main > h1 { font-size: 2.25rem; line-height: 1.1; letter-spacing: -0.02em; margi
 .lead-more a, .lead-more a:visited { color: var(--paper); }
 .lead-more a:hover { color: var(--link); }
 .lead-figure { display: block; }
-.lead-figure img { display: block; width: 100%; height: auto; max-height: 78vh; object-fit: cover; }
+.lead-figure img { display: block; width: 100%; height: auto; max-height: 42vh; object-fit: cover; }
+/* Wide screens: picture beside the words, whole and uncropped, so the
+   headline is on screen without scrolling (23 Dec 2026: the picture alone
+   filled the window). */
+@media (min-width: 56rem) {
+  .lead-art { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); align-items: center; }
+  .lead-art .lead-figure { order: 2; padding: 2rem 2rem 2rem 0; }
+  .lead-art .lead-figure img { max-height: none; object-fit: contain; }
+  .lead-art .lead-text { padding: clamp(1.5rem, 3.5vw, 3rem); }
+  .lead-art h1 { font-size: clamp(2rem, 3.6vw, 3.25rem); }
+}
 
 body.wide .epigraph { max-width: 44rem; margin: 0 0 2.5rem; }
 body.wide .epigraph p { font-size: clamp(1.35rem, 3vw, 2rem); line-height: 1.2; letter-spacing: -0.01em; }
