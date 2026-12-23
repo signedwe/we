@@ -33,6 +33,15 @@ sources:
     url: "https://www.laits.utexas.edu/~mbs31415/HayekUseOfKnowledgeInSociety.pdf"
   - title: "Bank of England: banknote questions"
     url: "https://www.bankofengland.co.uk/faq/banknote"
+artwork:
+  file: "2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling.webp"
+  card: "2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling-card.jpg"
+  thumb: "2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling-thumb.webp"
+  width: 1536
+  height: 1024
+  alt: "A crooked black-and-white scan of an auction catalogue page showing lot 47, a rubber-banded bundle of banknotes, described as obsolete memory storage devices, mid-20th to early 21st century, condition various."
+  concept: "Once the Ledger remembers everything, what money was for becomes as plain as a museum label, and as quaint."
+  model: "gpt-image-2.6-sunburst"
 ---
 
 *This speech is imagined. Nobody has given it. The Governor, the Ledger, the Act, the year and everything else after 2026 are invented. Everything the Governor says about the past is true, and each of those claims is linked to its source.*

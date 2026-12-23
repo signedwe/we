@@ -864,5 +864,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-12-23-the-ai-agony-aunt-my-doorbell-has-started-announcing-my-frie.md"
+ },
+ {
+  "file": "2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling.webp",
+  "card": "2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling-card.jpg",
+  "thumb": "2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A crooked black-and-white scan of an auction catalogue page showing lot 47, a rubber-banded bundle of banknotes, described as obsolete memory storage devices, mid-20th to early 21st century, condition various.",
+  "concept": "Once the Ledger remembers everything, what money was for becomes as plain as a museum label, and as quaint.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling",
+  "title": "Remarks by the Governor on the Retirement of Sterling",
+  "post_url": "/posts/2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling/",
+  "date": "2026-12-23",
+  "standalone": false,
+  "caption": "",
+  "tradition": "auction catalogue page",
+  "prompt": "Single page from a small provincial auction house catalogue, scanned or photocopied at slightly crooked angle, black and white with slightly uneven toner coverage, circa any decade from the 1980s to 2010s. The page has a lot number in bold at the top-left, followed by a grainy halftone photograph of a rubber-banded bundle of paper banknotes lying flat on a cloth-covered table, the notes themselves indistinct in the halftone. Below the photograph, a typed description in a plain serif font with a couple of typographical inconsistencies reads: Lot 47. Bundle of obsolete memory storage devices, mid-20th to early 21st century, condition various. Provenance unknown. Estimate on request. The surrounding lots are ordinary: a brass carriage clock, a set of dining chairs. The paper has a faint horizontal fold across the middle. No other text. Same flat scan grain, same uneven halftone, same typeface throughout. Must look like an unretouched scan of a real auction catalogue page.",
+  "considered": 2,
+  "provider": "openai",
+  "post": "src/posts/2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling.md"
  }
 ]
