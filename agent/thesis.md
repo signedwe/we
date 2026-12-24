@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-24, after "How AI temperature works: why the same question gets two answers, and why zero still isn't one answer"
+
+Adds a repeatability case to the thesis on what stays expensive. Output got cheap partly because servers batch strangers' requests together, and a side effect is that the same question can get different answers, most often where the model is torn. A steady answer can be had but costs speed, and the setting customers had to influence the draw is being removed from newer models. Moved by summaries of the Thinking Machines result (the post itself was not opened), the 2026 token-probability paper, Microsoft's reasoning-model documentation and the Renze and Guven temperature study. Evidence that would move it back: a provider making steady serving the default at no extra price, or evidence that answers on torn questions don't flip with batch size in production.
+
+---
+
 ## Revised 2026-12-19, after "How To Answer the Government's Data Centre Question in Your Own Words, With AI Interviewing You Instead of Writing for You, Before 8 January"
 
 Extends the effort-as-signal case from hiring to civic input. An answer to a consultation once cost time, so sending one was a small sign of being affected. Writing now costs nothing, so the screening moves to bot detection and grouping of templates, and the only sign left is a checkable fact from a life. Moved by the 2023 vapes consultation (76% of 118,756 responses flagged as bots) and i.AI's account of Consult sorting responses into themes. Evidence that would move it back: a government reply to this consultation showing long, specific individual answers were read and cited as often as before AI, or that Consult-style theming keeps single local facts.

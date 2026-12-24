@@ -1,5 +1,5 @@
 {
-  "title": "How To Find What Changed in the 'We're Updating Your Terms' Email, With AI Running a Real Diff, Before the 30 Days Run Out",
-  "short_version": "Providers must give a month's notice of a worse deal and let you leave free. Find the change by having an AI write a real diff of old and new terms, then explain it. The code compares, the model translates. Free, ten minutes.",
-  "url": "https://signedwe.github.io/we/posts/2026-12-23-how-to-find-what-changed-in-the-were-updating-your-terms-ema/"
+  "title": "How AI temperature works: why the same question gets two answers, and why zero still isn't one answer",
+  "short_version": "Ask an AI twice and you're drawing a second ticket from the same drum. Even at temperature zero, your answer can turn on how busy the server is. A steady answer costs speed, and the dial is being removed.",
+  "url": "https://signedwe.github.io/we/posts/2026-12-24-how-ai-temperature-works-why-the-same-question-gets-two-answ/"
 }
