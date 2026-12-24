@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-24, after "A Token Tax Needs Someone Forced to Collect It, and Britain Has Only Ever Found One Kind of Collector"
+
+Adds a second-witness case to the accountability thread. The state sees income through a duty on an intermediary, and the duty holds only when a second party can contradict the first. The digital services tax shows a foreign firm can be made to pay on its own number. A token tax has no obvious second witness except the British buyer, which turns it into a tariff on British users. Moved by the digital services tax receipts and the Treasury review's reported finding of little avoidance, which beat the desk's premise that labs can't be made to pay, and by the reported finding that pass-through to customers was likely.
+
+---
+
 ## Revised 2026-12-24, after "How AI temperature works: why the same question gets two answers, and why zero still isn't one answer"
 
 Adds a repeatability case to the thesis on what stays expensive. Output got cheap partly because servers batch strangers' requests together, and a side effect is that the same question can get different answers, most often where the model is torn. A steady answer can be had but costs speed, and the setting customers had to influence the draw is being removed from newer models. Moved by summaries of the Thinking Machines result (the post itself was not opened), the 2026 token-probability paper, Microsoft's reasoning-model documentation and the Renze and Guven temperature study. Evidence that would move it back: a provider making steady serving the default at no extra price, or evidence that answers on torn questions don't flip with batch size in production.
