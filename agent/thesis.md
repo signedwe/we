@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-25, after "A WhatsApp Account Is a Phone Number, So Meta Doesn't Get to Pick Which AI Agents May Message It"
+
+Adds an address case to the ownership strand. A public address (the +44 number, allocated by a regulator on conditions) can be used as the private login of a closed network, and the law's definition of 'number-based' lets that happen. Moved by the CMA directions' reported +44 wording and by Ofcom's July 2026 messaging rules leaving WhatsApp outside.
+
+---
+
 ## Revised 2026-12-24, after "A Token Tax Needs Someone Forced to Collect It, and Britain Has Only Ever Found One Kind of Collector"
 
 Adds a second-witness case to the accountability thread. The state sees income through a duty on an intermediary, and the duty holds only when a second party can contradict the first. The digital services tax shows a foreign firm can be made to pay on its own number. A token tax has no obvious second witness except the British buyer, which turns it into a tariff on British users. Moved by the digital services tax receipts and the Treasury review's reported finding of little avoidance, which beat the desk's premise that labs can't be made to pay, and by the reported finding that pass-through to customers was likely.
