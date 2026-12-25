@@ -885,5 +885,26 @@
   "considered": 2,
   "provider": "openai",
   "post": "src/posts/2026-12-23-remarks-by-the-governor-on-the-retirement-of-sterling.md"
+ },
+ {
+  "file": "2026-12-25-things-ai-has-not-fixed-as-told-by-my-nan.webp",
+  "card": "2026-12-25-things-ai-has-not-fixed-as-told-by-my-nan-card.jpg",
+  "thumb": "2026-12-25-things-ai-has-not-fixed-as-told-by-my-nan-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A mail-order catalogue page shows a dented tartan shortbread tin described as a vintage multi-purpose button repository, pre-loaded, contents non-negotiable, with a price and an order code.",
+  "concept": "some objects have so thoroughly defeated utility that they have passed into a category of their own, beyond organisation or disposal.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-25-things-ai-has-not-fixed-as-told-by-my-nan",
+  "title": "Things AI Has Not Fixed: As Told by My Nan",
+  "post_url": "/posts/2026-12-25-things-ai-has-not-fixed-as-told-by-my-nan/",
+  "date": "2026-12-25",
+  "standalone": false,
+  "caption": "",
+  "tradition": "mail-order catalogue page",
+  "prompt": "A catalogue product page, landscape crop, shot against a seamless white background with the flat, slightly overexposed studio lighting of a mid-range mail-order catalogue, circa any year between 2005 and 2020. The main image shows a round shortbread tin with a faded tartan lid, photographed at a three-quarter angle. The lid is slightly dented and the tartan has faded unevenly. Below the image, in the standard two-column catalogue layout: a bold product name, then a short description in a smaller roman typeface reading VINTAGE MULTI-PURPOSE BUTTON REPOSITORY. PRE-LOADED. CONTENTS NON-NEGOTIABLE. Then a price in a plain box and a product order code beneath it. Same studio light on the type panel as on the tin. No lifestyle image, no model. The page looks like it has been scanned from a physical catalogue, with a faint crease running diagonally across the lower right. No other text. Must look like an unretouched catalogue scan.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-25-things-ai-has-not-fixed-as-told-by-my-nan.md"
  }
 ]
