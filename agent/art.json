@@ -906,5 +906,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-12-25-things-ai-has-not-fixed-as-told-by-my-nan.md"
+ },
+ {
+  "file": "2026-12-26-picture-vacant-possession.webp",
+  "card": "2026-12-26-picture-vacant-possession-card.jpg",
+  "thumb": "2026-12-26-picture-vacant-possession-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "An estate-agent listing for a mid-terrace house showing exterior and interior photos, bullet-point details, and a floor plan. The floor plan includes a room labelled HANDOVER ROOM with no door connecting it to the rest of the house.",
+  "concept": "Every new home comes with a room for the transition.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-26-picture-vacant-possession",
+  "title": "Vacant Possession",
+  "post_url": "",
+  "date": "2026-12-26",
+  "standalone": true,
+  "caption": "Every new home comes with a room for the transition.",
+  "tradition": "estate-agent listing",
+  "prompt": "Estate-agent property listing, printed A4 card, mild crease across the top left corner where it was posted through a letterbox. Slightly over-saturated exterior photograph of a plain mid-terrace brick house under flat British overcast light. Below it, an interior shot of a small living room: beige sofa, striped wool rug, magnolia walls, one framed print too small for the wall. Bullet-point spec text, then at the bottom a simple black-line floor plan. The floor plan shows: LOUNGE, KITCHEN, BEDROOM 1, BEDROOM 2, BATHROOM — and a sixth rectangle, the same size as the bathroom, labelled HANDOVER ROOM. No door connects it to any adjacent room. Same thin black line weight as all the other walls. No other text.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "pilot/2026-12-26-picture-vacant-possession.md"
  }
 ]
