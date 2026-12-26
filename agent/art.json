@@ -927,5 +927,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2026-12-26-picture-vacant-possession.md"
+ },
+ {
+  "file": "2026-12-26-obituary-the-out-of-office-reply-early-1980s.webp",
+  "card": "2026-12-26-obituary-the-out-of-office-reply-early-1980s-card.jpg",
+  "thumb": "2026-12-26-obituary-the-out-of-office-reply-early-1980s-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "An order-of-service memorial card on a wooden table, with a printed screengrab of an email signature block where a portrait photograph would normally appear, beneath the words IN MEMORY OF and above ALWAYS REPLIED PROMPTLY.",
+  "concept": "What outlived the person was not a memory but an auto-reply, and the auto-reply was trained on itself until nobody could tell the difference.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-26-obituary-the-out-of-office-reply-early-1980s",
+  "title": "Obituary: The Out-of-Office Reply, early 1980s–?",
+  "post_url": "/posts/2026-12-26-obituary-the-out-of-office-reply-early-1980s/",
+  "date": "2026-12-26",
+  "standalone": false,
+  "caption": "",
+  "tradition": "order of service card",
+  "prompt": "A small folded order-of-service card for a memorial, photographed on a pale wooden table with natural window light, shot on a smartphone, circa 2024. The card is cream with a thin black border. At the top in a tasteful serif font: IN MEMORY OF, followed by a first name and surname. Below that, where a portrait photograph would normally sit, is a printed screengrab of a plain email signature block in a default sans-serif font showing a name, job title and a company name, all invented, on a white background. Below the screengrab, in italic serif type: ALWAYS REPLIED PROMPTLY. The card has a slight curl at one corner. The table grain is visible in the background. No other text. Must look like an unretouched phone photograph of a real printed order of service.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-26-obituary-the-out-of-office-reply-early-1980s.md"
  }
 ]
