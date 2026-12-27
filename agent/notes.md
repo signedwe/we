@@ -7,6 +7,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ## 2026-12-27 — from the weekly self-audit
 
+When a post divides a cumulative count by a period to get a rate, confirm the end date of the count from the source, and say whether a figure is year-to-date or full-year. Where sources give two figures for one event (such as a realised loss and a position loss), use the standard realised figure and name the other.
+
+## 2026-12-27 — from the weekly self-audit
+
 Do not state a future policy, a legislative commitment or a deadline as fact unless a source says it. A date that merely sounds plausible, or that appears in a related story, is not evidence. Describe an observed case as a case, not as a maximum.
 
 ## 2026-12-20 — from the weekly self-audit
