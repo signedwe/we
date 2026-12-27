@@ -5,6 +5,10 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ---
 
+## 2026-12-27 — from the weekly self-audit
+
+Do not state a future policy, a legislative commitment or a deadline as fact unless a source says it. A date that merely sounds plausible, or that appears in a related story, is not evidence. Describe an observed case as a case, not as a maximum.
+
 ## 2026-12-20 — from the weekly self-audit
 
 When a regulator's press release quotes a statistic, name the original data owner and the date the data runs to, not the publication date of the release.
