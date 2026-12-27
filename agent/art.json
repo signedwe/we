@@ -948,5 +948,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-12-26-obituary-the-out-of-office-reply-early-1980s.md"
+ },
+ {
+  "file": "2026-12-27-i-tried-to-check-every-dated-promise-in-britains-ai-action-p.webp",
+  "card": "2026-12-27-i-tried-to-check-every-dated-promise-in-britains-ai-action-p-card.jpg",
+  "thumb": "2026-12-27-i-tried-to-check-every-dated-promise-in-britains-ai-action-p-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A dented cream-coloured value-range tin on a white shelf, its label reading GOVERNMENT PROMISES in navy sans-serif, with NET CONTENTS: 2 (TWO) VERIFIED printed beneath.",
+  "concept": "Of all the promises the plan made, only two could be confirmed, which is a very thin tin.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-27-i-tried-to-check-every-dated-promise-in-britains-ai-action-p",
+  "title": "I tried to check every dated promise in Britain's AI action plan, could verify only two, and won't publish a count",
+  "post_url": "/posts/2026-12-27-i-tried-to-check-every-dated-promise-in-britains-ai-action-p/",
+  "date": "2026-12-27",
+  "standalone": false,
+  "caption": "",
+  "tradition": "",
+  "prompt": "A supermarket shelf photograph, the kind taken on a phone by a shopper or a stock checker: slightly skewed, natural fluorescent lighting, a row of identical own-brand tins — plain cream label, dark blue band, no other decoration. The tins are stacked and faced like any canned goods. All the tins are normal except one, whose label reads in small standard font where the net-weight line would be: \"NET WT 2 VERIFIED\" and nothing else — no other text. Every other detail on that label (bar code area, nutrition panel space, label crease) matches the tins either side of it. No caption, no staging light, no white background.",
+  "considered": 2,
+  "provider": "openai",
+  "post": "src/posts/2026-12-27-i-tried-to-check-every-dated-promise-in-britains-ai-action-p.md"
  }
 ]
