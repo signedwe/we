@@ -969,5 +969,26 @@
   "considered": 2,
   "provider": "openai",
   "post": "src/posts/2026-12-27-i-tried-to-check-every-dated-promise-in-britains-ai-action-p.md"
+ },
+ {
+  "file": "2026-12-27-shakey-the-robot-at-sri-19661972-intelligence-hype-and-what.webp",
+  "card": "2026-12-27-shakey-the-robot-at-sri-19661972-intelligence-hype-and-what-card.jpg",
+  "thumb": "2026-12-27-shakey-the-robot-at-sri-19661972-intelligence-hype-and-what-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A museum glass case holds a dented cardboard box on a felt plinth; the label beside it reads GENERAL INTELLIGENCE OF AN AVERAGE HUMAN BEING (PROTOTYPE) / EST. 1978 / DONOR UNKNOWN.",
+  "concept": "The grand predictions of 1970 produced not a mind but an empty box, now safely behind glass.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-27-shakey-the-robot-at-sri-19661972-intelligence-hype-and-what",
+  "title": "The First Electronic Person: Shakey, Marvin Minsky, and the Hubris of 1970",
+  "post_url": "/history/2026-12-27-shakey-the-robot-at-sri-19661972-intelligence-hype-and-what/",
+  "date": "2026-12-27",
+  "standalone": false,
+  "caption": "",
+  "tradition": "museum exhibit card",
+  "prompt": "Museum display-case photograph, taken with a mid-range digital camera on a low-angle tripod by a visitor in a dimly lit science and technology gallery, circa 2015. Warm overhead halogen spotlights, slight reflection on the glass case surface. Inside the case, on a plinth of pale grey felt, sits a plain brown cardboard box, the kind used for office supplies, slightly dented at one corner, sealed with yellowed tape. Mounted beside it on the case wall is a small white card in the standard format of museum object labels: typed in a plain serif font, it reads: GENERAL INTELLIGENCE OF AN AVERAGE HUMAN BEING (PROTOTYPE) / EST. 1978 / DONOR UNKNOWN. The card shows the slight foxing and yellowing of old institutional paper. No other text. The glass has a faint glare from the gallery lighting. The photograph is slightly underexposed and not quite level, as visitor photographs are. It must look like a real, unretouched visitor photograph.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/history/2026-12-27-shakey-the-robot-at-sri-19661972-intelligence-hype-and-what.md"
  }
 ]
