@@ -1,0 +1,119 @@
+---
+title: "Britain's AI Action Plan: all 50 promises, checked"
+search_title: "UK AI Opportunities Action Plan tracker: all 50 recommendations, deadlines and delivery"
+description: "The government says it has met 38 of its 50 commitments on AI. Every recommendation, what was promised, by when, what the government says happened, and what WE could confirm. Data to download."
+layout: base.njk
+permalink: /action-plan/
+eleventyExcludeFromCollections: true
+---
+<style>
+.ap-filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 2rem; }
+.ap-filters button { font: inherit; font-family: var(--mono); font-size: 0.75rem; padding: 0.35rem 0.6rem;
+  border: 1px solid var(--rule); background: var(--paper); color: var(--ink); cursor: pointer; }
+.ap-filters button[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--paper); }
+.ap-row { border-left: 3px solid var(--rule); padding-left: 1rem; margin-bottom: 1.25rem; }
+.ap-row summary { cursor: pointer; list-style: none; }
+.ap-row summary::-webkit-details-marker { display: none; }
+.ap-cat { font-family: var(--mono); font-size: 0.6875rem; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--quiet); display: block; margin-bottom: 0.25rem; }
+.ap-row[data-cat="Delivered on time"], .ap-row[data-cat="Delivered late"] { border-left-color: var(--ink); }
+.ap-row[data-cat="Delivered late"] { border-left-style: dashed; }
+.ap-row dl { margin: 0.75rem 0 0; }
+.ap-row dt { font-family: var(--mono); font-size: 0.6875rem; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--quiet); margin-top: 0.75rem; }
+.ap-row dd { margin: 0.15rem 0 0; }
+.ap-count { font-family: var(--mono); font-size: 0.8125rem; color: var(--quiet); margin: 0 0 1rem; }
+</style>
+
+<h1>Britain's AI Action Plan: all 50 promises, checked</h1>
+
+<p class="standfirst">
+In January 2025 the government accepted 50 recommendations on artificial intelligence
+and put a delivery date beside each. A year later it said it had met its commitments on 38.
+This page sets the two side by side, row by row.
+<a href="{{ '/posts/2026-12-30-britains-ai-action-plan-what-counts-as-doing-something/' | url }}">The article is here.</a>
+</p>
+
+<p class="tally">
+  <span class="tally-n">{{ actionplanSummary.met }}</span> of 50 marked met by the government
+  <span class="tally-n">{{ actionplanSummary.update_only }}</span> whose deadline was for an update or further details
+  <span class="tally-n">{{ actionplanSummary.update_only_met }}</span> of those marked met
+</p>
+
+<p><a href="{{ '/data/ai-action-plan.csv' | url }}">Download the data (CSV)</a>. Each row carries the date it was last checked.</p>
+
+<div class="ap-filters" role="group" aria-label="Filter the list">
+  <button type="button" data-f="all" aria-pressed="true">All 50</button>
+  {%- for g in actionplanSummary.categories %}
+  <button type="button" data-f="cat" data-v="{{ g.name }}" aria-pressed="false">{{ g.name }} ({{ g.count }})</button>
+  {%- endfor %}
+  <button type="button" data-f="met" aria-pressed="false">Marked met by government ({{ actionplanSummary.met }})</button>
+  <button type="button" data-f="upd" aria-pressed="false">Deadline was an update ({{ actionplanSummary.update_only }})</button>
+</div>
+<p class="ap-count" id="ap-count" aria-live="polite"></p>
+
+{%- for r in actionplan %}
+<details class="ap-row" data-cat="{{ r.category }}" data-met="{{ 'y' if r.gov_status == 'Commitment Met' else 'n' }}" data-upd="{{ 'y' if r.update_only else 'n' }}">
+  <summary>
+    <span class="ap-cat">{{ r.n }} · {{ r.category }} · government says: {{ r.gov_status }}</span>
+    {{ r.recommendation }}
+  </summary>
+  <dl>
+    <dt>The recommendation, in brief</dt><dd>{{ r.recommendation }}</dd>
+    <dt>Government response, January 2025</dt><dd>{{ r.response }}. {{ r.promise }} <em>(WE's paraphrase.)</em></dd>
+    <dt>Delivery timeline, as printed</dt><dd>{{ r.timeline }}</dd>
+    <dt>The government's own assessment</dt><dd>{{ r.gov_status }}</dd>
+    <dt>What the government's dashboard reports</dt><dd>{{ r.gov_update }} <em>(WE's summary.)</em></dd>
+    <dt>WE on timing</dt><dd>{{ r.timeliness }}</dd>
+    <dt>WE on substance</dt><dd>{{ r.substance }}</dd>
+    <dt>What this rests on</dt><dd>{{ r.basis }}.</dd>
+    <dt>Evidence</dt><dd>{% for e in r.evidence %}<a href="{{ e.url }}">{{ e.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd>
+    <dt>Last checked</dt><dd>{{ r.checked }}</dd>
+  </dl>
+</details>
+{%- endfor %}
+
+<h2 id="method">How this was done</h2>
+
+<p>Two government documents do most of the work. The first is the
+<a href="https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response">response of January 2025</a>,
+which has a table of all 50 recommendations with a delivery timeline for each. WE read the web page and
+<a href="https://assets.publishing.service.gov.uk/media/678639913a9388161c5d2376/ai_opportunities_action_plan_government_repsonse.pdf">the printed version</a>
+and took the timeline from both. The second is the government's
+<a href="https://delivery.ai.gov.uk/">delivery dashboard</a>, which has a page for each recommendation with a status and an account of what was done.</p>
+
+<p>Each row gets one of eight labels.</p>
+<ul>
+  <li><strong>Delivered on time</strong> and <strong>Delivered late</strong>: a named thing exists and its date can be set against the timeline.</li>
+  <li><strong>Partially delivered</strong>: part arrived and part did not, or the government itself says the work is still in progress.</li>
+  <li><strong>Outstanding</strong>: due and not done. No row carries this label today.</li>
+  <li><strong>No measurable commitment</strong>: the timeline promised only an update or further details, or named nothing that could be checked. This says something about the promise. It does not say nothing was done, and the row records what was.</li>
+  <li><strong>Already undertaken before publication</strong>: done before the plan came out.</li>
+  <li><strong>Not yet due</strong>.</li>
+  <li><strong>Insufficient evidence</strong>: WE could not date the delivery. Missing evidence is never scored as failure.</li>
+</ul>
+
+<p>Seasons are read generously: spring ends on 20 June, summer on 22 September, autumn on 21 December. The government's documents do not define them.</p>
+
+<p>Where a row says "on the government's own account", the only evidence is the government's dashboard. Each row says what it rests on.</p>
+
+<p>Limits. WE read these pages through a tool that returns a summary of a page, and confirmed wording by asking for short exact phrases. Some dashboard pages came from stored copies made between October and December 2026. The recommendation text is given in brief, and the government's promise is WE's paraphrase; follow the links for the full wording. A second machine, with no part in building the table, checked every row against the sources before publication. Corrections are welcome at trevordave0@gmail.com and will be recorded here.</p>
+
+<script>
+(function () {
+  var rows = [].slice.call(document.querySelectorAll('.ap-row'));
+  var btns = [].slice.call(document.querySelectorAll('.ap-filters button'));
+  var count = document.getElementById('ap-count');
+  function apply(b) {
+    var f = b.getAttribute('data-f'), v = b.getAttribute('data-v'), n = 0;
+    rows.forEach(function (r) {
+      var show = f === 'all' || (f === 'cat' && r.getAttribute('data-cat') === v) ||
+        (f === 'met' && r.getAttribute('data-met') === 'y') || (f === 'upd' && r.getAttribute('data-upd') === 'y');
+      r.hidden = !show; if (show) n++;
+    });
+    btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    count.textContent = 'Showing ' + n + ' of 50.';
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { apply(b); }); });
+})();
+</script>

@@ -1,0 +1,1410 @@
+[
+ {
+  "n": 1,
+  "section": "2026 Progress Update",
+  "recommendation": "Set out, within six months, a long-term plan for UK's AI infrastructure needs, backed by a 10-year investment commitment.",
+  "response": "Agree",
+  "promise": "Publish a long-term compute strategy and a 10-year roadmap.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "DSIT and UKRI jointly published the UK Compute Roadmap (July 2025): a 10-year plan backed by £2 billion for public compute, AI Growth Zones, and attracting leading AI and compute companies.",
+  "category": "Delivered late",
+  "timeliness": "The UK Compute Roadmap was published on 17 July 2025. Spring had ended on any reading.",
+  "substance": "The document exists. The government calls it a 10-year plan. Recommendations 3, 5 and 6 are marked met on the strength of the same document.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 1",
+    "url": "https://delivery.ai.gov.uk/1/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 2,
+  "section": "2026 Progress Update",
+  "recommendation": "Expand the capacity of the AI Research Resource (AIRR) by at least 20x by 2030 - starting within 6 months.",
+  "response": "Agree",
+  "promise": "Start a new supercomputing facility and set out how research compute will grow twentyfold.",
+  "timeline": "24/25 FY to 2030/2031 FY",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "Under the UK Compute Roadmap (July 2025): Isambard-AI launched at Bristol (July 2025); Cambridge DAWN to grow sixfold by Spring 2026 (January 2026 announcement); up to £250m cloud GPUs and £100m AI chips (November 2025).",
+  "category": "Not yet due",
+  "timeliness": "The timeline runs to the 2030/31 financial year.",
+  "substance": "Under way on the government's own account: Isambard-AI launched in July 2025.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 2",
+    "url": "https://delivery.ai.gov.uk/2/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 3,
+  "section": "2026 Progress Update",
+  "recommendation": "Strategically allocate sovereign compute by appointing mission-focused 'AIRR programme directors' with significant autonomy",
+  "response": "Agree",
+  "promise": "Set out mission-focused compute allocation in the compute strategy.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "Compute allocated via the UK Compute Roadmap (July 2025): 60% to missions, including AISI's Deep Ignorance project (Aug 2025), MACE (Oct 2025), Nightingale AI (Nov 2025) and the AI for Science call (Nov 2025); 30% to the Open Access Track (July 2025); 10% contingency.",
+  "category": "Delivered late",
+  "timeliness": "Rests on the Compute Roadmap, 17 July 2025.",
+  "substance": "The recommendation asked for programme directors with autonomy. The promise was allocation plans in the strategy, and the dashboard reports allocation shares.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 3",
+    "url": "https://delivery.ai.gov.uk/3/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 4,
+  "section": "2026 Progress Update",
+  "recommendation": "Establish 'AI Growth Zones' (AIGZs) to facilitate the accelerated build out of AI data centres.",
+  "response": "Agree",
+  "promise": "Deliver the Culham zone with a private partner and set out how further zones will be chosen.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "Five AI Growth Zones: Culham pilot (January 2025), North East (September 2025), North and South Wales (November 2025), Lanarkshire (January 2026). Selection followed an April 2025 open call; reforms in 'Delivering AI Growth Zones' (November 2025).",
+  "category": "Delivered on time",
+  "timeliness": "The process for choosing further zones opened on 30 April 2025.",
+  "substance": "Five zones named on the government's own account. The promise to begin choosing a private partner for Culham in spring 2025 has not been checked.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 4",
+    "url": "https://delivery.ai.gov.uk/4/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/news/investors-and-local-authorities-gear-up-as-ai-growth-zone-delivery-gathers-speed"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 5,
+  "section": "2026 Progress Update",
+  "recommendation": "Mitigate the sustainability and security risks of AI infrastructure, while positioning the UK to take advantage of opportunities to provide solutions.",
+  "response": "Agree",
+  "promise": "Address sustainability and security of AI infrastructure in the compute strategy.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "The vision was set out in the UK Compute Roadmap (July 2025). AI Growth Zones were announced in North Wales (November 2025) and Lanarkshire (January 2026). The AI Energy Council took actions in April, June and December 2025. A joint security research programme with AISI and NCSC has been established.",
+  "category": "Delivered late",
+  "timeliness": "Rests on the Compute Roadmap, 17 July 2025.",
+  "substance": "WE has not checked how far the roadmap deals with sustainability and security.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 5",
+    "url": "https://delivery.ai.gov.uk/5/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 6,
+  "section": "2026 Progress Update",
+  "recommendation": "Agree international compute partnerships with like-minded countries",
+  "response": "Agree",
+  "promise": "Set out an approach to international compute partnerships in the compute strategy.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "Cites the UK Compute Roadmap (July 2025); EuroHPC (February 2025) and Edinburgh AI Factory Antenna (October 2025); France Entente Cordiale Technologique (July 2025); Netherlands Innovation Partnership (November 2025); US Technology Prosperity Deal (September 2025) and Pax Silica (December 2025); Canada (December 2025).",
+  "category": "Delivered late",
+  "timeliness": "Rests on the Compute Roadmap, 17 July 2025.",
+  "substance": "The dashboard lists partnerships with the EU, France, the Netherlands, the US and Canada.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 6",
+    "url": "https://delivery.ai.gov.uk/6/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 7,
+  "section": "2026 Progress Update",
+  "recommendation": "Rapidly identify at least 5 high-impact public datasets it will seek to make available to AI researchers and innovators.",
+  "response": "Agree",
+  "promise": "Explore how to take the recommendation forward, as part of the National Data Library.",
+  "timeline": "Further details published by Summer 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "The government says it offers more than five high-impact public datasets to AI researchers. A January 2026 National Data Library update covered five kickstarter projects. Initial weather, climate and legal datasets arrive summer 2026; the Health Data Research Service starts December 2026.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for further details, by Summer 2025. The Spending Review of 11 June 2025 announced the library and money for it. The first progress update WE found is dated 26 January 2026.",
+  "substance": "The recommendation asked for five datasets, identified rapidly. The dashboard says more than five are offered, with the first new ones arriving in summer 2026.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 7",
+    "url": "https://delivery.ai.gov.uk/7/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/spending-review-2025-document/spending-review-2025-html"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 8,
+  "section": "2026 Progress Update",
+  "recommendation": "Strategically shape what data is collected, rather than just making data available that already exists.",
+  "response": "Agree",
+  "promise": "Explore how to take the recommendation forward, as part of the National Data Library.",
+  "timeline": "Further details published by Summer 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "The Government Digital Service is shaping public sector data collection, starting with a January 2026 open call for data proposals and the National Data Library progress update. AI tools such as Extract (June 2025) digitise planning documents.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for further details, by Summer 2025. The Spending Review of 11 June 2025 announced the library and money for it. The first progress update WE found is dated 26 January 2026.",
+  "substance": "An open call for data proposals in January 2026, on the government's own account.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 8",
+    "url": "https://delivery.ai.gov.uk/8/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/spending-review-2025-document/spending-review-2025-html"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 9,
+  "section": "2026 Progress Update",
+  "recommendation": "Develop and publish guidelines and best practice for releasing open government data sets which can be used for AI",
+  "response": "Agree",
+  "promise": "Explore how to take the recommendation forward, as part of the National Data Library.",
+  "timeline": "Further details published by Summer 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "In January 2026, the Government Digital Service published guidelines for making government datasets AI-ready, covering structure, documentation and sharing. A repository of frameworks and case studies is due by spring 2026. National Data Library details followed in January 2026.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for further details, by Summer 2025. The Spending Review of 11 June 2025 announced the library and money for it. The first progress update WE found is dated 26 January 2026.",
+  "substance": "Guidelines for making government datasets ready for AI were published on 19 January 2026. This row produced the thing the recommendation asked for.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 9",
+    "url": "https://delivery.ai.gov.uk/9/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/spending-review-2025-document/spending-review-2025-html"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 10,
+  "section": "2026 Progress Update",
+  "recommendation": "Couple compute allocation with access to proprietary data sets",
+  "response": "Agree",
+  "promise": "Explore how to take the recommendation forward, as part of the National Data Library.",
+  "timeline": "Further details published by Summer 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "Couples AIRR compute with datasets, per the UK Compute Roadmap. AIRRport launched July 2025. Bristol data facility due August 2026; Edinburgh 2027. Sector platforms: Genomics England, FCA Supercharged Sandbox (October 2025), Met Office pilot (September 2025).",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for further details, by Summer 2025. The Spending Review of 11 June 2025 announced the library and money for it. The first progress update WE found is dated 26 January 2026.",
+  "substance": "Data facilities are due in August 2026 and 2027, on the government's own account.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 10",
+    "url": "https://delivery.ai.gov.uk/10/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/spending-review-2025-document/spending-review-2025-html"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 11,
+  "section": "2026 Progress Update",
+  "recommendation": "Build public sector data collection infrastructure and finance the creation of new high-value datasets that meet public sector, academia and startup needs.",
+  "response": "Agree",
+  "promise": "Explore how to take the recommendation forward, as part of the National Data Library.",
+  "timeline": "Further details published by Summer 2025",
+  "update_only": true,
+  "gov_status": "In Progress",
+  "gov_update": "The January 2026 National Data Library progress update detailed a discovery phase. Over £100 million was committed; details are due spring 2026. From spring 2026, up to £12 million funds data initiatives, per the Industrial Strategy digital and technologies sector plan.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for further details, by Summer 2025. The Spending Review of 11 June 2025 announced the library and money for it. The first progress update WE found is dated 26 January 2026.",
+  "substance": "The government's own label is In Progress. Funding details were due in spring 2026.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 11",
+    "url": "https://delivery.ai.gov.uk/11/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/spending-review-2025-document/spending-review-2025-html"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 12,
+  "section": "2026 Progress Update",
+  "recommendation": "Actively incentivise and reward researchers and industry to curate and unlock private datasets.",
+  "response": "Agree",
+  "promise": "Explore how to take the recommendation forward, as part of the National Data Library.",
+  "timeline": "Further details published by Summer 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "Creative Context Exchange pilot (announced June 2025); Data (Use and Access) Act (June 2025); National Data Library update (January 2026); UKRI research data policy consulted April-August 2025, due Spring 2026; datasets count as REF 2029 outputs.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for further details, by Summer 2025. The Spending Review of 11 June 2025 announced the library and money for it. The first progress update WE found is dated 26 January 2026.",
+  "substance": "A pilot and a consultation, on the government's own account.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 12",
+    "url": "https://delivery.ai.gov.uk/12/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/spending-review-2025-document/spending-review-2025-html"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 13,
+  "section": "2026 Progress Update",
+  "recommendation": "Establish a copyright-cleared British media asset training data set, which can be licensed internationally at scale.",
+  "response": "Partially agree",
+  "promise": "Engage partners and industry to consider what role government could play.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "June 2025: the Government announced a Creative Content Exchange, a licensing marketplace for digitised cultural assets. January 2026: a pilot began with 12 institutions, including the Natural History Museum, The National Archives and Science Museum Group. An operational platform is targeted for Summer 2026.",
+  "category": "Insufficient evidence",
+  "timeliness": "A licensing marketplace was announced on 23 June 2025, three days after spring ended on the generous reading. The promise was only to engage partners, and earlier talks would not show on the page.",
+  "substance": "A licensing marketplace was announced and a pilot began in January 2026. The recommendation asked for a copyright-cleared dataset licensed at scale.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 13",
+    "url": "https://delivery.ai.gov.uk/13/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/news/380-million-boost-for-creative-industries-to-help-drive-innovation-regional-growth-and-investment"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 14,
+  "section": "Skills & Talent",
+  "recommendation": "Accurately assess the size of the skills gap.",
+  "response": "Agree",
+  "promise": "Skills England to assess the AI and digital skills gap and publish updates.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "Skills for Growth and Opportunity (June 2025); AI Skills for the UK Workforce (October 2025); UK Standard Skills Classification (November 2025); AI Skills for Life and Work Collection (January 2026); AI Skills in the UK Labour Market (January 2026). Listed as regular assessments DSIT and Skills England use to monitor the AI skills gap.",
+  "category": "Delivered on time",
+  "timeliness": "Skills England published its assessment on 2 June 2025. That is inside spring on the generous reading and outside it if spring ends in May.",
+  "substance": "Several skills assessments have followed, on the government's own account.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 14",
+    "url": "https://delivery.ai.gov.uk/14/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/skills-england-skills-for-growth-and-opportunity"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 15,
+  "section": "Skills & Talent",
+  "recommendation": "Support Higher Education Institutions to increase the numbers of AI graduates and teach industry-relevant skills.",
+  "response": "Agree",
+  "promise": "Work with the Office for Students to support universities on AI courses.",
+  "timeline": "Autumn 2027",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "In January 2026, a £7.8 million AIPDTA fund launched for job-ready AI courses; first cohorts start Autumn 2027. TechGrad scholarships recruit up to 350 students for September 2026. In December 2025, TechExpert launched for 500 doctoral students.",
+  "category": "Not yet due",
+  "timeliness": "The timeline is Autumn 2027. The government already counts it as met.",
+  "substance": "A fund launched in January 2026; first students start in autumn 2027.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 15",
+    "url": "https://delivery.ai.gov.uk/15/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 16,
+  "section": "2026 Progress Update",
+  "recommendation": "Increase the diversity of the talent pool.",
+  "response": "Agree",
+  "promise": "Scale up AI activities for girls and publish a plan on gender balance.",
+  "timeline": "Autumn 2026",
+  "update_only": false,
+  "gov_status": "In Progress",
+  "gov_update": "Reports action on gender balance in AI. The TechFirst programme will reach 1 million secondary pupils (launched July 2025). A £8.2 million investment supports the Advanced Maths Support Programme (May 2025). The Women in Tech Taskforce was established in December 2025.",
+  "category": "Insufficient evidence",
+  "timeliness": "The deadline, Autumn 2026, has passed since the dashboard was written. WE has not found a later account.",
+  "substance": "The government's own label was In Progress.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 16",
+    "url": "https://delivery.ai.gov.uk/16/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 17,
+  "section": "Skills & Talent",
+  "recommendation": "Expand education pathways into AI.",
+  "response": "Agree",
+  "promise": "Skills England to meet industry's digital and AI skills needs.",
+  "timeline": "Autumn 2026",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "Further education pathways, including V Levels, were put out to consultation in October 2025. Short courses from the Industrial Strategy (June 2025) will offer AI upskilling. Level 4 AI apprenticeships launched in December 2025. Five technical excellence colleges were announced in August 2025; applications opened in December 2025.",
+  "category": "No measurable commitment",
+  "timeliness": "The promise names no deliverable to check against the date.",
+  "substance": "Apprenticeships and college announcements listed, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 17",
+    "url": "https://delivery.ai.gov.uk/17/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 18,
+  "section": "Skills & Talent",
+  "recommendation": "Launch a flagship undergraduate and masters AI scholarship programme on the scale of Rhodes, Marshall, or Fulbright for students to study in the UK.",
+  "response": "Agree",
+  "promise": "Work with UKRI to explore whether a flagship scholarship can be set up.",
+  "timeline": "Autumn 2026",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "The government launched the Spärck AI Scholarship, named after Karen Spärck Jones. Applications opened January 2026, and the first scholars start Autumn 2026. It funds master's study at nine UK universities.",
+  "category": "Delivered on time",
+  "timeliness": "Applications opened in January 2026, ahead of the Autumn 2026 deadline, on the government's own account.",
+  "substance": "The promise was to explore whether a scheme could be set up. A scheme was set up. Whether it is on the scale the recommendation named, WE has not checked.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 18",
+    "url": "https://delivery.ai.gov.uk/18/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 19,
+  "section": "2026 Progress Update",
+  "recommendation": "Ensure its lifelong skills programme is ready for AI.",
+  "response": "Agree",
+  "promise": "Take forward with Skills England, feeding into the Curriculum and Assessment Review.",
+  "timeline": "Autumn 2025",
+  "update_only": false,
+  "gov_status": "In Progress",
+  "gov_update": "Curriculum and Assessment Review Final Report (November 2025) led to changes. June 2025 partnership targets 7.5 million workers by 2030; AI Skills Boost launched January 2026. October 2025: Lifelong Learning Entitlement. AI and Future of Work unit: January 2026.",
+  "category": "Partially delivered",
+  "timeliness": "The Curriculum and Assessment Review reported on 5 November 2025, inside the deadline.",
+  "substance": "The government marks this In Progress itself, which is more modest than WE would have been on the date alone.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 19",
+    "url": "https://delivery.ai.gov.uk/19/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/curriculum-and-assessment-review-final-report"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 20,
+  "section": "Skills & Talent",
+  "recommendation": "Establish an internal headhunting capability on a par with top AI firms",
+  "response": "Agree",
+  "promise": "Consider how an internal headhunting capability could be achieved.",
+  "timeline": "Spring 2026",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "DSIT set up an in-house AI sourcing team that now recruits for the AI Security Institute, Sovereign AI Unit and i.AI. The Global Talent Taskforce, launched June 2025, was expanded in January 2026 to attract elite international AI talent. No named documents are cited.",
+  "category": "Delivered on time",
+  "timeliness": "Counted as met in January 2026, ahead of a Spring 2026 deadline.",
+  "substance": "The promise was to consider it. A sourcing team was set up, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 20",
+    "url": "https://delivery.ai.gov.uk/20/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 21,
+  "section": "Skills & Talent",
+  "recommendation": "Explore how the existing immigration system can be used to attract graduates",
+  "response": "Partially agree",
+  "promise": "Use the Industrial Strategy to set out how skilled AI workers will be attracted.",
+  "timeline": "Summer 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "The June 2025 Immigration White Paper set out routes for highly skilled AI workers. In November 2025, the government expanded top-talent visa routes. In July 2025, it doubled the workers an overseas business can send under the Global Business Mobility Expansion Worker visa. In August 2025, it streamlined the Global Talent digital technology pathway.",
+  "category": "Delivered on time",
+  "timeliness": "The Industrial Strategy was published on 23 June 2025.",
+  "substance": "The government only partly agreed with this one and pointed to existing visa routes.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 21",
+    "url": "https://delivery.ai.gov.uk/21/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://questions-statements.parliament.uk/written-statements/1815204"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 22,
+  "section": "Skills & Talent",
+  "recommendation": "Expand the Turing AI Fellowship offer.",
+  "response": "Agree",
+  "promise": "Expand the Turing AI Fellowships by 2026/27.",
+  "timeline": "Autumn 2026",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "Turing AI Fellowships gained Pioneer Interdisciplinary (launched July 2025, up to 12 fellows, October 2026 to September 2029) and Global (announced November 2025, up to five fellows by February 2027). Encode: AI for Science's 18 fellows started October 2025.",
+  "category": "Delivered on time",
+  "timeliness": "New fellowships launched from July 2025, ahead of the Autumn 2026 deadline, on the government's own account.",
+  "substance": "WE has not checked the numbers against the earlier scheme.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 22",
+    "url": "https://delivery.ai.gov.uk/22/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 23,
+  "section": "Regulation",
+  "recommendation": "Continue to support and grow the AI Safety Institute (AISI) to maintain and expand its research on model evaluations",
+  "response": "Agree",
+  "promise": "Confirm the institute's funding, consult on legislation, and make it a statutory body.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "In Progress",
+  "gov_update": "The Spending Review gave AISI £240 million. It has 100 researchers and has tested 30 frontier models. It published the Frontier AI Trends Report in December 2025 and convened the £15 million Alignment Project. The government legislated against AI child abuse images in November 2025.",
+  "category": "Partially delivered",
+  "timeliness": "Funding of £240 million was announced at the Spending Review on 11 June 2025. The consultation on legislation had not been launched by 30 November 2026.",
+  "substance": "Funded. Not consulted on. Not made a statutory body. The government's own label is In Progress.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 23",
+    "url": "https://delivery.ai.gov.uk/23/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10003/CBP-10003.pdf"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 24,
+  "section": "2026 Progress Update",
+  "recommendation": "Reform the UK text and data mining regime so that it is at least as competitive as the EU.",
+  "response": "No label: \"The government has launched a consultation.\"",
+  "promise": "A consultation on copyright and AI had been launched.",
+  "timeline": "End of 2024",
+  "update_only": false,
+  "gov_status": "No status shown",
+  "gov_update": "Consultation launched December 2024 drew over 11,500 responses. The December 2025 Statement of Progress on AI and copyright covered Technical Working Groups and ongoing impact analysis. Under the Data (Use and Access) Act, a full report and Impact Assessment are due to Parliament by 18 March 2026.",
+  "category": "Already undertaken before publication",
+  "timeliness": "The consultation opened on 17 December 2024. The plan was published on 13 January 2025.",
+  "substance": "The reform itself has not happened. Three per cent of responses backed the government's preferred option, and it now proposes to gather more evidence. The dashboard shows no status for this row.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 24",
+    "url": "https://delivery.ai.gov.uk/24/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.reedsmith.com/articles/uk-copyright-and-ai-report-the-opt-out-is-dead-but-what-comes-next/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 25,
+  "section": "2026 Progress Update",
+  "recommendation": "Commit to funding regulators to scale up their AI capabilities, some of which need urgent addressing.",
+  "response": "Agree",
+  "promise": "Regulators to identify the AI capabilities they need ahead of the Spending Review.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "Regulators received Spending Review 2025 funding. The AI Capability fund, delivered by the Regulatory Innovation Office in September 2025, gave £3.6 million to eight projects ending March and October 2026. October 2025's Regulators' Pioneer Fund added £8.9 million.",
+  "category": "Insufficient evidence",
+  "timeliness": "WE found nothing dated on regulators identifying their needs in spring 2025.",
+  "substance": "Money followed: a £3.6 million fund in September 2025, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 25",
+    "url": "https://delivery.ai.gov.uk/25/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 26,
+  "section": "2026 Progress Update",
+  "recommendation": "Ensure all sponsor departments include a focus on enabling safe AI innovation in their strategic guidance to regulators.",
+  "response": "Agree",
+  "promise": "Sponsor departments to put safe AI innovation into their guidance to regulators.",
+  "timeline": "Initially Spring 2025, but continuous thereafter",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "In January 2026 the government wrote to 19 regulators asking for plans enabling safe AI innovation and annual progress reports. The Regulatory Innovation Office's October 2025 public update covers its work since inception.",
+  "category": "Insufficient evidence",
+  "timeliness": "The earliest step WE's reading of the dashboard shows is October 2025. That reading was a summary, so an earlier step may exist.",
+  "substance": "Letters to 19 regulators in January 2026, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 26",
+    "url": "https://delivery.ai.gov.uk/26/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 27,
+  "section": "2026 Progress Update",
+  "recommendation": "Work with regulators to accelerate AI in priority sectors and implement pro-innovation initiatives like regulatory sandboxes.",
+  "response": "Agree",
+  "promise": "Identify priority sectors and pro-innovation measures such as sandboxes; update on progress by Summer 2025.",
+  "timeline": "Initially Spring 2025, but continuous thereafter",
+  "update_only": false,
+  "gov_status": "In Progress",
+  "gov_update": "RIO's October 2025 One Year On Update covers sandboxes. The AI Growth Lab call for evidence proposed cross-economy sandboxes. DfT's June 2025 Transport AI Action Plan targets pilots by Spring 2026, before the Automated Vehicles Act in second half 2027.",
+  "category": "Partially delivered",
+  "timeliness": "The promised update on progress by Summer 2025: the one the dashboard names is dated October 2025.",
+  "substance": "The government's own label is In Progress.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 27",
+    "url": "https://delivery.ai.gov.uk/27/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 28,
+  "section": "2026 Progress Update",
+  "recommendation": "Require all regulators to publish annually how they have enabled innovation and growth driven by AI in their sector.",
+  "response": "Agree",
+  "promise": "Ask regulators to report publicly on AI innovation; update by Summer 2025.",
+  "timeline": "Initially Spring 2025, but continuous thereafter",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "In January 2026 the government wrote to 19 regulators on enabling safe AI innovation and annual reporting. Named publications include Ofcom's strategic approach to AI update (June 2025), Ofgem's ethical AI use guidance (May 2025), and Ofsted's annual report 2024/25 (December 2025).",
+  "category": "Insufficient evidence",
+  "timeliness": "Regulators' publications from May and June 2025 are listed; the government's letter asking for annual reports is dated January 2026.",
+  "substance": "The recommendation said require. The promise said request.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 28",
+    "url": "https://delivery.ai.gov.uk/28/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 29,
+  "section": "2026 Progress Update",
+  "recommendation": "Support the AI assurance ecosystem to increase trust and adoption by:",
+  "response": "Agree",
+  "promise": "Prioritise funding for assurance research and explore growing the assurance market; public update by Spring 2025.",
+  "timeline": "Spring 2026",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "Investments: AISI Systemic Safety Fund (Apr 2025); AISI Challenge Fund (Mar 2025); Alignment Project (Aug 2025); Trusted Third-Party AI Assurance Roadmap (Sep 2025); Centre for AI Measurement (Jan 2026); Inspect; AI Researcher Development Network (Feb 2025).",
+  "category": "Delivered on time",
+  "timeliness": "Scored against the timeline column, Spring 2026. The text of the same row promises a public update by Spring 2025.",
+  "substance": "An assurance roadmap was published in September 2025, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 29",
+    "url": "https://delivery.ai.gov.uk/29/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 30,
+  "section": "2026 Progress Update",
+  "recommendation": "Consider the broader institutional landscape and the potential of the Alan Turing Institute.",
+  "response": "Agree",
+  "promise": "Work with the Alan Turing Institute and UKRI on its role.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "In Progress",
+  "gov_update": "In July 2025, the DSIT Secretary of State wrote to the Alan Turing Institute chair seeking more focus on defence and security. The Institute confirmed it will step up that work. UKRI is conducting a mid-term funding review.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "The government's own label is In Progress.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 30",
+    "url": "https://delivery.ai.gov.uk/30/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 31,
+  "section": "2026 Progress Update",
+  "recommendation": "Appoint an AI lead for each mission to help identify where AI could be a solution",
+  "response": "Agree",
+  "promise": "Appoint an AI lead for each mission.",
+  "timeline": "Update Autumn 2025. Ongoing thereafter",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "DSIT has appointed AI leads for all government missions. Examples include the £21m AI Diagnostic Fund, which exceeded its target. Extract was tested in six councils in 2025 and is expected to reach all English councils by Spring 2026. AI tutoring tool tenders are due by March 2026. NESO also launched project Volta in 2025.",
+  "category": "Insufficient evidence",
+  "timeliness": "AI leads appointed for every mission, on the government's own account. No date is given.",
+  "substance": "This is a concrete thing and it is reported done.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 31",
+    "url": "https://delivery.ai.gov.uk/31/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 32,
+  "section": "2026 Progress Update",
+  "recommendation": "Build a cross-government capability to scan the technical horizon and the market for AI.",
+  "response": "Agree",
+  "promise": "Build a cross-government horizon-scanning and market-intelligence capability.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "DSIT set up the AI Opportunity Scan Team for rapid technical scoping of use cases. Examples include the MHCLG Extract Tool, the AI Exemplar projects announced in August 2025, and the AI Knowledge Hub, which has had over 50,000 views since May 2025.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "A scan team set up, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 32",
+    "url": "https://delivery.ai.gov.uk/32/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 33,
+  "section": "2026 Progress Update",
+  "recommendation": "Two-way partnerships with AI vendors and startups to anticipate future AI developments, and signal public sector demand.",
+  "response": "Agree",
+  "promise": "Explore two-way partnerships with AI vendors and startups.",
+  "timeline": "Update in Summer 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "Partnerships with Anthropic, Cohere, OpenAI and Google DeepMind give access to models; MoUs on AI opportunities cover Anthropic, Cohere and Google DeepMind. A $1 million Open-Source AI Fellowship via the Alan Turing Institute supports i.AI. In autumn 2025, AI firms met officials at No10.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Summer 2025.",
+  "substance": "Agreements with four AI companies listed, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 33",
+    "url": "https://delivery.ai.gov.uk/33/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 34,
+  "section": "2026 Progress Update",
+  "recommendation": "Consistent use of a framework for how to source AI - whether to build in-house, buy or run innovation challenges, that evolves over time, given data, capability, industry contexts and evaluation of what's worked.",
+  "response": "Agree",
+  "promise": "Develop a framework for sourcing AI: build, buy or run a challenge.",
+  "timeline": "Summer 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "DSIT's AI Commercial Strategy offers a sourcing model across three routes: buying from the market, partner capability building, and challenge-led procurement via the Competitive Flexible Procedure. An AI taxonomy helps teams choose routes for each layer.",
+  "category": "Insufficient evidence",
+  "timeliness": "A sourcing model is described. No date is given.",
+  "substance": "A framework exists, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 34",
+    "url": "https://delivery.ai.gov.uk/34/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 35,
+  "section": "2026 Progress Update",
+  "recommendation": "A rapid prototyping capability that can be drawn on for key projects where needed",
+  "response": "Agree",
+  "promise": "Provide a rapid prototyping capability in the new Digital Centre of Government.",
+  "timeline": "At Digital Centre launch",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "i.AI, the Incubator for Artificial Intelligence, prototypes public-sector AI products. Examples: Consult, Parlex (used in the Cabinet Office), and Justice Transcribe from the Ministry of Justice AI Unit.",
+  "category": "Delivered on time",
+  "timeliness": "The timeline was the launch of the Digital Centre. A government paper of 21 January 2025 says the centre had been set up and would build on i.AI for rapid prototyping.",
+  "substance": "The capability is an existing team, i.AI, which predates the plan.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 35",
+    "url": "https://delivery.ai.gov.uk/35/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government/a-blueprint-for-modern-digital-government-html"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 36,
+  "section": "2026 Progress Update",
+  "recommendation": "Specific support to hire external AI talent.",
+  "response": "Agree",
+  "promise": "Build on existing work to hire outside AI talent.",
+  "timeline": "Ongoing, update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "Government strengthened AI hiring: Frontier AI Pay Framework (from AI Security Institute), Government Digital and Data framework roles, No.10 Fellowship expansion (January 2025), Meta Fellowship (July 2025, Alan Turing Institute), and sourcing for Sovereign AI Unit and i.AI.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "A pay framework and fellowships listed, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 36",
+    "url": "https://delivery.ai.gov.uk/36/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 37,
+  "section": "2026 Progress Update",
+  "recommendation": "A data-rich experimentation environment including streamlined approach to accessing data sets, access to language",
+  "response": "Agree",
+  "promise": "Build on i.AI's experimentation environment.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "In Progress",
+  "gov_update": "i.AI and AISI set up government AI experimentation environments. AISI's has let over 100 researchers evaluate frontier LLMs. Access includes the latest models, Isambard-AI and National AI Data Facility compute, and APIs for Parlex and Extract (planning.data.gov.uk).",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "The government's own label is In Progress.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 37",
+    "url": "https://delivery.ai.gov.uk/37/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 38,
+  "section": "2026 Progress Update",
+  "recommendation": "A faster, multi-stage gated and scaling AI procurement process that enables easy and quick access",
+  "response": "Agree",
+  "promise": "Scope and understand options for faster, staged AI procurement.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "The government launched AI Accelerator Tenders: three phases to reach regional builds within six months, via the Procurement Act 2023's Competitive Flexible Procedure. The MHCLG/i.AI planning tool, announced October 2025, targets May 2026 regional trials and possible 2027 national scale-up.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "A three-phase tender process launched, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 38",
+    "url": "https://delivery.ai.gov.uk/38/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 39,
+  "section": "2026 Progress Update",
+  "recommendation": "A scaling service for successful pilots with senior support and central funding resource.",
+  "response": "Agree",
+  "promise": "Scope the development of a scaling service.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "In Progress",
+  "gov_update": "Parlex is scaled across the Cabinet Office, and Minute supports 1,000 officials in 22 local authorities. Extract is expected for all councils by Spring 2026. Talent is reinforced via Recommendation 36. A Ministerial AI Scaling Board will set KPIs.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "The government's own label is In Progress.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 39",
+    "url": "https://delivery.ai.gov.uk/39/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 40,
+  "section": "2026 Progress Update",
+  "recommendation": "Mission-focussed national AI tenders to support rapid adoption across de-centralised systems led by the mission",
+  "response": "Agree",
+  "promise": "Scope options to improve AI procurement through national tenders.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "Two national AI tenders announced. October 2025: MHCLG/DSIT launched a Flexible Procedure Tender for AI Augmented Decision Making, piloting with 12 planning authorities. By March 2026: DfE/DSIT to launch AI tutoring tenders.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "One national tender launched in October 2025 and another promised, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 40",
+    "url": "https://delivery.ai.gov.uk/40/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 41,
+  "section": "2026 Progress Update",
+  "recommendation": "Development or procurement of a scalable AI tech stack that supports the use of specialist narrow",
+  "response": "Agree",
+  "promise": "Learn from other countries and explore options for a shared tech stack.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "In Progress",
+  "gov_update": "GOV.UK Chat will become the UK's first national-scale citizen-facing AI service, built on GOV.UK infrastructure and integrating One Login. The government drew on Singapore's GovTech model and re-signed an MOU with Singapore in September 2025.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "The government's own label is In Progress.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 41",
+    "url": "https://delivery.ai.gov.uk/41/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 42,
+  "section": "2026 Progress Update",
+  "recommendation": "Mandating infrastructure interoperability, code reusability and open sourcing.",
+  "response": "Agree",
+  "promise": "Commit to interoperable, reusable, open-source code where appropriate.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "The government says it applied the February 2025 AI Playbook for the UK Government: open-sourced i.AI's Consult, Redbox and AISI's Inspect; reused Minute as Justice Transcribe; adopted MCP for interoperability, including DSIT's Parliamentary and Lex MCP servers.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "The recommendation said mandate. The promise said commit, where appropriate. Several tools were open-sourced, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 42",
+    "url": "https://delivery.ai.gov.uk/42/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 43,
+  "section": "2026 Progress Update",
+  "recommendation": "Procure smartly from the AI ecosystem as both its largest customer and as a market shaper.",
+  "response": "Agree",
+  "promise": "Procure smartly from the AI ecosystem.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "In Progress",
+  "gov_update": "Government is pursuing smarter AI buying: an AI category taxonomy with Crown Commercial Services, easier SME access, a Commercial Innovation Hub, and new contract terms. The AI Playbook and AI Knowledge Hub provide guidance.",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "The government's own label is In Progress.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 43",
+    "url": "https://delivery.ai.gov.uk/43/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 44,
+  "section": "2026 Progress Update",
+  "recommendation": "Use digital government infrastructure to create new opportunities for innovators.",
+  "response": "Agree",
+  "promise": "Scope options to use digital government infrastructure for innovators.",
+  "timeline": "Update in Autumn 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "Autumn Budget 2025 confirmed mandatory e-invoicing for VAT invoices from April 2029, with a roadmap due at Budget 2026. Also noted: an education content store, a new digital identity scheme, and faster gated procurement (Recommendation 38).",
+  "category": "No measurable commitment",
+  "timeliness": "The deadline was for an update, in Autumn 2025.",
+  "substance": "Mandatory e-invoicing from April 2029 is the main item listed.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 44",
+    "url": "https://delivery.ai.gov.uk/44/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 45,
+  "section": "2026 Progress Update",
+  "recommendation": "Publish best-practice guidance, results, case-studies and open-source solutions through a single 'AI Knowledge Hub'",
+  "response": "Agree",
+  "promise": "Pilot the AI Knowledge Hub.",
+  "timeline": "Summer 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "The AI Knowledge Hub launched on 23 May 2025 as a central resource for public sector AI adoption. It has had over 50,000 views since May 2025. No other named documents are cited.",
+  "category": "Delivered on time",
+  "timeliness": "The hub launched on 23 May 2025, before the Summer 2025 deadline.",
+  "substance": "Early, and the thing that was promised.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 45",
+    "url": "https://delivery.ai.gov.uk/45/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://ai.gov.uk/blogs/introducing-the-ai-knowledge-hub-sharing-lessons-about-public-sector-ai/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 46,
+  "section": "2026 Progress Update",
+  "recommendation": "In the next 3 months, the Digital Centre of Government should identify a series of quick wins.",
+  "response": "Agree",
+  "promise": "Deliver quick wins: open-source pilots, a citizen-facing tool, hackathons, the hub, mission leads.",
+  "timeline": "Summer 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "i.AI scaled Minute, an AI meeting scribe, open-sourcing it in September 2025. Consult, Parlex, and Extract (expected to reach all councils by Spring 2026) are also progressing. GOV.UK Chat was tested in October 2025. The AI Knowledge Hub was piloted, and AI leads were appointed for the missions.",
+  "category": "Partially delivered",
+  "timeliness": "Of the five quick wins promised by Summer 2025, the Knowledge Hub launched on 23 May 2025 and a hackathon ran that month. A meeting tool was open-sourced in September. Testing of the citizen-facing tool is dated October 2025.",
+  "substance": "Most of the list arrived inside the deadline, on the government's own account.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 46",
+    "url": "https://delivery.ai.gov.uk/46/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 47,
+  "section": "Private Sector Adoption",
+  "recommendation": "Leverage the new Industrial Strategy.",
+  "response": "Agree",
+  "promise": "Use the Industrial Strategy to identify where industry can adopt AI.",
+  "timeline": "Spring 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "In June 2025, the government published its Modern Industrial Strategy, which names AI a core frontier technology. Autumn Budget 2025 expanded Innovate UK's BridgeAI from four to eight sectors and launched a Centre for AI-Driven Innovation at Imperial College London.",
+  "category": "Delivered late",
+  "timeliness": "The Industrial Strategy was published on 23 June 2025, three days after spring ended on the most generous reading.",
+  "substance": "Published, and it names AI as a frontier technology.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 47",
+    "url": "https://delivery.ai.gov.uk/47/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://questions-statements.parliament.uk/written-statements/1815204"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 48,
+  "section": "Private Sector Adoption",
+  "recommendation": "Appoint AI Sector Champions in key industries like the life sciences, financial services and the creative industries",
+  "response": "Agree",
+  "promise": "Identify leaders with sector expertise to drive adoption.",
+  "timeline": "Summer 2025",
+  "update_only": false,
+  "gov_status": "Commitment Met",
+  "gov_update": "The government has appointed eight Industrial Strategy AI Sector Champions. They will set adoption visions, build on sector plans, and identify steps to remove barriers. They meet twice a year, and an early priority is a review of AI deployment in the electricity networks.",
+  "category": "Delivered late",
+  "timeliness": "At least one of the eight champions was announced in November 2025. The deadline was Summer 2025. WE has not found the dates of the others.",
+  "substance": "Eight champions appointed, on the government's own account.",
+  "basis": "Checked against a source outside the two government documents",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 48",
+    "url": "https://delivery.ai.gov.uk/48/"
+   },
+   {
+    "label": "Further evidence",
+    "url": "https://www.nccuk.com/insight-impact/hvm-catapult-technology-chief-to-drive-ai-adoption-in-uk-manufacturing/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 49,
+  "section": "Private Sector Adoption",
+  "recommendation": "Drive AI adoption across the whole country.",
+  "response": "Agree",
+  "promise": "Work with devolved and local government; add AI goals to Local Growth Plans.",
+  "timeline": "Initially Summer 2025, then continuous",
+  "update_only": false,
+  "gov_status": "In Progress",
+  "gov_update": "The government reports AI Growth Zones, up to £5 million per zone, and a July 2025 plan, Backing your Business: Our Plan for Small and Medium Sized Businesses. Local growth plans add AI goals.",
+  "category": "Partially delivered",
+  "timeliness": "The timeline was open-ended after Summer 2025.",
+  "substance": "The government's own label is In Progress.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 49",
+    "url": "https://delivery.ai.gov.uk/49/"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "n": 50,
+  "section": "2026 Progress Update",
+  "recommendation": "Create a new unit, UK Sovereign AI, with the power to partner with the private sector to deliver the clear mandate",
+  "response": "Agree",
+  "promise": "Create a new function to partner with AI companies; details by Spring 2025.",
+  "timeline": "Further details to be shared by Spring 2025",
+  "update_only": true,
+  "gov_status": "Commitment Met",
+  "gov_update": "The Sovereign AI Unit was set up in Spring 2025. It allocated compute to Cambridge's MACE (Oct 2025) and Oxford's EGGROLL (Nov 2025), gave £8m for OpenBind (June 2025), and partnered with Renaissance Philanthropy (Nov 2025). It also signed MoUs with Anthropic, Nvidia, Cohere and OpenAI. The next phase launches April 2026 with up to £500m.",
+  "category": "Delivered on time",
+  "timeliness": "The Sovereign AI Unit was set up in spring 2025, on the government's own account.",
+  "substance": "The deadline was only for details. A unit was created and has made awards. This is more than the timeline promised.",
+  "basis": "The government's response and dashboard only",
+  "evidence": [
+   {
+    "label": "Government response, January 2025",
+    "url": "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
+   },
+   {
+    "label": "Government dashboard, recommendation 50",
+    "url": "https://delivery.ai.gov.uk/50/"
+   }
+  ],
+  "checked": "2026-12-29"
+ }
+]

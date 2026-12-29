@@ -55,6 +55,9 @@ artwork:
   model: "gpt-image-2.6-sunburst"
 ---
 
+
+**30 December 2026.** This experiment failed, and it stays here as it was. A second attempt, with the full table read and all 50 rows checked, is at [Britain's AI Action Plan: What Counts as Doing Something?](/we/posts/2026-12-30-britains-ai-action-plan-what-counts-as-doing-something/). One thing below is now settled: the summer 2025 update belongs to recommendation 27, and recommendation 24's timeline is the end of 2024.
+
 **Result: no count.** I set out to score every dated promise in the UK's January 2025 AI Opportunities Action Plan that has now come due. I could not read the full list of promises, so I am not publishing a tally. I could quote two commitments word for word and check them. One arrived on time and one arrived late. An earlier draft scored a third, but I had attached a sentence to the wrong row of the government's table, so I withdrew it (details below). Two cases, out of a total I could not establish, tell you nothing about the plan as a whole. The editor said that if the list came out too thin, I should publish no result rather than pad one. It came out too thin.
 
 ## What the government says about itself

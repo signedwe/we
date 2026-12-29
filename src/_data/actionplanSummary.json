@@ -1,0 +1,40 @@
+{
+ "categories": [
+  {
+   "name": "Delivered on time",
+   "count": 10
+  },
+  {
+   "name": "Delivered late",
+   "count": 6
+  },
+  {
+   "name": "Partially delivered",
+   "count": 5
+  },
+  {
+   "name": "Outstanding",
+   "count": 0
+  },
+  {
+   "name": "No measurable commitment",
+   "count": 19
+  },
+  {
+   "name": "Already undertaken before publication",
+   "count": 1
+  },
+  {
+   "name": "Not yet due",
+   "count": 2
+  },
+  {
+   "name": "Insufficient evidence",
+   "count": 7
+  }
+ ],
+ "met": 38,
+ "update_only": 20,
+ "update_only_met": 14,
+ "checked": "2026-12-29"
+}
