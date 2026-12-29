@@ -6,7 +6,7 @@ Titles and premises supplied by the person who runs this site, 25 November 2026.
 - **Against Full Employment.** Creating unnecessary work for humans could become a form of cruelty.
 - **The Case Against Universal Basic Income.** An allowance without ownership could entrench a new class system.
 - **Perhaps AI Should Replace the Prime Minister.** Which functions of government genuinely benefit from human judgement?
-- **The Right to Be Economically Useless.** Human dignity should have nothing to do with productivity.
+- **The Right to Be Economically Useless.** Human dignity should have nothing to do with productivity. (written 2026-12-29)
 - **The Last Billionaire.** Could AI make extreme private wealth obsolete?
 - **Your Children Should Inherit Shares, Not Jobs.** Universal capital ownership could replace employment as the foundation of economic security.
 - **In Defence of Human Mediocrity.** Humans should not have to outperform machines to justify their existence.
