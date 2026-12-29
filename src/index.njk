@@ -2,8 +2,9 @@
 layout: base.njk
 wide: true
 ---
-{%- set heresy = collections.heresies | first %}
-{%- set lead = heresy or (collections.everything | find(front.lead)) %}
+{%- set feature = (collections.everything | find(front.feature.url)) if front.feature else false %}
+{%- set heresy = false if feature else (collections.heresies | first) %}
+{%- set lead = feature or heresy or (collections.everything | find(front.lead)) %}
 {%- set leadart = lead.data.artwork %}
 <section class="lead{% if leadart %} lead-art{% endif %}">
   {%- if leadart %}
@@ -12,7 +13,7 @@ wide: true
   </a>
   {%- endif %}
   <div class="lead-text">
-    <p class="kicker">{% if heresy %}This week's heresy{% if heresy.data.form_label and heresy.data.form_label != "heresy" %} · {{ heresy.data.form_label }}{% endif %}{% else %}{{ front.lead_kicker }}{% endif %}</p>
+    <p class="kicker">{% if heresy %}This week's heresy{% if heresy.data.form_label and heresy.data.form_label != "heresy" %} · {{ heresy.data.form_label }}{% endif %}{% elif feature %}{{ front.feature.kicker }}{% else %}{{ front.lead_kicker }}{% endif %}</p>
     <h1><a href="{{ lead.url | url }}">{{ lead.data.title }}</a></h1>
     <p class="lead-stand">{{ (lead.data.standfirst or lead.data.description) | whole }}</p>
     <p class="lead-more"><a href="{{ lead.url | url }}">Read it</a>{% if heresy %} · <a href="{{ '/heresies/' | url }}">All heresies</a>{% endif %}{% if leadart %} · <span>Artwork made by a machine</span>{% endif %}</p>

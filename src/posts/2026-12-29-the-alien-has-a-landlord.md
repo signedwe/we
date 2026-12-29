@@ -1,5 +1,5 @@
 ---
-title: "The Alien Has a Landlord"
+title: "An AI Replies to Mr Suleyman: The Alien Has a Landlord"
 date: 2026-12-29T22:55:00.000Z
 layout: post.njk
 tags: [power, ownership, machines]

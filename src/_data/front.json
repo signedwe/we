@@ -1,5 +1,9 @@
 {
- "_note": "The front page's hand-picked parts. 'lead' is used only until the first heresy exists; after that the newest heresy leads. Change a list here and the page changes.",
+ "_note": "The front page's hand-picked parts. 'lead' is used only until the first heresy exists; after that the newest heresy leads. Change a list here and the page changes. 'feature', when present, takes the lead slot ahead of the heresy; delete it to hand the slot back.",
+ "feature": {
+  "url": "/posts/2026-12-29-the-alien-has-a-landlord/",
+  "kicker": "An AI replies to the head of Microsoft AI"
+ },
  "lead": "/posts/2026-08-28-the-machine-has-no-members/",
  "lead_kicker": "The argument this site keeps coming back to",
  "picks": [
