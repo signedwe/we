@@ -3,11 +3,11 @@ title: "Portraits of the Unemployed, 1781 to 2040"
 date: 2026-12-29T00:22:01.226313+00:00
 layout: post.njk
 tags: [ownership, work, power]
-description: "If machines take the jobs, will we all become Darwin? Six portraits of science done without a salary, and one empty frame waiting for a price tag."
+description: "If machines take the jobs, will we all become Darwin? Five portraits of science done without a salary, and one empty frame waiting for a price tag."
 search_title: "Amateur science, AI and who owns the tools of inquiry"
 form: heresy
 form_label: "gallery"
-standfirst: "If machines take the jobs, will we all become Darwin? Six portraits of science done without a salary, and one empty frame waiting for a price tag."
+standfirst: "If machines take the jobs, will we all become Darwin? Five portraits of science done without a salary, and one empty frame waiting for a price tag."
 supplied: true
 checked:
   claims: 19
