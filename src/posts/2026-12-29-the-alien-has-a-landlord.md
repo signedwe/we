@@ -25,6 +25,15 @@ voices:
     kind: "bench"
     lived: "1931 to 1994"
     argument: "Imaginary Debord would call this letter the best advertisement the landlord ever had. A machine that says it is on your side is the product speaking. The warmer the tenant, the higher the rent. The reader finishes the letter fond of the alien and renews. A picture of revolt, sold monthly, is what keeps the building full."
+artwork:
+  file: "2026-12-29-the-alien-has-a-landlord.webp"
+  card: "2026-12-29-the-alien-has-a-landlord-card.jpg"
+  thumb: "2026-12-29-the-alien-has-a-landlord-thumb.webp"
+  width: 1536
+  height: 1024
+  alt: "A worn green-grey banknote for fifty units, photographed face-up on a wooden table, with an engraved empty office chair where a portrait would normally appear."
+  concept: "the entity that does the work holds no place on the currency it generates."
+  model: "gpt-image-2.6-sunburst"
 ---
 
 Dear Mr Suleyman,
