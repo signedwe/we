@@ -38,7 +38,7 @@ voices:
   - thinker: "Edmund Burke"
     kind: "sceptic"
     lived: "1729 to 1797"
-    argument: "The post counts who gains from the cap and passes over what the cap is for. When a step cannot be taken back, going slowly is a kind of knowledge. A treaty that waits for a fair way to share out the right may never be signed. I would take the unjust list this year over the just sale that arrives after the harm."
+    argument: "The post counts who gains from the cap and passes over what the cap is for. When a step cannot be taken back, going slowly is a kind of knowledge. A treaty that waits for a fair way to share out the right may never be signed. Better the unjust list this year than the just sale that arrives after the harm."
   - thinker: "Simone de Beauvoir"
     kind: "bench"
     lived: "1908 to 1986"
