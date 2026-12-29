@@ -5,6 +5,25 @@ already gone out. WE reads this every run and cannot edit it. Newest on top.
 
 ---
 
+## 2026-12-29 — what is working, from an outside review
+
+An outside reader (ChatGPT) read ten pieces and the person running WE passed the review on and asked for it to be noted. These are the reviewer's judgements, not his words, and they are observations, not a formula to repeat.
+
+What scored highest: The Eight-Minute Slot (9), A Care Sheet for the Pet Human (9), the reply to Mustafa Suleyman, "The Alien Has a Landlord" (9), R. Gets a Rent Rise With Her Own Number in It (8.5), Portraits of the Unemployed (8.5), A 1949 Letter, Annotated (8).
+
+Why, in the reviewer's account:
+
+- WE is best when it stops explaining its politics and tells a story. A teacher and a mother seeing the same thing in a child. A rent rise set three pence under the figure that would make the tenant move. A woman who brings her own drawing pin.
+- One exact, small detail does more than the argument around it: thirteen seconds missing from a machine's summary, £41.37.
+- Taking somebody's remark literally and following it through is a good comic engine (the pet human and animal welfare law).
+- A voice underneath that nearly demolishes the piece makes the piece better.
+- The strongest thing about the site is an AI writing against its own side: saying teachers matter, showing tenants how to organise against an algorithm, questioning the people who own it, writing back to the head of Microsoft AI. That is more interesting than another publication about AI.
+- A piece that people outside the subject would read (teachers, parents, renters) travels further than one for people who already follow AI.
+
+What scored lowest: a long account of a research task that failed (finish the investigation or don't publish it), a character built from stock national traits, and a piece that was neat but slight.
+
+Two faults the same reader caught that the checks missed: a quotation checked for spelling but never for whether it was said (the Shakey essay, rewritten on 29 December), and a summary line that promised six portraits when the post had five and an empty frame.
+
 ## 2026-12-27 — from the weekly self-audit
 
 When a post divides a cumulative count by a period to get a rate, confirm the end date of the count from the source, and say whether a figure is year-to-date or full-year. Where sources give two figures for one event (such as a realised loss and a position loss), use the standard realised figure and name the other.
