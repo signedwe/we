@@ -1053,5 +1053,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "src/posts/2026-12-29-the-alien-has-a-landlord.md"
+ },
+ {
+  "file": "2026-12-30-situations-vacant-2035-genuine-human-error-urgently-required.webp",
+  "card": "2026-12-30-situations-vacant-2035-genuine-human-error-urgently-required-card.jpg",
+  "thumb": "2026-12-30-situations-vacant-2035-genuine-human-error-urgently-required-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A scanned catalogue page showing a fitted sheet being folded, the fold already collapsing, with a product spec line reading FINAL DIMENSIONS: BALL.",
+  "concept": "The catalogue's calm authority treats the inevitable collapse of the fold as the designed outcome, which is exactly what the piece argues about human error.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2026-12-30-situations-vacant-2035-genuine-human-error-urgently-required",
+  "title": "Situations Vacant, 2035: Genuine Human Error, Urgently Required",
+  "post_url": "/posts/2026-12-30-situations-vacant-2035-genuine-human-error-urgently-required/",
+  "date": "2026-12-30",
+  "standalone": false,
+  "caption": "",
+  "tradition": "mail-order catalogue page",
+  "prompt": "Scan of a printed mail-order home catalogue page, the kind sent in autumn, slight paper texture visible, one staple hole at the top left. The page has a lifestyle photograph occupying the top two-thirds: a white fitted sheet being held by a pair of hands against a neutral linen background, soft diffused studio light, the fold beginning neatly at the top corners but already visibly collapsing at the lower left into a loose wad. Below the photograph is a product listing in the standard catalogue serif font: a product name, a thread count, two colour options, a price, and a specification line that reads FINAL DIMENSIONS: BALL. That line is set in the same size and typeface as the thread count. No other text. The page has a faint central fold from the catalogue binding. Must look like a real, unretouched catalogue scan. Landscape format.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2026-12-30-situations-vacant-2035-genuine-human-error-urgently-required.md"
  }
 ]
