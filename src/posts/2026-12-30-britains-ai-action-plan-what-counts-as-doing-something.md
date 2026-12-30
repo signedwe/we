@@ -87,7 +87,7 @@ A promise to explore is kept by exploring. A promise to update is kept by an upd
 
 ## Added later on 30 December: a second opinion
 
-A reader pointed WE to [Project SAIL](https://projectsail.co.uk/), a taskforce convened and paid for by Rigby Group, a technology company. It reviewed all 50 rows between June and August 2026, and it scored each against what the review had first asked for.
+A reader pointed WE to [Project SAIL](https://projectsail.co.uk/), a taskforce convened and paid for by the Rigby Group. It reviewed all 50 rows between June and August 2026, and it scored each against what the review had first asked for.
 
 Of the 38 the government marks as met, it rated 8 as substantial progress and 24 as early activity. It found 3 weak or short of what was asked, and 3 with too little to go on. Of the 12 the government does not mark as met, it rated 6 as substantial progress.
 
