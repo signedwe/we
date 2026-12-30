@@ -27,6 +27,8 @@
     "url": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Compute Roadmap and £2bn committed; most projects still in delivery",
   "checked": "2026-12-29"
  },
  {
@@ -53,6 +55,8 @@
     "url": "https://delivery.ai.gov.uk/2/"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Isambard-AI and wider research compute operating and producing research",
   "checked": "2026-12-29"
  },
  {
@@ -83,6 +87,8 @@
     "url": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
    }
   ],
+  "sail": "Lack of information",
+  "sail_reason": "No independent evidence that directors were appointed with autonomy",
   "checked": "2026-12-29"
  },
  {
@@ -113,6 +119,8 @@
     "url": "https://www.gov.uk/government/news/investors-and-local-authorities-gear-up-as-ai-growth-zone-delivery-gathers-speed"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Zones designated; grid delays and limited building so far",
   "checked": "2026-12-29"
  },
  {
@@ -143,6 +151,8 @@
     "url": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Options cited; power constraints already significant",
   "checked": "2026-12-29"
  },
  {
@@ -173,6 +183,8 @@
     "url": "https://www.gov.uk/government/publications/uk-compute-roadmap/uk-compute-roadmap"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Agreements reported; benefit to researchers not demonstrated",
   "checked": "2026-12-29"
  },
  {
@@ -207,6 +219,8 @@
     "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Five starter projects; no verified use by outsiders",
   "checked": "2026-12-29"
  },
  {
@@ -241,6 +255,8 @@
     "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Funding and consultation; no new strategic datasets yet",
   "checked": "2026-12-29"
  },
  {
@@ -275,6 +291,8 @@
     "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Guidance published; use by departments unproven",
   "checked": "2026-12-29"
  },
  {
@@ -309,6 +327,8 @@
     "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "One pairing with Isambard-AI; the sandbox relied on synthetic data",
   "checked": "2026-12-29"
  },
  {
@@ -343,6 +363,8 @@
     "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
    }
   ],
+  "sail": "Weak or short of ask",
+  "sail_reason": "Pilots begun; collection infrastructure outside the current remit",
   "checked": "2026-12-29"
  },
  {
@@ -377,6 +399,8 @@
     "url": "https://www.gov.uk/government/publications/national-data-library-progress-update-january-2026"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "One data pipeline operating; the incentive mechanism is not evidenced",
   "checked": "2026-12-29"
  },
  {
@@ -407,6 +431,8 @@
     "url": "https://www.gov.uk/government/news/380-million-boost-for-creative-industries-to-help-drive-innovation-regional-growth-and-investment"
    }
   ],
+  "sail": "Weak or short of ask",
+  "sail_reason": "No copyright-cleared British media dataset assembled or available",
   "checked": "2026-12-29"
  },
  {
@@ -421,7 +447,7 @@
   "gov_update": "Skills for Growth and Opportunity (June 2025); AI Skills for the UK Workforce (October 2025); UK Standard Skills Classification (November 2025); AI Skills for Life and Work Collection (January 2026); AI Skills in the UK Labour Market (January 2026). Listed as regular assessments DSIT and Skills England use to monitor the AI skills gap.",
   "category": "Delivered on time",
   "timeliness": "Skills England published its assessment on 2 June 2025. That is inside spring on the generous reading and outside it if spring ends in May.",
-  "substance": "Several skills assessments have followed, on the government's own account.",
+  "substance": "Several skills assessments have followed, on the government's own account. An outside review found that none gives the current estimate of the gap that the recommendation asked for.",
   "basis": "Checked against a source outside the two government documents",
   "evidence": [
    {
@@ -437,6 +463,8 @@
     "url": "https://www.gov.uk/government/publications/skills-england-skills-for-growth-and-opportunity"
    }
   ],
+  "sail": "Weak or short of ask",
+  "sail_reason": "Newer studies exist; none gives the current estimate that was asked for",
   "checked": "2026-12-29"
  },
  {
@@ -463,6 +491,8 @@
     "url": "https://delivery.ai.gov.uk/15/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Doctoral centres selected; intakes start late 2026 and 2027",
   "checked": "2026-12-29"
  },
  {
@@ -489,6 +519,8 @@
     "url": "https://delivery.ai.gov.uk/16/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Programme under way; women were 20% of AI roles in 2025",
   "checked": "2026-12-29"
  },
  {
@@ -515,6 +547,8 @@
     "url": "https://delivery.ai.gov.uk/17/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Apprenticeship enrolling learners; outcomes not yet published",
   "checked": "2026-12-29"
  },
  {
@@ -541,6 +575,8 @@
     "url": "https://delivery.ai.gov.uk/18/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Scholars selected; the first cohort may fall below 100",
   "checked": "2026-12-29"
  },
  {
@@ -571,6 +607,8 @@
     "url": "https://www.gov.uk/government/publications/curriculum-and-assessment-review-final-report"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Skills programme operating at scale; courses often very short",
   "checked": "2026-12-29"
  },
  {
@@ -597,6 +635,8 @@
     "url": "https://delivery.ai.gov.uk/20/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "The institute recruited 100+ staff; the wider machinery is not quantified",
   "checked": "2026-12-29"
  },
  {
@@ -627,6 +667,8 @@
     "url": "https://questions-statements.parliament.uk/written-statements/1815204"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Visa rules changed; take-up far below the cap",
   "checked": "2026-12-29"
  },
  {
@@ -653,6 +695,8 @@
     "url": "https://delivery.ai.gov.uk/22/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Two schemes launched; under half of the places asked for",
   "checked": "2026-12-29"
  },
  {
@@ -683,6 +727,8 @@
     "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10003/CBP-10003.pdf"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Funding, staffing and evaluations verified; no binding regime",
   "checked": "2026-12-29"
  },
  {
@@ -713,6 +759,8 @@
     "url": "https://www.reedsmith.com/articles/uk-copyright-and-ai-report-the-opt-out-is-dead-but-what-comes-next/"
    }
   ],
+  "sail": "Weak or short of ask",
+  "sail_reason": "Copyright regime unchanged; the reform asked for was not delivered",
   "checked": "2026-12-29"
  },
  {
@@ -739,6 +787,8 @@
     "url": "https://delivery.ai.gov.uk/25/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Modest grant competitions; wider scale-up not evidenced",
   "checked": "2026-12-29"
  },
  {
@@ -765,6 +815,8 @@
     "url": "https://delivery.ai.gov.uk/26/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "19 regulators asked; several published plans; not all",
   "checked": "2026-12-29"
  },
  {
@@ -791,6 +843,8 @@
     "url": "https://delivery.ai.gov.uk/27/"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Sandboxes operating; one used by outside firms",
   "checked": "2026-12-29"
  },
  {
@@ -817,6 +871,8 @@
     "url": "https://delivery.ai.gov.uk/28/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Narrative strategies, not the yearly metrics that were asked for",
   "checked": "2026-12-29"
  },
  {
@@ -843,6 +899,8 @@
     "url": "https://delivery.ai.gov.uk/29/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "An evaluation tool in use predates the plan; an £11m fund has yet to award",
   "checked": "2026-12-29"
  },
  {
@@ -869,6 +927,8 @@
     "url": "https://delivery.ai.gov.uk/30/"
    }
   ],
+  "sail": "Weak or short of ask",
+  "sail_reason": "Institute narrowed towards defence amid governance trouble",
   "checked": "2026-12-29"
  },
  {
@@ -883,7 +943,7 @@
   "gov_update": "DSIT has appointed AI leads for all government missions. Examples include the £21m AI Diagnostic Fund, which exceeded its target. Extract was tested in six councils in 2025 and is expected to reach all English councils by Spring 2026. AI tutoring tool tenders are due by March 2026. NESO also launched project Volta in 2025.",
   "category": "Insufficient evidence",
   "timeliness": "AI leads appointed for every mission, on the government's own account. No date is given.",
-  "substance": "This is a concrete thing and it is reported done.",
+  "substance": "This is a concrete thing and it is reported done. An outside review could not identify the leads independently.",
   "basis": "The government's response and dashboard only",
   "evidence": [
    {
@@ -895,6 +955,8 @@
     "url": "https://delivery.ai.gov.uk/31/"
    }
   ],
+  "sail": "Lack of information",
+  "sail_reason": "No independently identified mission AI leads found",
   "checked": "2026-12-29"
  },
  {
@@ -921,6 +983,8 @@
     "url": "https://delivery.ai.gov.uk/32/"
    }
   ],
+  "sail": "Weak or short of ask",
+  "sail_reason": "Capability evidenced, but projects are chosen internally; not market intelligence",
   "checked": "2026-12-29"
  },
  {
@@ -947,6 +1011,8 @@
     "url": "https://delivery.ai.gov.uk/33/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Vendor agreements and one live pilot; little influence on roadmaps",
   "checked": "2026-12-29"
  },
  {
@@ -973,6 +1039,8 @@
     "url": "https://delivery.ai.gov.uk/34/"
    }
   ],
+  "sail": "Lack of information",
+  "sail_reason": "Strategy on paper; consistent use by departments unclear",
   "checked": "2026-12-29"
  },
  {
@@ -1003,6 +1071,8 @@
     "url": "https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government/a-blueprint-for-modern-digital-government-html"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "i.AI tools deployed; one evaluated externally",
   "checked": "2026-12-29"
  },
  {
@@ -1029,6 +1099,8 @@
     "url": "https://delivery.ai.gov.uk/36/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Screening delivered; the 75% pay benchmark is unverified",
   "checked": "2026-12-29"
  },
  {
@@ -1055,6 +1127,8 @@
     "url": "https://delivery.ai.gov.uk/37/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Model and compute access verified; data access not evidenced",
   "checked": "2026-12-29"
  },
  {
@@ -1081,6 +1155,8 @@
     "url": "https://delivery.ai.gov.uk/38/"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Staged process run end to end; one demonstrated use",
   "checked": "2026-12-29"
  },
  {
@@ -1107,6 +1183,8 @@
     "url": "https://delivery.ai.gov.uk/39/"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Two tools scaled to councils; no central scaling service",
   "checked": "2026-12-29"
  },
  {
@@ -1133,6 +1211,8 @@
     "url": "https://delivery.ai.gov.uk/40/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Tenders reached contract award; tutoring trials not started",
   "checked": "2026-12-29"
  },
  {
@@ -1159,6 +1239,8 @@
     "url": "https://delivery.ai.gov.uk/41/"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "GOV.UK Chat live with users; usage still in the thousands",
   "checked": "2026-12-29"
  },
  {
@@ -1185,6 +1267,8 @@
     "url": "https://delivery.ai.gov.uk/42/"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Tools reused abroad; the mandate is missing",
   "checked": "2026-12-29"
  },
  {
@@ -1211,6 +1295,8 @@
     "url": "https://delivery.ai.gov.uk/43/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "300+ market responses; the offer is still being designed",
   "checked": "2026-12-29"
  },
  {
@@ -1237,6 +1323,8 @@
     "url": "https://delivery.ai.gov.uk/44/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "No evidence of a mandate; e-invoicing from 2029 is the nearest action",
   "checked": "2026-12-29"
  },
  {
@@ -1267,6 +1355,8 @@
     "url": "https://ai.gov.uk/blogs/introducing-the-ai-knowledge-hub-sharing-lessons-about-public-sector-ai/"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Hub live and used; 100,000+ page views",
   "checked": "2026-12-29"
  },
  {
@@ -1293,6 +1383,8 @@
     "url": "https://delivery.ai.gov.uk/46/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Five quick wins reported on time; three delivered since",
   "checked": "2026-12-29"
  },
  {
@@ -1323,6 +1415,8 @@
     "url": "https://questions-statements.parliament.uk/written-statements/1815204"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "AI written into sector plans; one programme has delivered projects",
   "checked": "2026-12-29"
  },
  {
@@ -1353,6 +1447,8 @@
     "url": "https://www.nccuk.com/insight-impact/hvm-catapult-technology-chief-to-drive-ai-adoption-in-uk-manufacturing/"
    }
   ],
+  "sail": "Early activity",
+  "sail_reason": "Eight champions and six sector plans; outcomes unproven",
   "checked": "2026-12-29"
  },
  {
@@ -1379,6 +1475,8 @@
     "url": "https://delivery.ai.gov.uk/49/"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Strong rise in adoption by small firms; a scaling gap remains",
   "checked": "2026-12-29"
  },
  {
@@ -1405,6 +1503,8 @@
     "url": "https://delivery.ai.gov.uk/50/"
    }
   ],
+  "sail": "Substantial progress",
+  "sail_reason": "Unit established and investing; deal terms undisclosed",
   "checked": "2026-12-29"
  }
 ]

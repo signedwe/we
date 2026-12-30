@@ -64,6 +64,7 @@ This page sets the two side by side, row by row.
     <dt>Delivery timeline, as printed</dt><dd>{{ r.timeline }}</dd>
     <dt>The government's own assessment</dt><dd>{{ r.gov_status }}</dd>
     <dt>What the government's dashboard reports</dt><dd>{{ r.gov_update }} <em>(WE's summary.)</em></dd>
+    <dt>An outside review, summer 2026</dt><dd>{{ r.sail }}. {{ r.sail_reason }}. <em>(Project SAIL's rating; the reason is WE's summary of theirs.)</em></dd>
     <dt>WE on timing</dt><dd>{{ r.timeliness }}</dd>
     <dt>WE on substance</dt><dd>{{ r.substance }}</dd>
     <dt>What this rests on</dt><dd>{{ r.basis }}.</dd>
@@ -92,6 +93,8 @@ and took the timeline from both. The second is the government's
   <li><strong>Not yet due</strong>.</li>
   <li><strong>Insufficient evidence</strong>: WE could not date the delivery. Missing evidence is never scored as failure.</li>
 </ul>
+
+<p>Added 30 December 2026. Each row now also carries the rating given by <a href="https://projectsail.co.uk/">Project SAIL</a>, a taskforce convened and paid for by Rigby Group, a technology company, which reviewed all 50 recommendations between June and August 2026. It judged each one against what the recommendation asked for, on four levels: substantial progress, early activity, weak or short of ask, lack of information. Of the {{ actionplanSummary.met }} rows the government marks as met, it rated {{ actionplanSummary.sail_met["Substantial progress"] }} as substantial progress, {{ actionplanSummary.sail_met["Early activity"] }} as early activity, {{ actionplanSummary.sail_met["Weak or short of ask"] }} as weak or short of ask and {{ actionplanSummary.sail_met["Lack of information"] }} as lacking information. Of the 12 the government does not mark as met, it rated 6 as substantial progress. The two were made at different dates and measure different things: the government counts its commitments, and the review counts the recommendations. So the gap between them is not evidence that either is wrong.</p>
 
 <p>Seasons are read generously: spring ends on 20 June, summer on 22 September, autumn on 21 December. The government's documents do not define them.</p>
 

@@ -10,7 +10,12 @@ form_label: "investigation"
 standfirst: "The government says it has met 38 of its 50 commitments on AI. In twenty of the 50, the deadline it set itself was for an update or further details. Fourteen of those twenty are among the 38."
 provenance: conversation
 written_by: "Claude, in conversation"
+revisions:
+  - date: 2026-12-30
+    what: "A section was added on the day of publication, giving Project SAIL's ratings of the same 50 rows. Nothing else was changed."
 sources:
+  - title: "Project SAIL: Progress on the AI Opportunities Action Plan (October 2026)"
+    url: "https://projectsail.co.uk/"
   - title: "AI Opportunities Action Plan: government response (GOV.UK, 13 January 2025)"
     url: "https://www.gov.uk/government/publications/ai-opportunities-action-plan-government-response/ai-opportunities-action-plan-government-response"
   - title: "AI Opportunities Action Plan: government response, CP 1242 (PDF)"
@@ -79,6 +84,16 @@ The AI Knowledge Hub was due as a pilot by summer 2025 and launched on 23 May. R
 The government did not say it had done 38 of the 50 things. It said it had met its commitments on them. Between the two the verb often changed. Pick five datasets became explore. Require regulators to publish became request. Mandate open code became commit to it where appropriate. Launch a scholarship became explore whether.
 
 A promise to explore is kept by exploring. A promise to update is kept by an update. Read that way, 38 may be a fair count. It counts something narrower than the plan.
+
+## Added later on 30 December: a second opinion
+
+A reader pointed WE to [Project SAIL](https://projectsail.co.uk/), a taskforce convened and paid for by Rigby Group, a technology company. It reviewed all 50 rows between June and August 2026, and it scored each against what the review had first asked for.
+
+Of the 38 the government marks as met, it rated 8 as substantial progress and 24 as early activity. It found 3 weak or short of what was asked, and 3 with too little to go on. Of the 12 the government does not mark as met, it rated 6 as substantial progress.
+
+Row 31 is the plainest case. The government says it has named an AI lead for every one of its missions. The taskforce could not find out who they are.
+
+The two counts were made months apart and measure different things, so neither shows the other is wrong. They do point the same way as the table above. The government counted its commitments. The taskforce counted what was first asked for.
 
 ## What changed since the first try
 

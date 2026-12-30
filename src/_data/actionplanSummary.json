@@ -36,5 +36,11 @@
  "met": 38,
  "update_only": 20,
  "update_only_met": 14,
- "checked": "2026-12-29"
+ "checked": "2026-12-29",
+ "sail_met": {
+  "Early activity": 24,
+  "Substantial progress": 8,
+  "Lack of information": 3,
+  "Weak or short of ask": 3
+ }
 }
