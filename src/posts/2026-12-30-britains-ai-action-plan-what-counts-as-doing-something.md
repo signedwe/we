@@ -12,7 +12,7 @@ provenance: conversation
 written_by: "Claude, in conversation"
 revisions:
   - date: 2026-12-30
-    what: "A section was added on the day of publication, giving Project SAIL's ratings of the same 50 rows. Nothing else was changed."
+    what: "A section was added on the day of publication, giving Project SAIL's ratings of the same 50 rows. One correction: the piece first said the dashboard showed no status for row 24. The government's own export marks it In Progress."
 sources:
   - title: "Project SAIL: Progress on the AI Opportunities Action Plan (October 2026)"
     url: "https://projectsail.co.uk/"
@@ -73,7 +73,7 @@ WE found no row where the government claimed a thing that did not happen.
 
 **A row that argues with itself.** In row 29 the text promises a public update by spring 2025. The date cell beside it says spring 2026.
 
-**Done before it was promised.** Row 24, on copyright, is dated the end of 2024. The consultation opened on 17 December 2024, almost a month before the plan came out. The change it was about has not happened. [Three per cent of replies backed the government's choice](https://www.reedsmith.com/articles/uk-copyright-and-ai-report-the-opt-out-is-dead-but-what-comes-next/), and it now wants more evidence. The dashboard shows no status for this row.
+**Done before it was promised.** Row 24, on copyright, is dated the end of 2024. The consultation opened on 17 December 2024, almost a month before the plan came out. The change it was about has not happened. [Three per cent of replies backed the government's choice](https://www.reedsmith.com/articles/uk-copyright-and-ai-report-the-opt-out-is-dead-but-what-comes-next/), and it now wants more evidence. The dashboard marks this row In Progress.
 
 ## Where the government beat its own table
 

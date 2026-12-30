@@ -4,6 +4,7 @@
 Run it from the repository root: `python3 scripts/actionplan/build.py`.
 Then update the counts in `src/_data/actionplanSummary.json`.
 
+- `official-dashboard-export.csv`: the government's own export from https://delivery.ai.gov.uk/search/, saved 30 December 2026. Status and title for each row come from this file.
 - `dashboard.csv`: what each page of https://delivery.ai.gov.uk/N/ said when last read
   (status label, update text in summary, dates). Read on 29 December 2026.
 - The delivery timelines in `build.py` were taken from the government response of

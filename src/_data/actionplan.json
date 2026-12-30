@@ -29,7 +29,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Compute Roadmap and £2bn committed; most projects still in delivery",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 2,
@@ -57,12 +57,12 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Isambard-AI and wider research compute operating and producing research",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 3,
   "section": "2026 Progress Update",
-  "recommendation": "Strategically allocate sovereign compute by appointing mission-focused 'AIRR programme directors' with significant autonomy",
+  "recommendation": "Strategically allocate sovereign compute by appointing mission-focused \"AIRR programme directors\" with significant autonomy",
   "response": "Agree",
   "promise": "Set out mission-focused compute allocation in the compute strategy.",
   "timeline": "Spring 2025",
@@ -71,7 +71,7 @@
   "gov_update": "Compute allocated via the UK Compute Roadmap (July 2025): 60% to missions, including AISI's Deep Ignorance project (Aug 2025), MACE (Oct 2025), Nightingale AI (Nov 2025) and the AI for Science call (Nov 2025); 30% to the Open Access Track (July 2025); 10% contingency.",
   "category": "Delivered late",
   "timeliness": "Rests on the Compute Roadmap, 17 July 2025.",
-  "substance": "The recommendation asked for programme directors with autonomy. The promise was allocation plans in the strategy, and the dashboard reports allocation shares.",
+  "substance": "The recommendation asked for programme directors with autonomy. The promise was allocation plans in the strategy. The dashboard reports allocation shares and does not mention directors.",
   "basis": "Checked against a source outside the two government documents",
   "evidence": [
    {
@@ -89,7 +89,7 @@
   ],
   "sail": "Lack of information",
   "sail_reason": "No independent evidence that directors were appointed with autonomy",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 4,
@@ -121,7 +121,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Zones designated; grid delays and limited building so far",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 5,
@@ -153,12 +153,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Options cited; power constraints already significant",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 6,
   "section": "2026 Progress Update",
-  "recommendation": "Agree international compute partnerships with like-minded countries",
+  "recommendation": "Agree international compute partnerships with like-minded countries to increase the types of compute capability available to researchers and catalyse research collaborations.",
   "response": "Agree",
   "promise": "Set out an approach to international compute partnerships in the compute strategy.",
   "timeline": "Spring 2025",
@@ -185,7 +185,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Agreements reported; benefit to researchers not demonstrated",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 7,
@@ -221,7 +221,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Five starter projects; no verified use by outsiders",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 8,
@@ -257,12 +257,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Funding and consultation; no new strategic datasets yet",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 9,
   "section": "2026 Progress Update",
-  "recommendation": "Develop and publish guidelines and best practice for releasing open government data sets which can be used for AI",
+  "recommendation": "Develop and publish guidelines and best practice for releasing open government data sets which can be used for AI, including on the development of effective data structures and data dissemination methods.",
   "response": "Agree",
   "promise": "Explore how to take the recommendation forward, as part of the National Data Library.",
   "timeline": "Further details published by Summer 2025",
@@ -293,7 +293,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Guidance published; use by departments unproven",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 10,
@@ -329,7 +329,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "One pairing with Isambard-AI; the sandbox relied on synthetic data",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 11,
@@ -365,7 +365,7 @@
   ],
   "sail": "Weak or short of ask",
   "sail_reason": "Pilots begun; collection infrastructure outside the current remit",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 12,
@@ -401,7 +401,7 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "One data pipeline operating; the incentive mechanism is not evidenced",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 13,
@@ -433,7 +433,7 @@
   ],
   "sail": "Weak or short of ask",
   "sail_reason": "No copyright-cleared British media dataset assembled or available",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 14,
@@ -465,7 +465,7 @@
   ],
   "sail": "Weak or short of ask",
   "sail_reason": "Newer studies exist; none gives the current estimate that was asked for",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 15,
@@ -493,7 +493,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Doctoral centres selected; intakes start late 2026 and 2027",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 16,
@@ -521,7 +521,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Programme under way; women were 20% of AI roles in 2025",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 17,
@@ -549,7 +549,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Apprenticeship enrolling learners; outcomes not yet published",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 18,
@@ -563,7 +563,7 @@
   "gov_update": "The government launched the Spärck AI Scholarship, named after Karen Spärck Jones. Applications opened January 2026, and the first scholars start Autumn 2026. It funds master's study at nine UK universities.",
   "category": "Delivered on time",
   "timeliness": "Applications opened in January 2026, ahead of the Autumn 2026 deadline, on the government's own account.",
-  "substance": "The promise was to explore whether a scheme could be set up. A scheme was set up. Whether it is on the scale the recommendation named, WE has not checked.",
+  "substance": "The promise was to explore whether a scheme could be set up. A scheme was set up. The recommendation asked for undergraduate and master's scholarships; the dashboard describes master's degrees at nine universities.",
   "basis": "The government's response and dashboard only",
   "evidence": [
    {
@@ -577,7 +577,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Scholars selected; the first cohort may fall below 100",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 19,
@@ -609,12 +609,12 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Skills programme operating at scale; courses often very short",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 20,
   "section": "Skills & Talent",
-  "recommendation": "Establish an internal headhunting capability on a par with top AI firms",
+  "recommendation": "Establish an internal headhunting capability on a par with top AI firms to bring a small number of elite individuals to the UK.",
   "response": "Agree",
   "promise": "Consider how an internal headhunting capability could be achieved.",
   "timeline": "Spring 2026",
@@ -637,12 +637,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "The institute recruited 100+ staff; the wider machinery is not quantified",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 21,
   "section": "Skills & Talent",
-  "recommendation": "Explore how the existing immigration system can be used to attract graduates",
+  "recommendation": "Explore how the existing immigration system can be used to attract graduates from universities producing some of the world's top AI talent.",
   "response": "Partially agree",
   "promise": "Use the Industrial Strategy to set out how skilled AI workers will be attracted.",
   "timeline": "Summer 2025",
@@ -669,7 +669,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Visa rules changed; take-up far below the cap",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 22,
@@ -683,7 +683,7 @@
   "gov_update": "Turing AI Fellowships gained Pioneer Interdisciplinary (launched July 2025, up to 12 fellows, October 2026 to September 2029) and Global (announced November 2025, up to five fellows by February 2027). Encode: AI for Science's 18 fellows started October 2025.",
   "category": "Delivered on time",
   "timeliness": "New fellowships launched from July 2025, ahead of the Autumn 2026 deadline, on the government's own account.",
-  "substance": "WE has not checked the numbers against the earlier scheme.",
+  "substance": "The recommendation asked for 15 new fellowships of one kind and 25 of another. The dashboard reports funding for up to 12 and up to five.",
   "basis": "The government's response and dashboard only",
   "evidence": [
    {
@@ -697,12 +697,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Two schemes launched; under half of the places asked for",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 23,
   "section": "Regulation",
-  "recommendation": "Continue to support and grow the AI Safety Institute (AISI) to maintain and expand its research on model evaluations",
+  "recommendation": "Continue to support and grow the AI Safety Institute (AISI) to maintain and expand its research on model evaluations, foundational safety and societal resilience research.",
   "response": "Agree",
   "promise": "Confirm the institute's funding, consult on legislation, and make it a statutory body.",
   "timeline": "Spring 2025",
@@ -729,7 +729,7 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Funding, staffing and evaluations verified; no binding regime",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 24,
@@ -739,11 +739,11 @@
   "promise": "A consultation on copyright and AI had been launched.",
   "timeline": "End of 2024",
   "update_only": false,
-  "gov_status": "No status shown",
+  "gov_status": "In Progress",
   "gov_update": "Consultation launched December 2024 drew over 11,500 responses. The December 2025 Statement of Progress on AI and copyright covered Technical Working Groups and ongoing impact analysis. Under the Data (Use and Access) Act, a full report and Impact Assessment are due to Parliament by 18 March 2026.",
   "category": "Already undertaken before publication",
   "timeliness": "The consultation opened on 17 December 2024. The plan was published on 13 January 2025.",
-  "substance": "The reform itself has not happened. Three per cent of responses backed the government's preferred option, and it now proposes to gather more evidence. The dashboard shows no status for this row.",
+  "substance": "The reform itself has not happened. Three per cent of responses backed the government's preferred option, and it now proposes to gather more evidence. The government's own label is In Progress.",
   "basis": "Checked against a source outside the two government documents",
   "evidence": [
    {
@@ -761,7 +761,7 @@
   ],
   "sail": "Weak or short of ask",
   "sail_reason": "Copyright regime unchanged; the reform asked for was not delivered",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 25,
@@ -789,7 +789,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Modest grant competitions; wider scale-up not evidenced",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 26,
@@ -817,7 +817,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "19 regulators asked; several published plans; not all",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 27,
@@ -845,7 +845,7 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Sandboxes operating; one used by outside firms",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 28,
@@ -873,7 +873,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Narrative strategies, not the yearly metrics that were asked for",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 29,
@@ -901,12 +901,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "An evaluation tool in use predates the plan; an £11m fund has yet to award",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 30,
   "section": "2026 Progress Update",
-  "recommendation": "Consider the broader institutional landscape and the potential of the Alan Turing Institute.",
+  "recommendation": "Consider the broader institutional landscape and the potential of the Alan Turing Institute to drive progress at the cutting edge, support the government's missions and attract international talent.",
   "response": "Agree",
   "promise": "Work with the Alan Turing Institute and UKRI on its role.",
   "timeline": "Update in Autumn 2025",
@@ -929,12 +929,12 @@
   ],
   "sail": "Weak or short of ask",
   "sail_reason": "Institute narrowed towards defence amid governance trouble",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 31,
   "section": "2026 Progress Update",
-  "recommendation": "Appoint an AI lead for each mission to help identify where AI could be a solution",
+  "recommendation": "SCAN - Appoint an AI lead for each mission to help identify where AI could be a solution within the mission setting, considering the user needs from the outset.",
   "response": "Agree",
   "promise": "Appoint an AI lead for each mission.",
   "timeline": "Update Autumn 2025. Ongoing thereafter",
@@ -943,7 +943,7 @@
   "gov_update": "DSIT has appointed AI leads for all government missions. Examples include the £21m AI Diagnostic Fund, which exceeded its target. Extract was tested in six councils in 2025 and is expected to reach all English councils by Spring 2026. AI tutoring tool tenders are due by March 2026. NESO also launched project Volta in 2025.",
   "category": "Insufficient evidence",
   "timeliness": "AI leads appointed for every mission, on the government's own account. No date is given.",
-  "substance": "This is a concrete thing and it is reported done. An outside review could not identify the leads independently.",
+  "substance": "This is a concrete thing and it is reported done. The dashboard does not name them, and an outside review could not identify them independently.",
   "basis": "The government's response and dashboard only",
   "evidence": [
    {
@@ -957,12 +957,12 @@
   ],
   "sail": "Lack of information",
   "sail_reason": "No independently identified mission AI leads found",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 32,
   "section": "2026 Progress Update",
-  "recommendation": "Build a cross-government capability to scan the technical horizon and the market for AI.",
+  "recommendation": "SCAN - A cross-government, technical horizon scanning and market intelligence capability that understands AI capabilities and use-cases as they evolve to work closely with mission leads and maximise the expertise of both.",
   "response": "Agree",
   "promise": "Build a cross-government horizon-scanning and market-intelligence capability.",
   "timeline": "Update in Autumn 2025",
@@ -985,12 +985,12 @@
   ],
   "sail": "Weak or short of ask",
   "sail_reason": "Capability evidenced, but projects are chosen internally; not market intelligence",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 33,
   "section": "2026 Progress Update",
-  "recommendation": "Two-way partnerships with AI vendors and startups to anticipate future AI developments, and signal public sector demand.",
+  "recommendation": "SCAN - Two-way partnerships with AI vendors and startups to anticipate future AI developments and signal public sector demand.",
   "response": "Agree",
   "promise": "Explore two-way partnerships with AI vendors and startups.",
   "timeline": "Update in Summer 2025",
@@ -1013,12 +1013,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Vendor agreements and one live pilot; little influence on roadmaps",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 34,
   "section": "2026 Progress Update",
-  "recommendation": "Consistent use of a framework for how to source AI - whether to build in-house, buy or run innovation challenges, that evolves over time, given data, capability, industry contexts and evaluation of what's worked.",
+  "recommendation": "PILOT - Consistent use of a framework for how to source AI - whether to build in-house, buy or run innovation challenges - that evolves over time, given data, capability, industry contexts and evaluation of what's worked.",
   "response": "Agree",
   "promise": "Develop a framework for sourcing AI: build, buy or run a challenge.",
   "timeline": "Summer 2025",
@@ -1041,12 +1041,12 @@
   ],
   "sail": "Lack of information",
   "sail_reason": "Strategy on paper; consistent use by departments unclear",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 35,
   "section": "2026 Progress Update",
-  "recommendation": "A rapid prototyping capability that can be drawn on for key projects where needed",
+  "recommendation": "PILOT - A rapid prototyping capability that can be drawn on for key projects where needed, including technical and delivery resource to build and test proof of concepts, leveraging in house AI expertise, together with specialists in design and user experience.",
   "response": "Agree",
   "promise": "Provide a rapid prototyping capability in the new Digital Centre of Government.",
   "timeline": "At Digital Centre launch",
@@ -1073,12 +1073,12 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "i.AI tools deployed; one evaluated externally",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 36,
   "section": "2026 Progress Update",
-  "recommendation": "Specific support to hire external AI talent.",
+  "recommendation": "PILOT - Specific support to hire external AI talent.",
   "response": "Agree",
   "promise": "Build on existing work to hire outside AI talent.",
   "timeline": "Ongoing, update in Autumn 2025",
@@ -1101,12 +1101,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Screening delivered; the 75% pay benchmark is unverified",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 37,
   "section": "2026 Progress Update",
-  "recommendation": "A data-rich experimentation environment including streamlined approach to accessing data sets, access to language",
+  "recommendation": "PILOT - A data-rich experimentation environment including streamlined approach to accessing data sets, access to language models and necessary infrastructure like compute.",
   "response": "Agree",
   "promise": "Build on i.AI's experimentation environment.",
   "timeline": "Update in Autumn 2025",
@@ -1129,12 +1129,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Model and compute access verified; data access not evidenced",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 38,
   "section": "2026 Progress Update",
-  "recommendation": "A faster, multi-stage gated and scaling AI procurement process that enables easy and quick access",
+  "recommendation": "PILOT - A faster, multi-stage gated and scaling AI procurement process that enables easy and quick access to small-scale funding for pilots and only layers bureaucratic controls as the investment-size gets larger.",
   "response": "Agree",
   "promise": "Scope and understand options for faster, staged AI procurement.",
   "timeline": "Update in Autumn 2025",
@@ -1157,12 +1157,12 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Staged process run end to end; one demonstrated use",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 39,
   "section": "2026 Progress Update",
-  "recommendation": "A scaling service for successful pilots with senior support and central funding resource.",
+  "recommendation": "SCALE - A scaling service for successful pilots with senior support and central funding resource.",
   "response": "Agree",
   "promise": "Scope the development of a scaling service.",
   "timeline": "Update in Autumn 2025",
@@ -1185,12 +1185,12 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Two tools scaled to councils; no central scaling service",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 40,
   "section": "2026 Progress Update",
-  "recommendation": "Mission-focussed national AI tenders to support rapid adoption across de-centralised systems led by the mission",
+  "recommendation": "SCALE - Mission-focussed national AI tenders to support rapid adoption across de-centralised systems led by the mission delivery boards.",
   "response": "Agree",
   "promise": "Scope options to improve AI procurement through national tenders.",
   "timeline": "Update in Autumn 2025",
@@ -1213,12 +1213,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Tenders reached contract award; tutoring trials not started",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 41,
   "section": "2026 Progress Update",
-  "recommendation": "Development or procurement of a scalable AI tech stack that supports the use of specialist narrow",
+  "recommendation": "SCALE - Development or procurement of a scalable AI tech stack that supports the use of specialist narrow and large language models for tens or hundreds of millions of citizen interactions across the UK.",
   "response": "Agree",
   "promise": "Learn from other countries and explore options for a shared tech stack.",
   "timeline": "Update in Autumn 2025",
@@ -1241,12 +1241,12 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "GOV.UK Chat live with users; usage still in the thousands",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 42,
   "section": "2026 Progress Update",
-  "recommendation": "Mandating infrastructure interoperability, code reusability and open sourcing.",
+  "recommendation": "SCALE - Mandating infrastructure interoperability, code reusability and open sourcing.",
   "response": "Agree",
   "promise": "Commit to interoperable, reusable, open-source code where appropriate.",
   "timeline": "Update in Autumn 2025",
@@ -1269,7 +1269,7 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Tools reused abroad; the mandate is missing",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 43,
@@ -1297,7 +1297,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "300+ market responses; the offer is still being designed",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 44,
@@ -1325,12 +1325,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "No evidence of a mandate; e-invoicing from 2029 is the nearest action",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 45,
   "section": "2026 Progress Update",
-  "recommendation": "Publish best-practice guidance, results, case-studies and open-source solutions through a single 'AI Knowledge Hub'",
+  "recommendation": "Publish best-practice guidance, results, case-studies and open-source solutions through a single \"AI Knowledge Hub\"",
   "response": "Agree",
   "promise": "Pilot the AI Knowledge Hub.",
   "timeline": "Summer 2025",
@@ -1357,12 +1357,12 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Hub live and used; 100,000+ page views",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 46,
   "section": "2026 Progress Update",
-  "recommendation": "In the next 3 months, the Digital Centre of Government should identify a series of quick wins.",
+  "recommendation": "In the next 3 months, the Digital Centre of Government should identify a series of quick wins to support the adoption of the scan, pilot scale approach and enable public and private sector to reinforce each other.",
   "response": "Agree",
   "promise": "Deliver quick wins: open-source pilots, a citizen-facing tool, hackathons, the hub, mission leads.",
   "timeline": "Summer 2025",
@@ -1385,12 +1385,12 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Five quick wins reported on time; three delivered since",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 47,
   "section": "Private Sector Adoption",
-  "recommendation": "Leverage the new Industrial Strategy.",
+  "recommendation": "Leverage the new Industrial Strategy. The development of a new Industrial Strategy presents an opportunity to drive collective action to support AI adoption across the economy.",
   "response": "Agree",
   "promise": "Use the Industrial Strategy to identify where industry can adopt AI.",
   "timeline": "Spring 2025",
@@ -1417,12 +1417,12 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "AI written into sector plans; one programme has delivered projects",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 48,
   "section": "Private Sector Adoption",
-  "recommendation": "Appoint AI Sector Champions in key industries like the life sciences, financial services and the creative industries",
+  "recommendation": "Appoint AI Sector Champions in key industries like the life sciences, financial services and the creative industries to work with industry and government and develop AI adoption plans.",
   "response": "Agree",
   "promise": "Identify leaders with sector expertise to drive adoption.",
   "timeline": "Summer 2025",
@@ -1449,7 +1449,7 @@
   ],
   "sail": "Early activity",
   "sail_reason": "Eight champions and six sector plans; outcomes unproven",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 49,
@@ -1477,12 +1477,12 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Strong rise in adoption by small firms; a scaling gap remains",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "n": 50,
   "section": "2026 Progress Update",
-  "recommendation": "Create a new unit, UK Sovereign AI, with the power to partner with the private sector to deliver the clear mandate",
+  "recommendation": "Create a new unit, UK Sovereign AI, with the power to partner with the private sector to deliver the clear mandate of maximising the UK's stake in frontier AI.",
   "response": "Agree",
   "promise": "Create a new function to partner with AI companies; details by Spring 2025.",
   "timeline": "Further details to be shared by Spring 2025",
@@ -1505,6 +1505,6 @@
   ],
   "sail": "Substantial progress",
   "sail_reason": "Unit established and investing; deal terms undisclosed",
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  }
 ]
