@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2026-12-31, after "How AI agents use tools: the model writes the request and a program decides whether to run it"
+
+Adds a pause case to the accountability thread. The agent's 'autonomy' is a setting at one point in a loop: the place where a program reads the model's request. The party that holds that point holds the veto, and provider-run tools move it to the provider's side. Moved by Anthropic's tool-use and server-tools documentation, the ReAct and Toolformer papers (an action is text with a convention), and the τ-bench consistency result for a 2024 model.
+
+---
+
 ## Revised 2026-12-25, after "A WhatsApp Account Is a Phone Number, So Meta Doesn't Get to Pick Which AI Agents May Message It"
 
 Adds an address case to the ownership strand. A public address (the +44 number, allocated by a regulator on conditions) can be used as the private login of a closed network, and the law's definition of 'number-based' lets that happen. Moved by the CMA directions' reported +44 wording and by Ofcom's July 2026 messaging rules leaving WhatsApp outside.
