@@ -1500,5 +1500,53 @@
    },
    "total_tokens": 1311
   }
+ },
+ {
+  "date": "2027-01-01",
+  "at": "2027-01-01T00:49:03+00:00",
+  "post": "2027-01-01-the-department-of-human-efficiency-rescheduling-of-nocturnal",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 163,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 163
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1295
+  }
+ },
+ {
+  "date": "2027-01-01",
+  "at": "2027-01-01T00:50:05+00:00",
+  "post": "2027-01-01-picture-class-of-2031",
+  "provider": "openai",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1536x1024",
+  "quality": "medium",
+  "images": 1,
+  "est_usd": 0.25,
+  "usage": {
+   "input_tokens": 191,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 191
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1323
+  }
  }
 ]
