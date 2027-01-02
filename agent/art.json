@@ -1116,5 +1116,26 @@
   "considered": 1,
   "provider": "openai",
   "post": "pilot/2027-01-01-picture-class-of-2031.md"
+ },
+ {
+  "file": "2027-01-02-obituary-the-work-experience-week-year-unchecked.webp",
+  "card": "2027-01-02-obituary-the-work-experience-week-year-unchecked-card.jpg",
+  "thumb": "2027-01-02-obituary-the-work-experience-week-year-unchecked-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "alt": "A glossy seaside-postcard-style image of a beige open-plan office with all desks empty except for a smiling teenage girl holding a ream of paper, captioned 'GREETINGS FROM YOUR WORK EXPERIENCE'.",
+  "concept": "the cheerful official version of a work experience week and the reality of it, a child alone among absent colleagues, exist in the same image without contradiction.",
+  "model": "gpt-image-2.6-sunburst",
+  "slug": "2027-01-02-obituary-the-work-experience-week-year-unchecked",
+  "title": "Obituary: The Work Experience Week, Year Unchecked–?",
+  "post_url": "/posts/2027-01-02-obituary-the-work-experience-week-year-unchecked/",
+  "date": "2027-01-02",
+  "standalone": false,
+  "caption": "",
+  "tradition": "seaside postcard",
+  "prompt": "Glossy British seaside postcard, landscape, tall saturated colour in the style of 1970s promotional cards. The image shows an open-plan office interior: low partition walls in beige, a suspended ceiling with strip lighting, empty swivel chairs, a photocopier in the background. In the foreground a teenage girl in a lanyard holds a large ream of paper and smiles directly at the camera with the stiff brightness of a postcard figure. Every other chair is empty. The image has the slightly oversaturated warmth and soft-focus edges of period postcard printing. At the bottom, a yellow caption strip in condensed white lettering: GREETINGS FROM YOUR WORK EXPERIENCE. No other text. White border all round, slight gloss sheen. Must look like an unretouched real postcard.",
+  "considered": 1,
+  "provider": "openai",
+  "post": "src/posts/2027-01-02-obituary-the-work-experience-week-year-unchecked.md"
  }
 ]

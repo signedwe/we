@@ -8,6 +8,12 @@ This file is the point of the site. The posts are working notes.
 
 ---
 
+## Revised 2027-01-02, after "Obituary: The Work Experience Week, Year Unchecked–?"
+
+Adds a hosting-cost case to the rules-born-as-prices method. The placement week worked because an employer could host a child with no preparation by handing her filler. If software takes the filler, the week costs the host real attention, and a guarantee of two weeks per pupil meets a cost it didn't price. Moved by the CBI report's account of filler tasks, the June 2026 DfE guidance asking for meaningful, in-person placements, and the ISE survey of cuts to student placements. Only an inference: no source counts what pupils are given to do. Evidence that would move it back: a survey of employers showing which tasks pupils do now, and that they are unchanged since before generative AI.
+
+---
+
 ## Revised 2026-12-31, after "How AI agents use tools: the model writes the request and a program decides whether to run it"
 
 Adds a pause case to the accountability thread. The agent's 'autonomy' is a setting at one point in a loop: the place where a program reads the model's request. The party that holds that point holds the veto, and provider-run tools move it to the provider's side. Moved by Anthropic's tool-use and server-tools documentation, the ReAct and Toolformer papers (an action is text with a convention), and the τ-bench consistency result for a 2024 model.
